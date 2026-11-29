@@ -1,5 +1,41 @@
 [
   {
+    "source": "ITmedia",
+    "title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+    "summary": "AIエージェントの台頭により「SaaS終焉論」が浮上しており、この議論がSaaSの市場規模予測にどう影響するかが注目されています。ITRは、こうした状況に対し、国内のソフトウェア／クラウドサービス**147市場**を対象に、**2029年度**までの詳細な見通しを調査しました。この記事は、ITRアナリストが指摘するSaaSとAIの関係性に関する分析に焦点を当てています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-11-29T02:44:02.954051"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "日本人の身長は約1500年間にわたって低下し続けていたことが判明",
+    "link": "https://gigazine.net/news/20261129-japanese-height-history/",
+    "summary": "人間の身長は、成長期の栄養や健康状態を反映し、過去の人々の生活水準を知る重要な手がかりとなります。ドイツの研究チームは、ヨーロッパとアジアの45カ国から出土した1万8457人分の骨格データを分析しました。この大規模な調査により、約7000年間にわたる人間の身長変化と経済発展との関係が明らかにされています。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-11-29T02:44:26.423825"
+  },
+  {
+    "source": "Zenn",
+    "title": "Museの招待コード「KQE65O」— 10億トークンの受け取り方と、私の実際の使い方",
+    "link": "https://zenn.dev/felix8686/articles/f8679eb3a4e55d",
+    "summary": "この記事は、Museの招待コード「KQE65O」を利用することで、10億トークンを受け取る方法について解説しています。具体的にどうすればトークンを獲得できるのかを説明しており、その手順が示されています。また、筆者自身のMuseの実際の利用方法や体験談についても詳しく紹介しています。",
+    "category": "その他",
+    "content_type": "article",
+    "collected_at": "2026-11-29T02:44:32.796081"
+  },
+  {
+    "source": "Qiita",
+    "title": "複数の AI コーディングエージェントを連携させる：役割分担のレシピと、つなぎ方の選び方（2026年11月版）",
+    "link": "https://qiita.com/devEric_ai/items/c61be1316592e4b224a7",
+    "summary": "2026年11月29日時点の情報に基づくこの記事は、複数のAIコーディングエージェントを連携させる際の役割分担レシピと接続方法について論じています。筆者はオープンソースのADE（エージェンティック開発環境）「TaroBird」の作者であり、記事はその文脈で議論を展開しています。具体的には、AIエージェントの活用例として、Claude Codeにコード実装を任せ、別のAIがレビューを行うといった役割分担の議論を開始しています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-11-29T02:44:44.621356"
+  },
+  {
     "source": "GIGAZINE",
     "title": "正しい情報ほど煽りタイトルは逆効果で信頼性を失ってしまうという研究結果",
     "link": "https://gigazine.net/news/20261128-clickbait-paradox/",
@@ -1312,41 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-11-08T00:58:23.303112"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "手厚い社会福祉制度は国民の寿命を延ばすのか？",
-    "link": "https://gigazine.net/news/20261107-social-safety-nets-longer-lives/",
-    "summary": "社会福祉制度が国民の寿命に与える影響は、近年の政治において重要な論点となっています。この疑問に対し、学術誌「Social Indicators Research」に掲載された論文が、その関連性を調査しました。具体的には、さまざまな発展段階にある国々を比較し、福祉制度の充実度と国民の寿命との関係性が分析されました。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-11-07T11:58:36.427752"
-  },
-  {
-    "source": "Zenn",
-    "title": "完成形のひとつ手前",
-    "link": "https://zenn.dev/vbaman/articles/f59f101e55ffbf",
-    "summary": "このタイトルと内容のみで構成された記事は、「完成形のひとつ手前」という状態を簡潔に示しています。具体的な詳細や、何がその段階にあるのかという情報は一切提供されていません。\n\nしかし、「ひとつ手前」という言葉が示す通り、何かが最終段階に入り、あと\"ひとつ\"の過程で完成に至る直前の状況にあることが、唯一の重要なポイントです。つまり、この記事自体が「完成への最終段階」という状態を表現しています。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-11-07T11:58:47.279328"
-  },
-  {
-    "source": "Qiita",
-    "title": "Claude Code 入門：話しかける前の context を /context で見る",
-    "link": "https://qiita.com/tomo2929/items/90ddce41476cad77fc44",
-    "summary": "Claude Codeは、ユーザーがまだ何も入力していない状態でも既にcontext（AIが見ている情報全体）を持っており、これがトークン消費につながります。具体的には、`CLAUDE.md`、`auto memory`、`MCP のツール名`、`skill の説明`が事前contextに含まれています。`/context`コマンドでこの内訳を確認できます。例えば、起動直後の空のフォルダでも28.2kトークンが消費されており、`CLAUDE.md`を置くと35kトークンに増加します。この事前contextの理解は、不必要なトークン消費を抑え、Claudeが意図する指示を見失わないために重要です。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-07T11:58:54.647693"
-  },
-  {
-    "source": "ITmedia",
-    "title": "freeeは「AIコスト問題」をどう乗り越えた？　月100万件規模の処理で、汎用LLM比50分の1に",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2610/30/news021.html",
-    "summary": "freeeは、月100万件規模の帳票を処理するAI OCRにおいて「AIコスト問題」を解決するため、独自のSLM（Small Language Model）を採用しました。これにより、汎用LLMのAPIと比較し、項目抽出の精度を最大10ポイント向上させ、処理速度を5倍に高速化。さらに、コストを50分の1に大幅削減することに成功し、AI活用の効率化を実現しました。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-07T01:26:28.548186"
   }
 ]
