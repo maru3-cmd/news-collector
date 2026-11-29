@@ -1,5 +1,32 @@
 [
   {
+    "source": "GIGAZINE",
+    "title": "「精子の質」が睡眠時無呼吸症候群を治療することで改善される可能性",
+    "link": "https://gigazine.net/news/20261129-treating-sleep-apnea-improve-sperm-quality/",
+    "summary": "閉塞性睡眠時無呼吸症候群（OSA）は、睡眠中に気道が狭まり呼吸が一時的に停止する病気です。このOSAを治療することで、男性の精子の質が改善される可能性があるという研究結果が発表されました。これは、OSAの治療が男性の生殖能力向上にも寄与する可能性を示唆しています。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-11-29T14:39:01.864034"
+  },
+  {
+    "source": "Zenn",
+    "title": "動画アップスケールのWebサイトを作っている話",
+    "link": "https://zenn.dev/hlinbuilds/articles/bd99d27a3751d8",
+    "summary": "「動画アップスケールのWebサイトを作っている話」は、筆者が現在、動画を高解像度化するWebサービスを開発している状況について語るものです。このWebサイトは、ユーザーがアップロードした動画をAIなどの技術を用いてより鮮明な画質に変換することを目指しています。記事では、開発の進捗状況や、実装における技術的な課題、目指す機能などについて触れられていると考えられます。この要約には具体的な数字は含まれていません。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-11-29T14:39:12.961711"
+  },
+  {
+    "source": "Qiita",
+    "title": "Claude CodeにGitを触らせるな",
+    "link": "https://qiita.com/ryuji_kokawa_otori-eng/items/3ceb79b4e860e51a1ad2",
+    "summary": "合同会社鳳エンジニアリングの粉川氏は、企業口コミサービス「TrustScope」や「スマリス」の開発においてAIを活用しています。しかし、その過程でAIが予期せぬ動きをすることがあり、特にClaude Codeをはじめとする自律型AIエージェントにGitの操作を任せるべきではないと結論付けています。これは、筆者が実際にヒヤリハットを経験し、AIに任せてはいけない領域が存在することを認識したためです。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-11-29T14:39:20.772663"
+  },
+  {
     "source": "ITmedia",
     "title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
@@ -1321,32 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-11-08T12:18:00.100992"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "人が驚くと瞳孔が拡大するのはなぜか？研究者が解説",
-    "link": "https://gigazine.net/news/20261108-pupils-dilation-surprise/",
-    "summary": "人の瞳孔は、周囲が暗い時や感情が高ぶった際に開く現象が見られます。特に、人が驚いた時に瞳孔が拡大するメカニズムに焦点が当てられています。なぜこのような瞳孔の動きが起こるのかについて、ブラウン大学の研究者らが新たな研究結果をもとに解説しました。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-11-08T00:58:07.330639"
-  },
-  {
-    "source": "Zenn",
-    "title": "【連載第3回】ゼロトラスト2層機械検査・SHA-256メモリ台帳・8案件MD健康診断と、第三者監査で暴かれた「継ぎ目」の4大バグ",
-    "link": "https://zenn.dev/kaeyuki/articles/d5b245ff77474e",
-    "summary": "本記事は、ゼロトラストの考え方に基づき導入された「2層機械検査」、セキュリティ強化のための「SHA-256メモリ台帳」、および「8案件MD健康診断」といった複数のセキュリティ対策について述べています。しかし、これらの取り組みにもかかわらず、システムの連携部分に脆弱性が存在しました。具体的には、第三者監査の結果、いわゆる「継ぎ目」と呼ばれるシステム間の連結箇所で、重大な4つのバグが発見されたことが明らかにされています。",
-    "category": "セキュリティ",
-    "content_type": "article",
-    "collected_at": "2026-11-08T00:58:15.101116"
-  },
-  {
-    "source": "Qiita",
-    "title": "Claude Code の Skills が増えすぎて AI が選べなくなる問題 — 命名規則と description の設計",
-    "link": "https://qiita.com/joinclass/items/3d05264c7d44f84b52f5",
-    "summary": "合同会社ジョインクラスは、17個のlaunchdジョブやZenn・Qiita・noteへの記事自動公開など、Claude Codeを業務に幅広く活用しています。しかし、わずか13個のスキルにもかかわらず、「Qiita用に書いて」と指示したのに`write-zenn`が動くといったスキルの誤選択が頻繁に発生しています。この問題の原因はClaude Codeの賢さではなく、モデルがスキル選択時に参照する**スキルの名前と説明の設計ミス**にあることが判明しました。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-08T00:58:23.303112"
   }
 ]
