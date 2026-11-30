@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "日本企業のAIエージェント活用、なぜ部分最適で止まるのか？　ServiceNow Japan社長に聞いた",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news065.html",
+    "summary": "日本企業ではAIエージェントの活用が広がりつつありますが、サイロ化した業務やシステムが障壁となり、導入が部分最適に留まる懸念があります。この状況では、期待されるROI（投資対効果）を出すことが難しいとされています。記事は、ServiceNow Japan社長に、部分最適から全体最適へ移行し、AIエージェントのROIを向上させるための重要なポイントについて問いかけています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-11-30T17:33:12.084727"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "無料でデジタル文書の電子署名ができる「DocuSeal」、最大100MBのPDF・DOCX・XLSX・画像形式に対応して署名ワークフローを自動化しセルフホスト可能",
+    "link": "https://gigazine.net/news/20261130-docuseal/",
+    "summary": "「DocuSeal」は、契約書などのデジタル文書の電子署名を無料で実現するオープンソースプラットフォームです。PDF、DOCX、XLSX、画像といった多様な形式のファイルを1件あたり最大100MBまで変換不要で直接読み込み、署名ワークフローを自動化します。これにより、ファイルの変換手間や外部サービスの利用料が不要となり、セルフホストも可能です。",
+    "category": "DX・業務改善",
+    "content_type": "news",
+    "collected_at": "2026-11-30T17:33:22.023899"
+  },
+  {
+    "source": "Zenn",
+    "title": "どの入口からでも、同じコンテキストとタスクを扱いたい。AIエージェントの環境の全体像",
+    "link": "https://zenn.dev/kaminariume/articles/agent-environments-overview",
+    "summary": "この記事は、AIエージェントの環境構築における重要なビジョンを提示しています。それは、エージェントがどのような入力経路（入口）からアクセスされても、常に同一のコンテキスト（状況認識）とタスクを処理できることです。これにより、エージェントの一貫した動作と効率性が確保され、ユーザーは経路に依存しないシームレスな体験を享受できるようになる点が、この全体像における重要なポイントです。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-11-30T17:33:33.063526"
+  },
+  {
+    "source": "Qiita",
+    "title": "2026年12月、まだAIに仕事は奪われないと思う理由と、車に轢かれた5分間の話",
+    "link": "https://qiita.com/sapi_kawahara/items/5651b6499ca494ae9145",
+    "summary": "筆者は、2026年12月1日時点ではAIが人間の仕事を完全に奪うことはないと考えています。その理由として、AIの進化は認めつつも、人間のポテンシャルがAIをはるかに凌駕している点を挙げています。具体的には、2019年の研究でAIが100億回の確率計算を行うのに対し、人間は100兆回以上（10,000倍）もの確率計算をしているという桁違いの能力差が存在すると説明しています。この人間のポテンシャルの高さは、科学技術・学術政策研究所（NISTEP）の文献でも示されているとのことです。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-11-30T17:33:43.651416"
+  },
+  {
+    "source": "ITmedia",
     "title": "LINEヤフーは「処理時間2倍」の壁をどう突破した　戸田建設の事例と読むAIレディなデータ基盤",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news018.html",
     "summary": "LINEヤフーは生成AIの業務活用を進める上で、データ基盤の重要性が増していることに直面しています。同社は、3PBを超えるデータウェアハウス（DWH）をクラウドへ移行する大規模な取り組みを実施しました。さらに、約1600テーブルにまで増加したデータ基盤を全社で活用できるよう、開放に向けた準備を進めています。これらの活動は、AI時代に不可欠なデータ基盤構築における重要なポイントを探るものです。",
@@ -1312,41 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "news",
     "collected_at": "2026-11-09T14:29:44.605041"
-  },
-  {
-    "source": "Zenn",
-    "title": "Grok Botの代わりに、手元のClaude Code CLIをそのままチャットのバックエンドにしてみた",
-    "link": "https://zenn.dev/matsushima_a/articles/day-041-openmausbot-claude-cli",
-    "summary": "この記事は、Grok Botの代替としてチャットのバックエンドを構築する試みについて述べています。筆者は、手元にあるClaude Code CLIをそのまま利用することで、この目的を達成しました。これにより、既存のツールを工夫してチャットシステムの基盤として活用できることが示されています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-09T14:29:51.624707"
-  },
-  {
-    "source": "Qiita",
-    "title": "原稿は1つに統一して、投稿作業は仕組みに任せる",
-    "link": "https://qiita.com/anago__/items/0f1cf878b4ad760a3e45",
-    "summary": "この記事は、媒体ごとに異なる形式（タグ、文字数、リンクなど）に対応するため、同じ内容を**9回**も修正したり、誤って二重投稿したりする執筆後の投稿作業の煩雑さを問題提起しています。解決策として、原稿を**1つに統一**し、各媒体への配信作業を自動化された**仕組みに任せる**ことを提案。これにより、書き手が本来のコンテンツ作成に集中し、執筆活動を継続できる環境を整えることを目指しています。",
-    "category": "DX・業務改善",
-    "content_type": "article",
-    "collected_at": "2026-11-09T14:30:01.029762"
-  },
-  {
-    "source": "ITmedia",
-    "title": "戸田建設、データ基盤を全社員に開放へ　「半歩前」のガバナンスとAIによるリスク判定",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/13/news007.html",
-    "summary": "戸田建設は、テーブル数が約1600に増えたデータ基盤を全社員に開放する準備を進めています。この取り組みの主な課題は、事故報告書などに含まれる機微な情報の適切な管理です。\n\n同社は、データ利用が広がる「半歩前」にガバナンスルールを整備することでこれに対応します。具体的には、データのリスク判定をAIと人が分担する体制を構築し、安全なデータ活用を目指しています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-09T01:18:17.334534"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "【期間限定最大75％オフ】YouTubeなどの動画サイト1000以上からダウンロードできる「VideoProc Converter AI」と簡単に低解像度から自然に4K高画質化できる「Aiarty Video Enhancer」を使ってみたよレビュー",
-    "link": "https://gigazine.net/news/20261109-videoproc-converter-ai-aiarty-video-enhancer/",
-    "summary": "本レビューでは、YouTubeやX(旧Twitter)を含む1000以上のサイトから動画をダウンロードできる「VideoProc Converter AI」と、AIで低解像度動画を4K/8Kに高画質化する「Aiarty Video Enhancer」が紹介されています。これら2つのソフトを併用することで、低解像度のYouTube動画をダウンロードし、驚くほど簡単に4K高画質化できることが実証されました。動画の取得から高画質化までの一連の作業が手軽に実現でき、現在、期間限定で最大75％オフのキャンペーンも実施されています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-09T01:18:27.719239"
   }
 ]
