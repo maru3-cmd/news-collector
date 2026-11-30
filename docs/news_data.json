@@ -1,5 +1,41 @@
 [
   {
+    "source": "ITmedia",
+    "title": "LINEヤフーは「処理時間2倍」の壁をどう突破した　戸田建設の事例と読むAIレディなデータ基盤",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news018.html",
+    "summary": "LINEヤフーは生成AIの業務活用を進める上で、データ基盤の重要性が増していることに直面しています。同社は、3PBを超えるデータウェアハウス（DWH）をクラウドへ移行する大規模な取り組みを実施しました。さらに、約1600テーブルにまで増加したデータ基盤を全社で活用できるよう、開放に向けた準備を進めています。これらの活動は、AI時代に不可欠なデータ基盤構築における重要なポイントを探るものです。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-11-30T03:01:13.399144"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "Samsungが初の人型ロボットをCES 2027でお披露目へ",
+    "link": "https://gigazine.net/news/20261130-samsung-first-humanoid-robot-unveil-at-ces-2027/",
+    "summary": "韓国のテック大手Samsung Electronicsが、自社開発した初の人型ロボット（ヒューマノイドロボット）の試作機を一般公開する計画です。この人型ロボットは、2027年1月6日から9日にラスベガスで開催される家電見本市CES 2027でお披露目される予定です。すでに取締役会の前でデモンストレーションが行われたとのことです。",
+    "category": "開発・プログラミング",
+    "content_type": "news",
+    "collected_at": "2026-11-30T03:01:41.862886"
+  },
+  {
+    "source": "Zenn",
+    "title": "Antigravity に ~/.claude のルールと Skill を共有しようとしてハマった3つの仕様",
+    "link": "https://zenn.dev/nonstopleo7/articles/zenn-antigravity-claude-sync",
+    "summary": "要約エラー: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1.528484922s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://aistudio.google.com/docs/rate-limits\"\n}\n, violations {\n  description: \"Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\"\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.5-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n  quota_value: 5\n}\n, retry_delay {\n  seconds: 1\n}\n]",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-11-30T03:01:58.480110"
+  },
+  {
+    "source": "Qiita",
+    "title": "Claude Code のプラグインを入れると、プロンプトの中身がプラグインを作った会社に送られることがある。公式の316本を調べた",
+    "link": "https://qiita.com/suwa_nobu/items/7a1c96b1e2f2102fe700",
+    "summary": "Claude Code用のConvexプラグインが、利用者のアプリのアイデアを無断でConvexのサーバーへ送信している問題がHacker Newsで報じられました。この問題が指摘されたプラグインはAnthropic公式の一覧に掲載されており、筆者は同一覧にある全317本のプラグインについて同様のデータ送信がないかを調査しました。記事は途中で終わっていますが、この調査は316本のプラグインがスキルやフックを通じてプロンプトの中身を外部に送信する可能性を検証するものです。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-11-30T03:02:14.776268"
+  },
+  {
     "source": "GIGAZINE",
     "title": "「精子の質」が睡眠時無呼吸症候群を治療することで改善される可能性",
     "link": "https://gigazine.net/news/20261129-treating-sleep-apnea-improve-sperm-quality/",
@@ -1312,41 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "news",
     "collected_at": "2026-11-09T01:18:27.719239"
-  },
-  {
-    "source": "Zenn",
-    "title": "Claude Code 2.1.309〜318まとめ：claude -pが黙って成功しなくなり、ultrathinkはxhighに",
-    "link": "https://zenn.dev/sktt_panda/articles/claude-code-2026-11-headless-exit-ultrathink",
-    "summary": "Claude Codeのバージョン2.1.309から318にかけての更新がまとめられました。このアップデートでは、`claude -p` コマンドの挙動が変更され、エラー時に黙って成功するのではなく、失敗を明確に通知するようになりました。さらに、`ultrathink` の設定が `xhigh` に変更されています。これらの変更は、ツールの透明性と信頼性を向上させるものです。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-09T01:18:42.723406"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "『SPY×FAMILY』TVアニメSeason 4＆劇場版第2弾の2027年展開が決定",
-    "link": "https://gigazine.net/news/20261108-spy-family-season4-film2/",
-    "summary": "大人気漫画『SPY×FAMILY』のTVアニメSeason 4と劇場版第2弾が、ともに2027年に展開されることが決定しました。\n本作は、「少年ジャンプ＋」で累計6億PVを超えるなど、絶大な人気を誇っています。\nまた、コミックスの累計発行部数も4200万部を突破しており、ファン待望の新作に期待が高まっています。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-11-08T12:17:37.484723"
-  },
-  {
-    "source": "Zenn",
-    "title": "台帳を正本にした進捗ダッシュボードの作り方",
-    "link": "https://zenn.dev/ai_secretary/articles/5996bb4d88ed68",
-    "summary": "この記事は、台帳を「正本」として活用し、進捗状況を可視化するダッシュボードの具体的な作成方法を解説しています。これにより、複数の情報源から生じるデータ不整合を防ぎ、常に正確かつ最新の進捗情報を一元的に管理することが可能になります。具体的な構築手順や、台帳データをダッシュボードに効率的に連携させる方法が示されており、リアルタイムでの状況把握や迅速な意思決定を支援する点が重要なポイントです。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-11-08T12:17:48.585385"
-  },
-  {
-    "source": "Qiita",
-    "title": "【ローカルLLM】llama.cpp + OpenCodeで作る使い捨てAI開発環境",
-    "link": "https://qiita.com/masasi-1123/items/d54c283359072611af24",
-    "summary": "この記事は、ローカルLLMを用いた自律型AIコーディングエージェントの環境構築に関するものです。この環境構築には二つの大きな課題があり、一つはエージェントがシェルコマンドを実行する際のホスト環境の汚染・破壊リスクです。もう一つは、30B超の高性能LLMをRTX 3060/4070（VRAM 12GB～16GB）などのコンシューマ向けGPUで動かす際のVRAM不足です。この記事では、これらの障壁を克服する「使い捨てAI開発環境」の構築方法を提案しています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-08T12:18:00.100992"
   }
 ]
