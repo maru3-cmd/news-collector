@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "なぜ「更新できない」のか？ パッチを先送りする企業の盲点",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news050.html",
+    "summary": "この記事は、企業がパッチ適用を見送る背景には「更新しない」のではなく「更新できない」深刻な組織的要因が存在することを解説しています。更新の先送りを招く原因を探り、緊急時に確実にシステムを更新できるよう平時から整えておくべき条件について指摘しています。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-02T17:06:52.363013"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "X・YouTube・Instagram・TikTok・Bluesky・Discordなどへの予約投稿・自動再投稿・コメントとDMの集中管理ができる「OpenPost」、GitHubのリリースやRSSから自動投稿するワークフロー機能や画像・動画エディターも搭載",
+    "link": "https://gigazine.net/news/20261202-openpost/",
+    "summary": "「OpenPost」は、XやYouTube、Instagramなど複数のSNSの予約投稿やDM・コメント管理、画像・動画編集までを1つの画面で一元管理できる無料のオープンソースツールです。GitHubのリリースやRSSからの自動投稿ワークフロー機能も搭載されています。Dockerコンテナ1つでPostgreSQLごと手軽にセルフホストできる点が特徴です。",
+    "category": "クラウド・インフラ",
+    "content_type": "news",
+    "collected_at": "2026-12-02T17:07:03.997237"
+  },
+  {
+    "source": "Zenn",
+    "title": "PyTorch不要！好きなゲームエンジンにコピペ数十行で組み込める超軽量な神経進化エンジン『evo-brain』をRustで作った",
+    "link": "https://zenn.dev/daiki0322/articles/cf83c7df247d5a",
+    "summary": "ご提示いただいた記事のタイトルと内容に基づき、3文で要約いたします。\n\nRust製でPyTorchなどの重いフレームワークが不要な、超軽量の神経進化エンジン『evo-brain』が開発されました。\n本エンジンは、好きなゲームエンジンに数十行のコードをコピペするだけで簡単に組み込むことができます。\nAIや機械学習の専門的な知識がなくても、手軽にゲームへ神経進化の仕組みを導入できる点が大きな特徴です。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-02T17:07:10.184919"
+  },
+  {
+    "source": "Qiita",
+    "title": "ディープフェイク検出結果を判定根拠にしてはいけない理由：NIST AI 100-4の指摘と音声クローン・ビデオ認証悪用の事例（技術メモ）",
+    "link": "https://qiita.com/biometric-vision/items/64df09cfd93bbd15cb43",
+    "summary": "ご提示いただいた記事の内容（途中まで）を基に、3文で要約します。\n\n動画や音声がディープフェイク（合成コンテンツ）であるかを検出し、その結果だけでシステムの処理を分岐させる設計は危ういとNIST AI 100-4などの公開情報が指摘しています。特にFBIもAI生成物の識別は困難であると認めており、不自然なまばたきや音声の不一致といった人間の目視による確認は当てになりません。そのため、ディープフェイク検出結果を単独の判定根拠として業務フローに組み込むことは避けるべきです。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-02T17:07:15.305664"
+  },
+  {
+    "source": "ITmedia",
     "title": "IT部門の半数超、「AIのROI目標未達」　Forrester予測",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news021.html",
     "summary": "Forresterの予測によると、2027年までに半数を超えるCIOがAI関連の投資収益率（ROI）目標を達成できない見込みです。AI関連の意思決定者の45%が1年以内のプラスのリターンを期待しているものの、この期待と現実の間には大きなギャップがあることが示唆されています。同社は、AIのROI達成を阻む複数の要因が存在すると指摘しています。",
@@ -1312,41 +1348,5 @@
     "category": "セキュリティ",
     "content_type": "news",
     "collected_at": "2026-11-11T01:35:25.797264"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "GIGAZINE読者は記事広告で何をレビューしてほしいのか？",
-    "link": "https://gigazine.net/news/20261111-gigazine-review-survey/",
-    "summary": "GIGAZINEは、読者が製品購入前にスマートフォン発熱や冷凍食品の仕上がりなどを確認できるよう、編集部が実際に試すレビュー形式の記事広告を多数掲載しています。同サイトは、そうした記事広告でどのような製品やサービスを取り上げてほしいかを、2026年夏に実施した読者アンケートで尋ねました。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-11-11T01:35:35.010919"
-  },
-  {
-    "source": "Zenn",
-    "title": "AIで記事を書くのをやめた",
-    "link": "https://zenn.dev/headwaters/articles/27f416dd482b76",
-    "summary": "この記事は、筆者がかつてAIツールを用いて記事を執筆していた経験に言及しています。しかし、その実践を中止したという筆者の決断が主題となっています。具体的な停止理由やそれに伴う影響についての詳細はありませんが、AIによる執筆からの転換という明確なテーマが提示されています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-11T01:35:46.144145"
-  },
-  {
-    "source": "Qiita",
-    "title": "2026年11月11日 今日のQiitaトレンド記事をポッドキャストで聴こう！",
-    "link": "https://qiita.com/ennagara128/items/16da3f3418ad1d1f3daa",
-    "summary": "このポッドキャストは、毎日朝7時に前日夜のQiitaトレンド記事をAIが要約して配信しています。通勤中などに「ながら聴き」で最新技術情報を効率的に収集できるのが特徴で、公式のQiita投稿よりも早くトレンドを把握できる可能性があります。例えば2026年11月11日版では「Pyxel 3.0」のリリース記事などが紹介されており、視聴者からのフィードバックも歓迎しています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-11T01:35:56.250916"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "車を遠隔解錠できる脆弱性が存在していたことが発覚、トヨタが対象の可能性あり",
-    "link": "https://gigazine.net/news/20261110-unlock-any-car-from-x-brand/",
-    "summary": "セキュリティ研究者により、一部の自動車メーカーのシステムに重大な脆弱性が発見されました。これにより、車のドアを遠隔で解錠したりエンジンを始動したりすることが可能になる状態だったと報告されています。メーカー名は公表されていませんが、トヨタとレクサスの車種がこの脆弱性の対象である可能性が指摘されています。",
-    "category": "セキュリティ",
-    "content_type": "news",
-    "collected_at": "2026-11-10T13:51:17.358027"
   }
 ]
