@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "IT部門の半数超、「AIのROI目標未達」　Forrester予測",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news021.html",
+    "summary": "Forresterの予測によると、2027年までに半数を超えるCIOがAI関連の投資収益率（ROI）目標を達成できない見込みです。AI関連の意思決定者の45%が1年以内のプラスのリターンを期待しているものの、この期待と現実の間には大きなギャップがあることが示唆されています。同社は、AIのROI達成を阻む複数の要因が存在すると指摘しています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-02T00:33:00.953610"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "いちいちスマホのアプリを表示する手間が消え超ラクラクになるスマートリモコン「SwitchBot ハブ4」で手元の家電を音声操作してみたよレビュー",
+    "link": "https://gigazine.net/news/20261202-switchbot-hub4/",
+    "summary": "スマートリモコン「SwitchBot ハブ」シリーズに、スマートスピーカーがなくても単体でAI音声操作が可能な新製品「SwitchBot ハブ4」が2026年12月20日(日)に加わります。\nこの新しいハブは、家電ごとのリモコンを一つにまとめ、手元の家電を声で操作することを可能にします。\nこれにより、リモコンを探す手間がなくなり、家電の制御がより手軽でラクラクになることが期待されます。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-02T00:33:08.484707"
+  },
+  {
+    "source": "Zenn",
+    "title": "Claude Codeのclaude -pはMCPのコネクタに届いた。フックと試験111項目で止める",
+    "link": "https://zenn.dev/parsetree/articles/claude-code-mcp-connector-pretooluse-gate",
+    "summary": "「Claude Codeのclaude -p」が目標の「MCPコネクタ」への到達を成功させました。これはシステムが特定の接続ポイントに達したことを示しています。その動作は「フック」というメカニズムと「111項目」の試験をもって停止します。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-02T00:33:17.345260"
+  },
+  {
+    "source": "Qiita",
+    "title": "【AWS re:Invent 2026参加レポート】【メインセッション】A leader's guide to modernizing systems for AI, with AIを受けてみて",
+    "link": "https://qiita.com/ReQ_HY/items/4415983ee18331a08145",
+    "summary": "筆者は「AWS re:Invent 2026」に参加し、「A leader's guide to modernizing systems for AI, with AI」と題されたセッションを受講しました。このセッションは、従来の会議室形式とは異なり、赤と金で装飾されたベネチアン・シアターの豪華な劇場型会場で開催され、その壮麗さに筆者は驚きを覚えました。セッションは英語で行われたため、筆者はその場では内容を十分に理解できませんでしたが、後日録音と写真を用いて詳細を振り返る予定です。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-02T00:33:24.460560"
+  },
+  {
+    "source": "ITmedia",
     "title": "次に届く「漏えいのお知らせ」は本物？　メールのリンクを全て無視すべき理由",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/01/news029.html",
     "summary": "楽天証券が公表した情報漏えいの第2報では、口座を開設していない人の情報まで漏えいしていたことが明らかになりました。これは、「不要な情報は持たない」という対策が広がる一方で、保存されていないはずの情報が盗まれる事案が発生している現状を示しています。攻撃者が巧妙な手口で情報を窃取しているため、身に覚えのない漏えい通知メールのリンクはすべて無視すべきであると警告しています。",
@@ -1312,41 +1348,5 @@
     "category": "セキュリティ",
     "content_type": "news",
     "collected_at": "2026-11-10T13:51:17.358027"
-  },
-  {
-    "source": "Zenn",
-    "title": "Garmin × Muse で「自分で育てる音声コーチ」を作った ― Voice Coach for Muse 開発記",
-    "link": "https://zenn.dev/comeonyama/articles/929d6272f9f1bf",
-    "summary": "GarminとMuseは共同で、「自分で育てる音声コーチ」という新しいコンセプトを持つアプリ「Voice Coach for Muse」を開発しました。このアプリは、ユーザーが自身のトレーニング状況や目標に合わせて、音声コーチの指導内容やフィードバックをパーソナライズできる点が特徴です。これにより、個々のニーズに最適化されたコーチングが提供され、より効果的なパフォーマンス向上をサポートすることが期待されます。",
-    "category": "開発・プログラミング",
-    "content_type": "article",
-    "collected_at": "2026-11-10T13:51:25.445777"
-  },
-  {
-    "source": "Qiita",
-    "title": "Fable 5.2でGTA 6 Osaka Cityを作ってみた",
-    "link": "https://qiita.com/7mpy/items/5710fef43ba0e59204c6",
-    "summary": "Fable 5.2を使用して、GTA 6のようなオープンワールド体験を大阪で実現するブラウザベースの3Dサンドボックスゲーム「VELA BAY」が開発されました。このゲームでは、通天閣やあべのハルカス周辺を自由に歩き回り、車を運転し、ミッションに挑戦できます。公式のGTA VI作品ではないものの、Rockstar Gamesのオープンワールドゲームに着想を得た独立したオリジナル作品であり、ブラウザから無料でプレイ可能です。",
-    "category": "開発・プログラミング",
-    "content_type": "article",
-    "collected_at": "2026-11-10T13:51:37.287857"
-  },
-  {
-    "source": "ITmedia",
-    "title": "聞かれてから答えるAIはもう古い？　WorkdayのCEOが語る、人事・財務の自動化",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/10/news007.html",
-    "summary": "Workdayは、人の指示を待たずにバックグラウンドで人事・財務業務を遂行するAIエージェント「Autopilot」を発表しました。これは、従来の「聞かれてから答える」AIとは一線を画し、自律的な業務自動化を推進するものです。しかし、エージェントが業務を深く担うほど、課金、責任、雇用といった新たな課題が浮上しており、CEOのブースリ氏らが対応に追われています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-10T03:53:11.946767"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "NVIDIAのCEO不倫事件関連でスパイ疑惑のMegaspeed社に対する調査にNVIDIAが介入しようとしていたことが判明",
-    "link": "https://gigazine.net/news/20261110-nvidia-megaspeed-commerce-dept-investigation/",
-    "summary": "NVIDIAのジェンスン・フアンCEOが、NVIDIA製AIチップを中国に横流ししている疑いのあるシンガポール企業Megaspeedの幹部女性と不倫関係にあったことが判明しました。これに関連し、Megaspeedを調査していたアメリカの商務省に対し、NVIDIAの弁護士が過去に介入していたことが明らかになっています。このNVIDIA側からの介入により、商務省は調査の中断を余儀なくされたと報じられています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-10T03:53:20.864633"
   }
 ]
