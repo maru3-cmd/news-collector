@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "社内コードの7割超をAIが書くOracle　新製品で脆弱性の発見と修正もAIに任せる",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news006.html",
+    "summary": "Oracleは、社内コードの7割以上をAIが記述している実績を基に、脆弱性の発見から修正までをAIに担わせる新サービスを発表しました。同社は、AIが社内ビルドに悪意あるパッケージを混入させた教訓などを踏まえ、この仕組みを構築しました。OpenAIのアルトマン氏が生産性向上よりも先に企業へ勧める内容も含め、セキュリティ対策におけるAI活用の重要性を示しています。（3文）",
+    "category": "セキュリティ",
+    "content_type": "news",
+    "collected_at": "2026-12-03T05:44:11.666243"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "AI生成のリアルな画像をInstagramが規制対象に、「AIラベル付けがないリアルなAIコンテンツ」はおすすめに表示されなくなる",
+    "link": "https://gigazine.net/news/20261203-instagram-labeling-ai-generated-content/",
+    "summary": "Instagramは2026年12月2日、プラットフォーム上のAI生成コンテンツに関するラベル付け方法のアップデートを発表しました。今後は、AI製であることを明示していないリアルなAIコンテンツや、それを投稿するプロフィールを「おすすめ」に表示しない方針です。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-03T05:44:16.409026"
+  },
+  {
+    "source": "Zenn",
+    "title": "Google DeepMind「CellGemma」は何が画期的なのか――デモで挫折した薬学出身が噛み砕く「AI×創薬」の最前線",
+    "link": "https://zenn.dev/daphne/articles/cellgemma-deepmind-intro",
+    "summary": "ご提示いただいた記事の情報（タイトルと同一内容）に基づき、3文で要約します。\n\nGoogle DeepMindが発表した「CellGemma」は、AIを活用した創薬の最前線において極めて画期的な技術として注目されています。薬学のバックグラウンドを持つ専門家が、過去のデモでの挫折経験も交えながら、その技術の革新性を分かりやすく解説しています。AIと生命科学の融合が、今後の新薬開発プロセスにどのような変革をもたらすのかが示されています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-03T05:44:21.600283"
+  },
+  {
+    "source": "Qiita",
+    "title": "AI時代の価値は現場の一次情報にある",
+    "link": "https://qiita.com/maskot1977/items/1abd93f23e2c5ad6c693",
+    "summary": "この記事では、AI時代において現場の一次情報や人間の独自体験に基づく洞察の価値が高まっていることが論じられています。一方で、Claude CodeやMCPなどのAIエージェントを活用し、日報作成、タスク管理、コード実装などを自動化する実践的なアプローチが紹介されています。さらに、Leanを用いた厳密な証明駆動開発や、VS Codeの新しいモデルルーター機能といった、システム設計やテストの効率化に関する手法も多角的に語られています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-03T05:44:26.738607"
+  },
+  {
+    "source": "ITmedia",
     "title": "なぜ「更新できない」のか？ パッチを先送りする企業の盲点",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news050.html",
     "summary": "この記事は、企業がパッチ適用を見送る背景には「更新しない」のではなく「更新できない」深刻な組織的要因が存在することを解説しています。更新の先送りを招く原因を探り、緊急時に確実にシステムを更新できるよう平時から整えておくべき条件について指摘しています。",
@@ -1312,41 +1348,5 @@
     "category": "セキュリティ",
     "content_type": "news",
     "collected_at": "2026-11-11T13:01:41.591438"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "AmazonがAIモデルの「Claude Sonnet 4.6」を独自開発の意志決定モデル「Strands Decider」に置き換えることで98％のコスト削減に成功",
-    "link": "https://gigazine.net/news/20261111-amazon-claude-sonnet-4-6-strands-decider/",
-    "summary": "AmazonとAWSは、社内の問い合わせやシステムエラーの自動仕分けにAnthropicのAIモデル「Claude Sonnet 4.6」を利用していました。しかし、これを独自開発の意思決定モデル「Strands Decider」に置き換えることに成功しました。\n\nこの切り替えにより、AIによる自動仕分けにかかるコストを98％も削減できたと報告されています。これにより、大幅な運用コストの効率化を実現しました。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-11T13:01:50.822958"
-  },
-  {
-    "source": "Zenn",
-    "title": "OpenCodeを拡張して、複数の担当と定期実行をひとつのチャットにまとめる「いちょまる」を作った",
-    "link": "https://zenn.dev/theoj/articles/opencode-development-log",
-    "summary": "OpenCodeを拡張した新しいツール「いちょまる」が開発されました。この「いちょまる」は、複数の担当者が関わるタスクや定期的に実行されるプロセスを、一つのチャット画面に集約する機能を提供します。これにより、情報共有とプロジェクト管理の効率化が期待されます。",
-    "category": "開発・プログラミング",
-    "content_type": "article",
-    "collected_at": "2026-11-11T13:02:00.915464"
-  },
-  {
-    "source": "Qiita",
-    "title": "日々アップデートを重ねる「yomiyasu」、日本語の推敲はどう変わる？v1.0.1・v2.5.0・v3.0.0に同じ文章を通して比べてみた",
-    "link": "https://qiita.com/inoyu-qiita/items/b0a7aee8d9f97cc21e2c",
-    "summary": "日本語推敲スキル「yomiyasu」がローンチから約1.5ヶ月でv3.0.0へメジャーアップデートされました。以前、v1.0.1の比較では、文章の構成と熱量を残しつつ一部の比喩や太字を修正する特徴が評価され、Xでも反響がありました。\n\nしかし、その比較はv1.0.1のみだったため、本記事ではv2.5.0とv3.0.0も加え、同じ文章を用いて改めて推敲能力の変化を比較検証します。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-11-11T13:02:24.044198"
-  },
-  {
-    "source": "ITmedia",
-    "title": "米CISAがインシデント報告フォームを刷新　カギは攻撃を語る「共通言語」",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/11/news021.html",
-    "summary": "米国のCISA（サイバーセキュリティ・インフラセキュリティ庁）は、サイバーインシデント報告フォームを刷新しました。これは、これまで個々に報告されていたインシデントから、背後に潜む攻撃キャンペーンの全体像を把握することを目的としています。刷新の鍵は、攻撃を語る「共通言語」を確立し、より効果的な情報共有と分析を可能にすることです。",
-    "category": "セキュリティ",
-    "content_type": "news",
-    "collected_at": "2026-11-11T01:35:25.797264"
   }
 ]
