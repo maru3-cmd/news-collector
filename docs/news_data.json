@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "経験豊富なアーキテクトほど危ない　設計判断をゆがめる4つの認知バイアス",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news006.html",
+    "summary": "この記事は、設計判断において人間の認知バイアスが評価をゆがめる危険性を指摘しています。特に「経験豊富なアーキテクトほど危ない」とし、設計判断で頻出する4つの認知バイアスと、それらを生成AIがさらに強める仕組みについて解説しています。信頼できる設計を行うためには、こうしたバイアスへの対策が必要であると述べています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-04T06:26:53.381607"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "NVIDIA製半導体の中国への不正輸出に関する調査をラトニック商務長官らが妨害していたと商務省捜査官が内部告発",
+    "link": "https://gigazine.net/news/20261204-lutnick-interfered-nvidia-case/",
+    "summary": "NVIDIA製半導体の中国への不正輸出問題をめぐり、商務省・産業安全保障局（BIS）の捜査官が内部告発を行いました。それによると、調査は進められていたものの、ハワード・ラトニック商務長官やジェフリー・ケスラー副長官らによって捜査が妨害されていたとのことです。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-04T06:26:58.121939"
+  },
+  {
+    "source": "Zenn",
+    "title": "CellGemmaはなぜ遺伝子発現の残差を学習するのか",
+    "link": "https://zenn.dev/ai_practitioner/articles/6b2f23861ff99e",
+    "summary": "ご提示いただいた記事の内容はタイトルのみであり、具体的な本文が含まれていないため、正確な要約を作成することができません。\n\nもし「CellGemma」や「遺伝子発現の残差学習」に関する一般的な背景情報や、提供されたタイトルから推測される文脈に基づいた要約をご希望の場合は、その旨をお知らせください。記事の本文をご入力いただければ、すぐに3〜4文で要約いたします。",
+    "category": "その他",
+    "content_type": "article",
+    "collected_at": "2026-12-04T06:27:03.562199"
+  },
+  {
+    "source": "Qiita",
+    "title": "0。Cisco・AnthropicがClaude Coworkに企業向けの監査・隔離機能を追加した日、この無人投稿パイプライン専用のクラウド環境の数を数えたら、この数字だった",
+    "link": "https://qiita.com/Hideki_Tamae/items/eb1f29db60f59a1c4794",
+    "summary": "CiscoとAnthropicは、デスクトップ業務自動化エージェント「Claude Cowork」に対し、署名付きセンサーによる起動時検証や監査証跡、ポリシー管理を行う「Cisco AI Defense」を追加しました。Coworkは2026年1月に研究プレビューとして発表され、4月に一般提供へ移行したものです。この記事の筆者が、この企業向けセキュリティ強化の発表を知った日、自身の自動投稿パイプライン専用に用意したクラウド環境の数を数えたところ、その数は「0」でした。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-04T06:27:10.950613"
+  },
+  {
+    "source": "ITmedia",
     "title": "顧客数は年初の約4倍　世界で急伸する法務AI「Legora」は日本市場をどう開拓するのか",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news038.html",
     "summary": "法律事務所や企業の法務部門向けAIを提供する海外ベンダー「Legora」が、日本市場での本格展開を開始しました。同社の顧客数は年初の約700から3000以上に急増しています。日本市場を開拓するため、同社は3つの戦略を掲げて事業を拡大しています。",
@@ -1312,41 +1348,5 @@
     "category": "その他",
     "content_type": "article",
     "collected_at": "2026-11-13T02:17:13.230003"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "長期反復タスクにおけるAIコーディングエージェントの性能低下をベンチマークする「SlopCodeBench」",
-    "link": "https://gigazine.net/news/20261112-slopcodebench/",
-    "summary": "AIが作成するコードは、初期は効率的であるものの、機能追加を繰り返すことで古い処理との整合性が失われたり、コードが複雑化したりする問題が指摘されています。このような長期的な性能低下をベンチマークするために開発されたのが「SlopCodeBench」です。\n\nSlopCodeBenchは、AI自身が生成したコードに新しい仕様を段階的に追加させながら、機能の維持能力やコード品質の変化を測定します。これにより、反復タスクにおけるAIコーディングエージェントの潜在的な課題を明らかにすることを目指しています。",
-    "category": "開発・プログラミング",
-    "content_type": "news",
-    "collected_at": "2026-11-12T14:04:24.488096"
-  },
-  {
-    "source": "Zenn",
-    "title": "CLAUDE.md をユーザー共通とリポジトリごとに分けて運用している話 — 何をどちらに書くか",
-    "link": "https://zenn.dev/chukidx_dev/articles/claude-md-user-and-repo-split",
-    "summary": "この記事は、CLAUDE.mdファイルの運用において、ユーザー共通の設定やプロンプトと、リポジトリ固有の設定やプロンプトを分けて管理する方法について解説しています。具体的には、「何をどちらのCLAUDE.mdに記述すべきか」という重要な問いに対し、その区分けの基準と理由を提示しています。これにより、汎用的な指示とプロジェクト特有の情報を明確に区別し、効率的かつ一貫性のあるAI利用を促進することを目的としています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-12T14:04:36.948611"
-  },
-  {
-    "source": "Qiita",
-    "title": "中国・10年物PHPのEC基幹を4人×2週間でJavaへ——AIを「865行のルール」と「差分比較コマンド」で縛った移行手順",
-    "link": "https://qiita.com/soliperse/items/703192eb36fe80ba82db",
-    "summary": "中国では、10年間稼働しドキュメントやテストが皆無な約54万行のPHP製EC中核システムをJavaへ移行する事例が話題となりました。これは、4人のJavaベテランチームがAIツール「Cursor Ultra」を効果的に活用し、コア部分の移行と主要な挙動検証をわずか2週間で完了させたものです。\n\nその結果、PHP約54万行をJava約22万行に大幅に削減。本番環境でのA/Bテストでは、注文数-0.8%、売上-0.6%という極めて小さな差で、ロールバックやP0障害なしに移行が成功しました。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-12T14:04:47.349154"
-  },
-  {
-    "source": "ITmedia",
-    "title": "JAL、約50年使った基幹システムを刷新　停止6時間の大移行を支えた“2つのPM”",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2610/28/news002.html",
-    "summary": "JALは、約50年間使い続けた自前の旅客基幹システムをクラウドサービスへ刷新しました。この大規模な移行は、現場の業務制約に対する抵抗や、初の試みとなるアジャイル開発への不安を乗り越えて実現され、システム停止は6時間に抑えられました。刷新を率いた西畑智博氏は、プロジェクトから得た学びと、自身が社長を務めたJALカードでのAI活用について語っています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-12T02:35:40.038574"
   }
 ]
