@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
+    "summary": "米Forresterは2027年のセキュリティリスクに関する予測を発表し、AIの判断ミスによる過失訴訟でCEOが退任や取締役会の刷新に追い込まれるおそれがあると警告しました。残る予測では、攻撃者が不在でも発生する大規模なシステム障害に対し、多くの組織が備えられていないと指摘しています。",
+    "category": "セキュリティ",
+    "content_type": "news",
+    "collected_at": "2026-12-04T10:52:00.661890"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
+    "link": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/",
+    "summary": "OpenAIの報告書によると、2026年4月から11月までの7カ月間で、企業ユーザーによるAIへのリクエスト送信数が大きく増加していることが判明しました。特に「GPT-5.5-Thinking」などの大規模推論モデルの人気が高く、週間リクエスト数は3.5倍に急増しています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-04T10:52:06.304890"
+  },
+  {
+    "source": "Zenn",
+    "title": "AIコーディング副業でエラー原因を最速で特定するプロンプト記述手順と検証テストの実装マニュアル",
+    "link": "https://zenn.dev/andyailab/articles/4c584829f52621",
+    "summary": "提供された記事のタイトルと内容は同一の短いフレーズのみであるため、その内容をそのまま簡潔にまとめます。\n\n本文記事では、AIコーディングの副業においてエラーの原因を最速で特定するためのプロンプト記述手順と、検証テストの実装マニュアルについて解説しています。具体的な手順や数値データは提示されていませんが、AIを活用した効率的なデバッグ手法と検証プロセスの習得を目的としています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-04T10:52:17.925948"
+  },
+  {
+    "source": "Qiita",
+    "title": "MiniMax M4 が RouterBase で利用可能に（公式価格から 5% オフ）— Coding Agent クイック設定",
+    "link": "https://qiita.com/routerbase/items/4a1e775b2df2f923596d",
+    "summary": "MiniMaxの最新ネイティブマルチモーダルモデル「MiniMax M4」が、RouterBaseのOpenAI互換API経由で利用可能になりました。価格は公式定価から5%オフで提供されます。本モデルは総パラメータ2.74T（アクティブ66B）のMoEアーキテクチャを採用し、100万トークンの入力と最大25.6万トークンの出力に対応しています。長時間のコーディングタスクやツール連携エージェントなどの得意領域を持ちます。",
+    "category": "開発・プログラミング",
+    "content_type": "article",
+    "collected_at": "2026-12-04T10:52:23.206142"
+  },
+  {
+    "source": "ITmedia",
     "title": "経験豊富なアーキテクトほど危ない　設計判断をゆがめる4つの認知バイアス",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news006.html",
     "summary": "この記事は、設計判断において人間の認知バイアスが評価をゆがめる危険性を指摘しています。特に「経験豊富なアーキテクトほど危ない」とし、設計判断で頻出する4つの認知バイアスと、それらを生成AIがさらに強める仕組みについて解説しています。信頼できる設計を行うためには、こうしたバイアスへの対策が必要であると述べています。",
@@ -1312,41 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-11-13T13:30:18.880266"
-  },
-  {
-    "source": "ITmedia",
-    "title": "「私たちの知るERPは終わった」　NetSuite創業者が示す、画面を操作せずAIに任せる働き方",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/13/news015.html",
-    "summary": "NetSuite創業者は、AIの進化により従来の「画面を操作する」ERPの時代は終わり、AIに業務を任せる新しい働き方が主流になると宣言しました。具体的には、決算や承認ルールの作成といったタスクをAIに自動化させることを想定しています。しかし、Oracle NetSuiteは、単にAIが賢くなるだけでなく、人が主導権を握り続ける仕組みを構築することの重要性を強調しています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-13T02:16:44.808672"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "X(旧Twitter)で投稿できる写真・動画の数が4個から5倍の20個に増加",
-    "link": "https://gigazine.net/news/20261113-x-share-20-photos-videos-per-post/",
-    "summary": "X(旧Twitter)において、1投稿で共有できる写真や動画の数が大幅に増加しました。これまでの10年間は最大4個までしか投稿できませんでしたが、今回のアップデートにより、5倍の最大20個のメディアファイルを同時に投稿できるようになります。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-11-13T02:16:54.502189"
-  },
-  {
-    "source": "Zenn",
-    "title": "「書き込みは提案、確定は人」——複数のコーディング Agent が同じチーム事実を引用する",
-    "link": "https://zenn.dev/ontoloop/articles/e3c1fe4c04e923",
-    "summary": "この記事は、「書き込みは提案、確定は人」という原則が、複数のコーディングエージェント間で共有されているチームの事実であることを示しています。これは、AIエージェントが生成するコードや提案はあくまで人間への提案であり、最終的な承認や確定は人間が行うべきだという、人間中心の作業プロセスを明確にするものです。複数のエージェントがこの共通の原則を引用することで、共同作業における役割分担と責任の所在が明確になっていると解釈できます。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-13T02:17:03.615487"
-  },
-  {
-    "source": "Qiita",
-    "title": "3Dカットアウェイを提案資料に載せる前に確認すること",
-    "link": "https://qiita.com/archybase/items/41301f1540e2ea3ddb44",
-    "summary": "この記事は、クライアントへの提案資料に3Dカットアウェイ画像を含める際に確認すべき点を解説しています。著者は、自身が関わる「2Dレイアウトを3Dカットアウェイに変換する機能」を題材に、生成された画像そのものではなく、公開ページの説明やFAQ、画面上のラベルから読み取れる「渡す前の見方」に焦点を当てています。見た目がきれいな3D画像であっても、資料のキャプションが先行しないよう、チェックリストとトレードオフの観点からその活用法を提案しています。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-11-13T02:17:13.230003"
   }
 ]
