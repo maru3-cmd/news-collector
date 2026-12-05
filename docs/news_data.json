@@ -1,5 +1,32 @@
 [
   {
+    "source": "GIGAZINE",
+    "title": "リモートワークは出生率を向上させるのか？",
+    "link": "https://gigazine.net/news/20261205-remote-work-birth-rates-careers/",
+    "summary": "リモートワークは通勤からの解放や家事・子育て環境の改善につながるため、出生率を向上させると期待する声があります。テキサス大学オースティン校の経済学者は、このリモートワークが本当に出生率の向上に寄与するのかどうかについての調査を行っています。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-05T14:47:25.188982"
+  },
+  {
+    "source": "Zenn",
+    "title": "『Evals for AI Engineers』読書メモ 第1〜2章",
+    "link": "https://zenn.dev/zhaojiayi/articles/0763ef85923e11",
+    "summary": "ご提示いただいた記事には本文が含まれておらず、タイトルのみの記載となっています。そのため、具体的な要約を作成することができません。\n\nもし\nよろしければ、該当する記事の本文や詳細な内容をご提供いただければ、3〜4文で簡潔に要約いたします。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-05T14:47:32.829051"
+  },
+  {
+    "source": "Qiita",
+    "title": "AIデータセンターの監視データ設計：GPU・電力・液冷を同じ時刻で比較するためのイベントモデル",
+    "link": "https://qiita.com/REALPARTNERS/items/028145f8c0b38e312f02",
+    "summary": "この記事では、AIデータセンターにおけるGPU・電力・液冷などの異種データを同一の時間軸で比較するための最小イベントモデルを提案しています。GPUの性能低下の原因を正確に特定するためには、計測周期や単位が異なるGPU監視と設備監視のデータを統合して確認する必要があると述べています。その対策として、データには設備側で観測した「observed_at」と受信時刻の2つのタイムスタンプを持たせる設計手法を示しています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-05T14:47:38.505865"
+  },
+  {
     "source": "ITmedia",
     "title": "ServiceNowのヘルプデスク権限で管理者セッションを奪取　修正後も残る“仕様”とは",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news016.html",
@@ -1321,32 +1348,5 @@
     "category": "セキュリティ",
     "content_type": "article",
     "collected_at": "2026-11-14T12:35:48.083241"
-  },
-  {
-    "source": "Qiita",
-    "title": "AI製アプリの「最後の2割」を3〜5日で見積もる — 画面数ではなく「継ぎ目」で数える5行の見積もり",
-    "link": "https://qiita.com/cpcai/items/478d5bf178bbad8749ae",
-    "summary": "AI製アプリの「最後の2割」を3〜5日で仕上げるための見積もり方法として、従来の画面数ではなく「継ぎ目（seam）」を基準に作業量を測る「5行の見積もり」が提案されています。この方法では、公開日に「動いている必要がある」画面に限定し、最初の有料ユーザーが触る画面と管理画面に絞り込みます。例えばピラティス予約アプリでは、顧客側5画面と管理側2画面の計7画面が対象とされ、それ以外は「やらないことリスト」とされます。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-14T12:35:57.825475"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "AIを使って科学論文を偽造してみたらこうなった",
-    "link": "https://gigazine.net/news/20261114-ai-generated-scientific-papers/",
-    "summary": "学術出版業界では、AIが生成する低品質なコンテンツ「AIスロップ」が問題視されています。この状況を受け、フリーライターのベンジャミン・スクーゼ氏はAIツールを用いて偽造論文を生成する実証実験を実施しました。彼はこの実験を通じ、学術出版システムの未来について考察を行っています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-14T01:54:07.740986"
-  },
-  {
-    "source": "Zenn",
-    "title": "大会運営の秘書役を、AIエージェント「Muse」と乗り切りました",
-    "link": "https://zenn.dev/edtech_guild/articles/b08522651d8ea3",
-    "summary": "提供された情報に基づくと、記事はAIエージェント「Muse」を活用して大会運営の秘書役を成功裏に務め上げた経験について述べています。これは、煩雑な業務をAIのサポートによって効率的に処理し、運営を円滑に進められたことを示唆しています。イベント運営におけるAIの具体的な活用事例として、その有用性が強調されています。ただし、具体的な業務内容や、効率化の度合いを示す数字などの詳細な情報は提供されていません。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-14T01:54:18.647790"
   }
 ]
