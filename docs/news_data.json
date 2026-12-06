@@ -1,6 +1,33 @@
 [
   {
     "source": "GIGAZINE",
+    "title": "Pornhubが『GTA6』発売1時間後にアメリカからのアクセスが激減したことを明らかに",
+    "link": "https://gigazine.net/news/20261206-gta-6-pornhub-traffic/",
+    "summary": "世界最大級の成人向け動画サイト「Pornhub」が、『グランド・セフト・オートVI（GTA6）』の発売前後の利用状況を公表しました。2026年11月19日の発売から1時間後、アメリカ国内からの同サイトへのアクセスが激減したことが明らかになっています。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-06T02:52:17.150207"
+  },
+  {
+    "source": "Zenn",
+    "title": "無料のAIアシスタント（Muse）に任せたら、1週間でOracle CloudにWordPress＋バックアップ＋監視＋ハニーポットができた",
+    "link": "https://zenn.dev/fuetas/articles/e9f71c95d7bfa0",
+    "summary": "無料のAIアシスタント「Muse」を活用し、わずか1週間でOracle Cloud上にWordPress環境を構築することに成功しました。このプロジェクトでは、基本のブログ機能だけでなく、バックアップ、監視システム、さらにはハニーポット（セキュリティ対策・おとりシステム）までの実装が完了しています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-06T02:52:22.328558"
+  },
+  {
+    "source": "Qiita",
+    "title": "無料のAIアシスタント（Muse）に全部任せたら、1週間でOracle CloudにWordPress＋バックアップ＋監視＋ハニーポットができた",
+    "link": "https://qiita.com/fuetas/items/5127ffde613cb17b3a9d",
+    "summary": "Metaの無料AIアシスタント「Muse」にサーバー構築を任せた結果、Oracle Cloud上でWordPress、自動バックアップ、死活監視、ハニーポットを備えた環境が1週間で完成しました。人間が行った作業はアカウント登録や承認などの最小限のみで、Oracle Cloudの「Always Free」を活用しているため、現在の請求は0円です。最終構成としては、ブログ本体用のARMサーバー1台と、バックアップ・監視用およびハニーポット用のMicroサーバー2台が稼働しています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-06T02:52:27.690932"
+  },
+  {
+    "source": "GIGAZINE",
     "title": "リモートワークは出生率を向上させるのか？",
     "link": "https://gigazine.net/news/20261205-remote-work-birth-rates-careers/",
     "summary": "リモートワークは通勤からの解放や家事・子育て環境の改善につながるため、出生率を向上させると期待する声があります。テキサス大学オースティン校の経済学者は、このリモートワークが本当に出生率の向上に寄与するのかどうかについての調査を行っています。",
@@ -1321,32 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-11-15T01:26:12.275392"
-  },
-  {
-    "source": "Qiita",
-    "title": "ゼロから作るDeep Learning全6冊を読破すると何ができるようになるのか",
-    "link": "https://qiita.com/mahaya123/items/7b376637d60e4764e01d",
-    "summary": "斎藤康毅氏の『ゼロから作るDeep Learning』シリーズ（全6冊、2026年完結予定）は、AIの利用だけでなく、ニューラルネットワークやTransformerといったAIの仕組みを深く理解し、自ら構築するための数学とアルゴリズムの知識を提供するものです。本シリーズの最大の特徴は、AIの仕組みを学ぶだけでなく、Pythonを用いてアルゴリズムを実際に実装する点にあります。この記事では、シリーズ読破によって習得できる数学的知識やアルゴリズム、Pythonで自作できるAI、そしてそれらの実務での応用について詳しく解説します。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-15T01:26:23.367294"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "高速回転するホイールが発する火花を超スローモーションで捉えたムービー",
-    "link": "https://gigazine.net/news/20261114-10-billion-sparks/",
-    "summary": "YouTubeチャンネル「The Slow Mo Guys」が、ハイスピードカメラを駆使した最新のスローモーションムービーを公開しました。この動画では、高速回転するホイールから円状に放出される火花が、超スローモーションで詳細に捉えられています。彼らは、通常では見えない瞬間の美しさやダイナミズムを、独自の視点から鮮やかに映し出しています。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-11-14T12:35:40.153892"
-  },
-  {
-    "source": "Zenn",
-    "title": "SAST の外側を探す AI：SonarQube Hunter Agent の仕組みと導入条件",
-    "link": "https://zenn.dev/r_goto/articles/sonarqube-hunter-agent",
-    "summary": "この記事は、従来のSAST（Static Application Security Testing）の限界を超越し、AIを活用して新たなセキュリティリスクを検出する「SonarQube Hunter Agent」について解説しています。このAgentは、静的解析では見過ごされがちな、SASTの「外側」に存在する潜在的な脆弱性や複雑な挙動に基づく問題を特定することを目指しています。\n\n具体的には、ランタイム環境やより広範なコードベースにおける相互作用から生じるセキュリティ課題を発見する可能性を秘めています。記事では、この先進的なHunter Agentの具体的な仕組みがどのように機能するのか、そして企業や開発チームが導入を検討する際に考慮すべき条件が詳しく説明されています。",
-    "category": "セキュリティ",
-    "content_type": "article",
-    "collected_at": "2026-11-14T12:35:48.083241"
   }
 ]
