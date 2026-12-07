@@ -1,5 +1,32 @@
 [
   {
+    "source": "ITmedia",
+    "title": "20年、自社のSAPの中身が見えなかった　三井化学が「しきい値監視」を見直した理由",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news016.html",
+    "summary": "三井化学は、20年以上続いたSAP運用のベンダー依存を解消するため、新データ基盤の監視方式を従来の「しきい値型」から「オブザーバビリティ（可観測性）」へ切り替えました。これにより、これまで専門のBASISエンジニアに頼らなければ見えなかったSAP内部の調査方法を大きく変革しました。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-07T02:56:35.287127"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "『フォートナイト』内で開催されたラッパー・ドレイクのデジタルコンサートに1900万人以上が集結、ゲームのライブイベント＆デジタルコンサートの動員記録を更新",
+    "link": "https://gigazine.net/news/20261207-fortnite-drake-digital-concert/",
+    "summary": "人気ゲーム『フォートナイト』内の1日限定イベント「Out of Time」で、ラッパーのドレイクの正体が明かされデジタルコンサートが開催されました。このイベントには1900万人以上が参加し、ゲーム内ライブおよびデジタルコンサートの動員記録を更新しました。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-07T02:56:39.997096"
+  },
+  {
+    "source": "Zenn",
+    "title": "【2026/11/9】Claude Fable 5.2/Mythos 5.2登場。2割値下げと、APIの移行で壊れる4つの変更",
+    "link": "https://zenn.dev/sktt_panda/articles/claude-fable-mythos-5-2-release-2026-11",
+    "summary": "提供された記事のタイトルと内容に基づく要約は以下の通りです。\n\n2026年11月9日に、新モデル「Claude Fable 5.2」および「Mythos 5.2」が登場しました。本アップデートでは利用料金が2割値下げされた一方で、APIの移行に伴い4つの仕様変更が発生し、システムに影響が出る可能性があります。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-07T02:56:45.498637"
+  },
+  {
     "source": "GIGAZINE",
     "title": "WebP画像は黒塗りで隠した文字の情報が画像全体に残ってしまう可能性がある",
     "link": "https://gigazine.net/news/20261206-webp-redact/",
@@ -1321,32 +1348,5 @@
     "category": "開発・プログラミング",
     "content_type": "article",
     "collected_at": "2026-11-16T01:29:00.172737"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "AIノイズキャンセリング＆32bit float録音対応でE-Inkディスプレイ搭載のワイヤレスマイク「Insta360 Mic Pro」はどれほど高性能なのか実際に使ってみたよレビュー",
-    "link": "https://gigazine.net/news/20261115-insta360-mic-pro-usage/",
-    "summary": "Insta360 Mic Proは、動画撮影時にクリアな音声を録音するための高性能ワイヤレスマイクです。送信機に好きな画像を表示できるカラーE-Inkディスプレイを搭載し、AIノイズキャンセリング機能や最大400mのワイヤレス伝送に対応しています。特に、32bit float内部録音により、大きな音でも音割れせずに収録できるのが特徴です。本レビュー記事では、これらの機能を屋内外で実際に検証しています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-15T13:01:10.783911"
-  },
-  {
-    "source": "Zenn",
-    "title": "/goalを使わずStopフックを自作したら、Claude Codeが止まらず使用量が増え続けた",
-    "link": "https://zenn.dev/kagaribilab/articles/claude-code-stop-hook-loop",
-    "summary": "筆者は、Claude Codeの停止に通常使用する`/goal`コマンドを使用せず、独自の「Stopフック」を自作しました。しかし、この自作フックが適切に機能しなかったため、Claude Codeは停止することなく実行を継続。その結果、意図せずClaudeの利用量が増加し続けてしまいました。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-15T13:01:18.316244"
-  },
-  {
-    "source": "Qiita",
-    "title": "2026年におすすめの複数話者リップシンク／AIポッドキャスト動画ツール7選｜2人の声を、それぞれの口へ正しく振り分ける",
-    "link": "https://qiita.com/kanekoyuu931/items/63978c89bc5a85e77ba4",
-    "summary": "この記事は、2026年におすすめの複数話者リップシンク／AIポッドキャスト動画ツールを紹介しており、特に「2人の声をそれぞれの口へ正しく振り分ける」という課題に焦点を当てています。\n\n1枚の写真から2人掛けトークや対話シーンを生成する最適なツールとして、FreeLipSyncが推奨されています。これは、2つの顔にセリフと声を個別に割り当て、口を独立して同期できるためです。\n\nその他にも、長尺素材からの話者割り出しにはRask AI、録音会話の編集にはDescriptやRiverside、企業向けの出演者ライブラリにはHeyGenやSynthesiaが適しているとされています。\n\n記事は、「2人」のリップシンクにはセリフの振り分け（ルーティング）という特別な課題があり、1人を前提とした多くの既存ツールではこれを解決できないと強調しています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-15T13:01:28.616424"
   }
 ]
