@@ -1,5 +1,32 @@
 [
   {
+    "source": "GIGAZINE",
+    "title": "Android 18(Daifuku)のベータ版をPixelにインストールする手順まとめ",
+    "link": "https://gigazine.net/news/20261209-android-18-beta-pixel/",
+    "summary": "2026年12月3日に「Android 18（Daifuku）」のベータ版がリリースされました。現時点では目立った新機能は搭載されていません。この記事では、今後のテストに向けてGoogle Pixel端末に同ベータ版をインストールする手順がまとめられています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-08T17:19:03.234704"
+  },
+  {
+    "source": "Zenn",
+    "title": "DeepL API Free（月50万字）× Edge/Firefox/Chrome 二言語対訳環境構築【2026】",
+    "link": "https://zenn.dev/swelzh/articles/2606d55c37f110",
+    "summary": "ご\n提示いただいた記事の内容はタイトルのみですが、要約いたします。\n\nこの記事では、月50万字まで無料で利用できる「DeepL API Free」を活用し、Edge、Firefox、Chromeの各ブラウザ上で二言語の対訳環境を構築する方法を解説しています。",
+    "category": "開発・プログラミング",
+    "content_type": "article",
+    "collected_at": "2026-12-08T17:19:08.889960"
+  },
+  {
+    "source": "Qiita",
+    "title": "ミニPCでの音声入力試作",
+    "link": "https://qiita.com/yukimituki11/items/d3cefcc26b5a62233b87",
+    "summary": "WindowsミニPCを活用し、常時音声を聞き取って自動で文字起こしし、リアルタイムでテキストファイルに追記・保存し続けるシステムの構築手順の記録です。長時間の連続稼働でもメモリ不足や書き込み漏れを防ぐため、発話の区切りごとに音声認識を行うループ構成を採用しています。最初のステップとして、Python（推奨3.10〜3.12）のインストールと「Add python.exe to PATH」へのチェックが必要となります。",
+    "category": "その他",
+    "content_type": "article",
+    "collected_at": "2026-12-08T17:19:14.522106"
+  },
+  {
     "source": "ITmedia",
     "title": "AIコストを「推論費用」だけで見積もると最大6割ずれる　IDCが挙げる6つの見落とし",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news014.html",
@@ -1321,32 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "news",
     "collected_at": "2026-11-17T04:14:09.530446"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "MicrosoftがOutlookの大規模障害の原因を公表、2026年7月のバグ修正が引き金となりサーバーの80％以上が応答不能に",
-    "link": "https://gigazine.net/news/20261117-microsoft-outlook-incidents-updates/",
-    "summary": "2026年11月12日に発生した世界規模のOutlookやExchange Onlineのサービス障害について、Microsoftは暫定的な調査報告書を公表しました。報告によると、障害の主な原因は2026年7月のバグ修正で混入した新たなバグと複数のインフラ上の問題が複合的に作用したためです。これにより障害が連鎖的に拡大し、結果としてサーバーの80%以上が応答不能に陥りました。",
-    "category": "クラウド・インフラ",
-    "content_type": "news",
-    "collected_at": "2026-11-17T04:14:17.207826"
-  },
-  {
-    "source": "Zenn",
-    "title": "Agent SkillsがLinux Foundation傘下に——手持ちの27スキルを仕様で検査したら6本が不合格",
-    "link": "https://zenn.dev/sktt_panda/articles/agent-skills-aaif-spec-check-2026-10",
-    "summary": "Agent SkillsがLinux Foundationの傘下に入りました。これに伴い、既存の27のスキルを仕様に基づいて検査したところ、そのうち6本が不合格と判定されました。この結果は、エージェントスキルの標準化と品質保証を強化していく動きを示しています。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-11-17T04:14:28.428814"
-  },
-  {
-    "source": "ITmedia",
-    "title": "アクセンチュアが説く「業務そのものの創り直し」とは？　AI活用が事業成果に結びつかない企業に向けた2つのポイント",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/16/news056.html",
-    "summary": "この記事によると、多くの企業がAIのPoC（実証実験）を重ねても、本番導入や事業成果に結び付かない課題に直面しています。アクセンチュアは、この状況を打開するため、単に既存業務をAI化するのではなく、「業務そのもの」をAI活用を前提に根本的に再設計することを提唱しています。これは、AIの潜在能力を最大限に引き出し、真の事業成果へと繋げるための重要なアプローチであると考察されています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-16T14:05:48.516884"
   }
 ]
