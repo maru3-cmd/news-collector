@@ -1,6 +1,33 @@
 [
   {
     "source": "ITmedia",
+    "title": "AIコストを「推論費用」だけで見積もると最大6割ずれる　IDCが挙げる6つの見落とし",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news014.html",
+    "summary": "IDCの調査によると、AIエージェントを導入する組織の72％が予算を10％以上超過しています。AIの総所有コストを「推論費用」だけで試算すると、実際より30〜60％も過小評価してしまうことが判明しました。記事では、予算超過を防ぐために見落としがちな6つの確認項目を紹介しています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-08T07:20:07.831791"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "フードデリバリーサービス「DoorDash」から2億7300万人分の個人情報流出の可能性、ユーザーの氏名や住所のほかドライバーの配達回数などを含む",
+    "link": "https://gigazine.net/news/20261208-doordash-data-breach-273-million-users/",
+    "summary": "フードデリバリーサービス「DoorDash」が不正アクセスを受け、最大2億7300万人分の個人情報が流出した可能性があることが明らかになりました。流出したのは、ユーザーの氏名、メールアドレス、電話番号、配達先住所などで、ドライバーについてはこれらの情報に加え配達回数なども含まれています。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-08T07:20:13.122149"
+  },
+  {
+    "source": "Zenn",
+    "title": "Claude Code 2.1.336〜337：auto mode未判定でclaude -pがexit 1に、status lineも変更",
+    "link": "https://zenn.dev/sktt_panda/articles/claude-code-2026-12-auto-mode-exit-statusline",
+    "summary": "Claude Codeのバージョン2.1.336〜337がリリースされ、いくつかの重要な変更が行われました。auto modeが判定されていない状態で`claude -p`を実行した場合に、終了コード1（exit 1）で終了するよう仕様が変更されています。また、それに伴いステータスライン（status line）の表示も変更されました。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-08T07:20:18.103297"
+  },
+  {
+    "source": "ITmedia",
     "title": "AIエージェントの「マルチベンダー連携」、何が足りない？　ERP最大手SAPの答えは",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
     "summary": "企業がAIエージェントを全社\n業務に適用するためには、マルチベンダー環境のソフトウェアに対応している必要があります。しかし、現状のAIエージェントにはそれが不足しており、各社で連携できないことが障壁となっています。ERP最大手のSAPに対し、このマルチベンダー連携における課題や解決策についての見解が問われています。",
@@ -1321,32 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "news",
     "collected_at": "2026-11-16T14:05:48.516884"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "無料で高校1年生(数学IA履修程度)を対象に大規模言語モデル(LLM)・GPTの仕組みを数学とプログラミングの初歩から順番に作って学ぶ教材「microgpt-lesson」、Google Colabで動作",
-    "link": "https://gigazine.net/news/20261116-microgpt-lesson/",
-    "summary": "「microgpt-lesson」は、高校1年生（数学IA履修程度）を対象とした無料教材です。この教材では、ChatGPTなどの大規模言語モデル（LLM）の仕組みを、数学とプログラミングの初歩から段階的に学ぶことができます。受講者はGoogle Colab上で実際に小さなGPTを構築しながら、その内部で行われる計算を体験的に理解できます。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-16T14:05:54.956774"
-  },
-  {
-    "source": "Zenn",
-    "title": "「テストが通る」と「守られている」は別 ― AI が書いたテストが、仕様を変えても 24/24 で通った",
-    "link": "https://zenn.dev/t_azk/articles/ai-tests-passed-24-of-24",
-    "summary": "この記事は、「テストが通る」ことと「システムがテストによって「守られている」ことは別物である」という重要な概念を提示しています。特に、AIが作成したテストが、仕様が変更されたにもかかわらず24回中24回全てパスした事例を挙げています。これは、AI生成のテストが必ずしも仕様の変更を適切に検出し、システムを保護する役割を果たせていない可能性を示唆しています。結果として、単にテストがパスするだけでは、ソフトウェアの品質や安全性が十分に保証されない、という警告を発しています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-16T14:06:05.163516"
-  },
-  {
-    "source": "Qiita",
-    "title": "【2026年版】AIコーディングエージェントを「チーム開発」に導入する手順まとめ",
-    "link": "https://qiita.com/Munise/items/de72e3b5fc0d37e91838",
-    "summary": "【2026年版】AIコーディングエージェントをチーム開発に導入する手順をまとめた本記事は、筆者が未経験メンバーを含む6人チームでChatGPTやClaude Codeを導入した実体験に基づいています。個人がAIを生産性向上の道具として使うのと、チーム全体の生産性を上げる仕組みとして導入するのとでは全く別物であると指摘し、チーム導入の難しさを強調。出力の誤りなどチーム特有の課題を考慮し、チームリーダーやテックリード向けに、具体的な導入手順やルール作りのヒントを提供することを目的としています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-16T14:06:15.136516"
   }
 ]
