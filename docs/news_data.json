@@ -1,5 +1,41 @@
 [
   {
+    "source": "ITmedia",
+    "title": "深刻な脆弱性が9カ月で4倍　Datadogに聞く急増の理由と日本企業の課題",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news029.html",
+    "summary": "Datadogの調査によると、クラウドサービスの深刻な脆弱性がわずか9カ月で4倍に急増しました。短期間での急増の背景や、システムが侵害された場合の被害を最小限に抑えるために日本企業が最初に着手すべき対策について解説しています。",
+    "category": "セキュリティ",
+    "content_type": "news",
+    "collected_at": "2026-12-09T06:15:59.465638"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "「Firefox 162」正式版リリース、URLコピー時に追跡用パラメーターを自動削除＆サービス終了間近の「Arc」からの移行に対応",
+    "link": "https://gigazine.net/news/20261209-firefox-162/",
+    "summary": "ウェブブラウザ「Firefox 162」の正式版がリリースされ、URLコピー時の追跡用パラメーターの自動削除機能が追加されました。また、終了間近の「Arc」ブラウザからのデータ移行にも対応しています。さらに、モバイル版ではAndroidでのフィンガープリンティング保護の強化や、iOSでの内蔵VPN提供が開始されました。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-09T06:16:04.340280"
+  },
+  {
+    "source": "Zenn",
+    "title": "今さら聞けない「grill-me」再入門",
+    "link": "https://zenn.dev/mixi/articles/c00ce51be8f4aa",
+    "summary": "提供された記事の内容がタイトル名のみ（「今さら聞けない『grill-me』再入門」）であるため、具体的な詳細や数字が含まれていません。情報が不足しているため、このタイトルに基づいた一般的な要約の作成は困難です。記事の本文をご提供いただければ、改めて3〜4文で簡潔に要約いたします。",
+    "category": "その他",
+    "content_type": "article",
+    "collected_at": "2026-12-09T06:16:10.043777"
+  },
+  {
+    "source": "Qiita",
+    "title": "学習と推論は何が違うのか？ ～ LLMの正体を知る25日間・7日目 ～",
+    "link": "https://qiita.com/lowgain/items/0e0d6ddf40769578e136",
+    "summary": "この記事は、「LLMの正体を知る25日間 Advent Calendar 2026」の7日目で、機械学習における「学習（Training）」と「推論（Inference）」の違いについて解説しています。学習ではデータを使ってモデルのパラメータを最適化するのに対し、学習済みモデルを利用するのが推論や推論エンジンです。記事では、この違いを学校の「試験勉強」と「試験本番」に例えて分かりやすく説明しています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-09T06:16:21.457152"
+  },
+  {
     "source": "GIGAZINE",
     "title": "Android 18(Daifuku)のベータ版をPixelにインストールする手順まとめ",
     "link": "https://gigazine.net/news/20261209-android-18-beta-pixel/",
@@ -1312,41 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-11-18T03:14:15.538681"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "VRAMが数百GBなくてもGPU1基でGLM-5.3-Flashを動かすことができる「Project Maya」",
-    "link": "https://gigazine.net/news/20261117-project-maya/",
-    "summary": "数百GBものVRAMを必要とする数千億パラメーター級の巨大AIモデルは、通常のPCでは動作が困難です。そこで登場した「Project Maya」は、VRAMが不足している環境でも、GPU1基でこれらのモデルを実行可能にする無料のオープンソースツールです。これは、VRAMだけでなくメインメモリやSSDを効率的に組み合わせることで、必要なメモリ条件をクリアします。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-17T14:59:19.228245"
-  },
-  {
-    "source": "Zenn",
-    "title": "AWS AI-DLCとNexus Architectを比較する：AI駆動開発で何を標準化するか",
-    "link": "https://zenn.dev/scalar_sol_blog/articles/nexus-architect-vs-aws-ai-dlc",
-    "summary": "提供された情報が記事のタイトルのみであるため、具体的な内容を要約することはできません。\n\nしかし、タイトルから推測すると、この記事はAI駆動型開発において「何を標準化すべきか」という重要な課題に焦点を当てていると考えられます。具体的には、AWS AI-DLCとNexus Architectという二つの異なるソリューションやアプローチを比較検討し、AI開発のプロセス、ツール、データ管理、モデル運用など、標準化がもたらすメリットや具体的な方法論について議論していると推測されます。記事を読めば、これらのツールの具体的な比較ポイントや、標準化すべき具体的な側面、および関連する重要な数字が明らかになるでしょう。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-17T14:59:27.813082"
-  },
-  {
-    "source": "Qiita",
-    "title": "非同期タスクの終了コードまで制御する CLI画像生成 のシェルスクリプト実装メモ",
-    "link": "https://qiita.com/lastlight/items/586427831e3a17a485c3",
-    "summary": "この記事は、静的なWebサイトやプロトタイプ向けにダミー画像を大量に生成する際の手間を省くため、CLI画像生成ツールをシェルスクリプトに組み込む自動化手法について解説しています。しかし、画像生成APIの多くは非同期ジョブであるため、単純なリトライではタイムアウトやネットワーク切断時にリクエストが重複し、クレジットを無駄にするリスクがあります。本記事では、この問題を回避し、CIやローカルスクリプトへツールを堅牢に組み込むための、終了コードの分岐設計とタスクIDベースの再取得パターンを整理しています。検証環境としてNode.js 18以上を前提としています。",
-    "category": "DX・業務改善",
-    "content_type": "article",
-    "collected_at": "2026-11-17T14:59:39.948778"
-  },
-  {
-    "source": "ITmedia",
-    "title": "規制の厳しい業界でAIエージェントをどう導入する？　MicrosoftとIBMが発表した基盤「3つの特徴」",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/17/news015.html",
-    "summary": "IBMとMicrosoftは、規制の厳しい業界向けにAIエージェントの実証から本番運用への移行を支援する業界特化型基盤「Imagine Enterprise」を発表しました。この基盤は、6000種類を超える構築済みエージェントやアセットを提供することで、企業のAI導入を促進します。これにより、企業は一からAIエージェントを構築したり、既存システムを置き換えたりすることなく、効率的にAI技術を導入・活用することが可能になります。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-17T04:14:09.530446"
   }
 ]
