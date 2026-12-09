@@ -1,5 +1,32 @@
 [
   {
+    "source": "GIGAZINE",
+    "title": "Thunderbirdでメール作成や転送の前に差出人アドレスを必ず選ばせて誤送信を防ぐアドオン「Identity Chooser」",
+    "link": "https://gigazine.net/news/20261209-identity-chooser/",
+    "summary": "Thunderbird\n向けのアドオン「Identity Chooser」は、メールの作成や転送の際に必ず登録済みの差出人一覧を表示させ、毎回手動で選択させることで誤送信を防ぎます。仕事用やプライベート用など複数のメールアドレスを使い分ける際、デフォルト設定のまま別の差出人から送信してしまうミスを防止できます。自動切り替えに頼らず、明示的にアドレスを選ばせたい場合に便利なツールです。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-09T19:30:49.491852"
+  },
+  {
+    "source": "Zenn",
+    "title": "AIの予約投稿が、予定より9時間早く出た。通知の名前の時刻は日本時間で、予定は世界標準時だった",
+    "link": "https://zenn.dev/ai_shihan/articles/6ced6f726f6a9a",
+    "summary": "提供された記事の内容をまとめると以下の通りです。\n\nAIによる予約投稿が予定より9時間早く公開されるトラブルが発生しました。原因は、通知に表示された時刻が日本時間であったのに対し、予約設定は世界標準時（UTC）で行われていたことによるものです。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-09T19:30:56.765665"
+  },
+  {
+    "source": "Qiita",
+    "title": "プログラミング知識ゼロ生成AIでカナ入力アドベンチャーゲーム開発",
+    "link": "https://qiita.com/Junji_Suzuki_JBOYSOFT/items/14e5679e73b34dbfe420",
+    "summary": "提供された記事の冒頭部分を3文で要約します。\n\n東京世田谷区在住の「用賀じゅんちゃんおじさん」が、プログラミング知識ゼロの状態から、無料の生成AI「Gemini」を使って\nカナ入力アドベンチャーゲームの開発に挑戦する記事です。Geminiの利用にあたっては、利用規約や免責事項を各自で確認するよう注意が促されています。具体的な開発手順として、完成させたプロンプト（日本語の指示文）をGeminiの入力欄に貼り付けて送信する方法が紹介されています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-09T19:31:05.651317"
+  },
+  {
     "source": "ITmedia",
     "title": "深刻な脆弱性が9カ月で4倍　Datadogに聞く急増の理由と日本企業の課題",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news029.html",
@@ -1321,32 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "news",
     "collected_at": "2026-11-18T03:13:50.404659"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "サイコパシーやサディズムの傾向がある人は初回のデートで異性から高い評価を受ける可能性",
-    "link": "https://gigazine.net/news/20261118-psychopathy-sadism-more-appealing-dates/",
-    "summary": "一般的に忌避されがちなサイコパシー（精神病質）やサディズム（他人に苦痛を与えることを楽しむ性質）といった特性が、異性からの評価に意外な影響を与える可能性が示されました。ある実験では、異性愛者の男女が短時間会話した際、これらの特性が高い人ほど、初対面の異性から高い評価を受けやすいことが明らかになりました。この結果は、一見ネガティブな特性が、初回のデートのような短い交流においては魅力的に映ることがあるという興味深い洞察を提供しています。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-11-18T03:13:57.453907"
-  },
-  {
-    "source": "Zenn",
-    "title": "AI時代のサイバー防御にデセプションは有効なのか――ローカルLLMを使って実験してみた",
-    "link": "https://zenn.dev/masuda_masuo/articles/2026-11-18-ai-deception-lab",
-    "summary": "この記事は、AIが関与する現代のサイバー攻撃に対し、デセプション（欺瞞技術）がどの程度有効な防御策となるかを検証しています。具体的には、ローカルに構築された大規模言語モデル（LLM）を攻撃者の役割に見立て、デセプション環境に対する反応を実験しました。この実験を通じて、AIを活用した攻撃に対するデセプション技術の有効性やその可能性、課題を探求しています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-18T03:14:05.866100"
-  },
-  {
-    "source": "Qiita",
-    "title": "【Ignite 2026 速報】Microsoft Foundry アップデートまとめ（継続的改善、Copilot harness、Microsoft IQ、GPT-6.2 ほか）",
-    "link": "https://qiita.com/nohanaga/items/d32af11646d3cb755f19",
-    "summary": "Microsoft Ignite 2026で発表されたMicrosoft Foundryの主要アップデートは、「継続的改善」に焦点を当てています。これは、デプロイ後のAIエージェントのパフォーマンスを、本番環境でのトレースや専門家フィードバックに基づいて評価・最適化・再学習するサイクルを確立するものです。この継続的改善ループは、確立、特定、最適化、検証の4つのステップで構成され、「Insights」機能はGA（一般提供）として、Agent Optimizerの新機能などはプレビューとして提供されます。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-18T03:14:15.538681"
   }
 ]
