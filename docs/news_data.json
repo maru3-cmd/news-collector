@@ -1,5 +1,32 @@
 [
   {
+    "source": "GIGAZINE",
+    "title": "5000時間以上ある膨大なインターネットアーカイブのライブラリをテレビっぽく40チャンネルで24時間再生する「SPELUNKR」",
+    "link": "https://gigazine.net/news/20261210-spelunkr/",
+    "summary": "「SPELUNKR」は、インターネットアーカイブにある5000時間以上の膨大な映像やVHS録画を、40のテーマ別チャンネルで24時間ライブ同期再生する無料サービスです。動画配信サービスのように自分で作品を選ぶのではなく、かつてのテレビのようにチャンネルを合わせて偶然の映像との出会いを楽しむことができます。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-10T21:29:37.708244"
+  },
+  {
+    "source": "Zenn",
+    "title": "# Bee Admin 開発記録 第三弾",
+    "link": "https://zenn.dev/narasuzume/articles/92a77072f1475d",
+    "summary": "提供された記事の内容はタイトルのみであり、具体的な本文が含まれていないため、要約を作成することができません。記事の本文をご提示いただければ、3〜4文で簡潔に要約いたします。",
+    "category": "開発・プログラミング",
+    "content_type": "article",
+    "collected_at": "2026-12-10T21:29:43.551161"
+  },
+  {
+    "source": "Qiita",
+    "title": "Seedance 3.0を使った4K AI動画生成の実践ガイド：プロンプト設計とマルチショット制御",
+    "link": "https://qiita.com/seedance3video/items/0a80d3fb75ae580cb233",
+    "summary": "提供された記事の要約は以下の通りです。\n\nこの記事では、テキストや参照画像から最大4Kの映像とネイティブ音声を同時に生成できる「Seedance 3.0 AI動画ジェネレーター」の実践的なプロンプト設計とワークフローについて解説しています。テキストからの動画生成（Text to Video）では、「被写体・動作・背景・カメラワーク・環境音」の順でプロンプトを構成することで、安定して狙い通りのカットが得られます。また、静止画の構図を活かして動画化する画像からの動画生成（Image to Video）機能も使い分けることが可能です。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-10T21:29:50.423663"
+  },
+  {
     "source": "ITmedia",
     "title": "Microsoftの12月更新、悪用済みで「修正なし」の脆弱性が1件　緩和策が必要な製品は",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news027.html",
@@ -1321,32 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-11-19T14:46:56.702931"
-  },
-  {
-    "source": "ITmedia",
-    "title": "PHPが再び重大脆弱性を修正へ　10月の“緊急対応”と今回は何が違うのか",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/19/news048.html",
-    "summary": "PHPのセキュリティチームは、サポート中の全バージョンに影響する新たな脆弱性の修正を予告しました。この修正は日本時間2026年11月19日夜に公開される予定です。最も高い深刻度は「Critical」とされていますが、該当する条件は限定的とのことです。",
-    "category": "セキュリティ",
-    "content_type": "news",
-    "collected_at": "2026-11-19T02:52:46.756731"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "Metaは10代のInstagramの利用を促進する「プロジェクト・グリフィンドール」を実施していた",
-    "link": "https://gigazine.net/news/20261119-meta-insgtagram-project-gryffindor/",
-    "summary": "Metaが10代のInstagram利用促進のため、「プロジェクト・グリフィンドール」という戦略を実施していたことが明らかになりました。このプロジェクトは、Instagramに「学校バッジ」を導入し、同じ学校の子どもたちのつながりを可視化することで、定着率を高めることを目的としていました。この事実は、Instagramが子どもを取り込んで食い物にしていると訴える裁判手続きで判明し、Metaへの追及がさらに強まるとみられています。",
-    "category": "ビジネス・戦略",
-    "content_type": "news",
-    "collected_at": "2026-11-19T02:52:53.983107"
-  },
-  {
-    "source": "Zenn",
-    "title": "Claude Code の hooks 実例｜危ないコマンドの確認・push 前の鍵チェック・読まずに動いたら止める",
-    "link": "https://zenn.dev/orectic/articles/claude-code-hooks-guard-examples",
-    "summary": "本記事は、AIコードアシスタント「Claude Code」を利用する際に、Git hooksを活用してコードの安全性を確保する具体的な実例を紹介しています。その実例として、ユーザーが意図せず危険なコマンドを実行しようとした際に警告・阻止する機能や、Git push前に秘密鍵などの重要な情報が誤ってコミットされていないかを自動でチェックする仕組みが挙げられています。さらに、生成されたコードやスクリプトの内容を十分に確認せずに実行しようとした場合に、不慮の事故を防ぐために処理を停止させる機能も示されています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-19T02:53:02.147836"
   }
 ]
