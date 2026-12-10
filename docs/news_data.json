@@ -1,5 +1,41 @@
 [
   {
+    "source": "ITmedia",
+    "title": "Microsoftの12月更新、悪用済みで「修正なし」の脆弱性が1件　緩和策が必要な製品は",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news027.html",
+    "summary": "Microsoftは2026年12月の月例セキュリティ更新プログラムを公開し、Windows 11など10製品ファミリーの「緊急」の脆弱性を修正しました。しかし、既に悪用が確認されているにもかかわらず今回の更新で修正されなかった脆弱性も1件存在しています。そのため、対象となる製品についてはMicrosoftが提示する緩和策を講じる必要があります。（3文）",
+    "category": "セキュリティ",
+    "content_type": "news",
+    "collected_at": "2026-12-10T10:03:55.722175"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "学生がClaude Fable 5.2を使いわずか5時間で新たな準惑星候補を特定",
+    "link": "https://gigazine.net/news/20261210-ai-find-dwarf-planet/",
+    "summary": "ある博士課程の学生が、AI「Claude Fable 5.2」に天文台の撮影画像を読み込ませ、新たな準惑星候補の特定に成功しました。作業にかかった時間はわずか5時間でした。AIを活用することで、天体観測データの分析が大幅に効率化できる事例として注目されています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-10T10:04:00.946859"
+  },
+  {
+    "source": "Zenn",
+    "title": "お互い良くしたいのに、どうして相手の話を聞きたくなくなるのか",
+    "link": "https://zenn.dev/satto_workspace/articles/when-disagreement-feels-like-rejection",
+    "summary": "ご提示いただいた記事はタイトルと見出しのみで具体的な本文が含まれていないため、一般的な心理学的・コミュニケーションの観点から推測して要約します。\n\nお互いを良くしたいという善意があるにもかかわらず、相手の話を聞けなくなるのは、自分の正しさや意見をわかってほしいという防衛本能が働くためです。相手の意見を受け入れることが自身の否定や敗北のように感じられてしまうことが、対話を難しくする主な原因となります。この壁を乗り越えるためには、まず相手の意図を否定せずに受け止める姿勢を持つことが重要です。\n\n※もし具体的な本文のテキストをご提供いただける場合は、その内容に基づ\nいた正確な要約を作成いたしますので、再度貼り付けてお知らせください。",
+    "category": "その他",
+    "content_type": "article",
+    "collected_at": "2026-12-10T10:04:08.613258"
+  },
+  {
+    "source": "Qiita",
+    "title": "並列実行しているエージェントの管理がしんどいので、AIに任せる",
+    "link": "https://qiita.com/Gaakuu/items/f36e5e8ffc4eb92bf348",
+    "summary": "提供された記事の前半部分によると、著者は複数のAIエージェント（Claude Code）を並列稼働させて仕事を効率化する中で、人間がボトルネックになる課題に直面しています。具体的には、最大6つ以上のセッションが同時に動き、待ち時間に次々と新しい指示を出していると、各エージェントからの承認依頼が人間に殺到して管理しきれなくなっています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-10T10:04:13.696168"
+  },
+  {
     "source": "GIGAZINE",
     "title": "Thunderbirdでメール作成や転送の前に差出人アドレスを必ず選ばせて誤送信を防ぐアドオン「Identity Chooser」",
     "link": "https://gigazine.net/news/20261209-identity-chooser/",
@@ -1312,41 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-11-19T02:53:02.147836"
-  },
-  {
-    "source": "Qiita",
-    "title": "Museで自分専用AI秘書を作る方法｜人格ファイル4つとメモリ設計で性格がブレない秘書を育てる実践入門",
-    "link": "https://qiita.com/sakutto-panda/items/1ede8f959d729a71a316",
-    "summary": "Museを使って自分専用のAI秘書を構築する際、記事では1枚の大きなプロンプトではなく、4つの人格ファイルに分割する方法を推奨しています。IDENTITY（何者か）、SOUL（口調）、USER（記憶）、AGENTS（行動）と役割を分けることで、秘書の性格がブレにくくなり、修正も容易になります。\n\nこのアプローチにより、AIは毎回同じ説明を求めることなく安定した応答と行動を継続でき、実践例として架空のAI秘書「澪（みお）」の運用方法が紹介されています。このファイル設計は、名前や口調を変えればそのまま自分のAI秘書に適用可能です。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-19T02:53:10.603203"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "無料でIntel・AMD・NVIDIAのGPUを使ってQwen3.8-Flash-Nextをローカルで動かせる「XeStrata」",
-    "link": "https://gigazine.net/news/20261118-xestrata/",
-    "summary": "「XeStrata」は、1250億パラメーターのAIモデル「Qwen3.8-Flash-Next」を一般的なPCでローカル実行できる、無料のオープンソースソフトウェアです。これは、既存の「Strata」をベースに、GPUの計算処理をオープンな標準規格「SYCL」で書き直すことで開発されました。その結果、Intel製GPUへの対応が実現し、Intel・AMD・NVIDIA製のあらゆるGPUを共通のコードで扱えるようになります。これにより、幅広いユーザーが高性能AIモデルを手軽に利用できるようになります。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-18T14:40:59.378299"
-  },
-  {
-    "source": "Zenn",
-    "title": "Copilot が「承認推奨」とした PR に、マイグレーションを止める穴があった。AI のレビューを 3 段に重ねる",
-    "link": "https://zenn.dev/tzp/articles/eecb5507534410",
-    "summary": "Copilotが「承認推奨」としたプルリクエスト（PR）に、システム移行（マイグレーション）を停止させる深刻なバグが発見されました。この事例は、AIによるコードレビューの信頼性における課題を浮き彫りにしました。対応策として、AIによるレビュープロセスを「3段に重ねる」という多層的な検証体制が導入され、品質保証の強化が図られます。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-18T14:41:07.726975"
-  },
-  {
-    "source": "ITmedia",
-    "title": "わが社はChatGPTでどう紹介されている？　OpenAIが企業向けの確認機能を提供開始",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/18/news022.html",
-    "summary": "多くの企業がChatGPTによる自社の紹介内容を把握したいというニーズに応え、OpenAIは企業向けの確認機能をβ版で提供開始しました。この新機能により、企業はChatGPTが自社をどのように説明しているかを知ることができます。さらに、米国の対象企業は、自社のAIエージェントをChatGPT広告のリンク先に設定することも可能になります。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-18T03:13:50.404659"
   }
 ]
