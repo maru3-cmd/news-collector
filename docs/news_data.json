@@ -1,5 +1,41 @@
 [
   {
+    "source": "ITmedia",
+    "title": "退会者データまで流出する時代、退職者のIDは「いつ」止まる？　経営層と現場で食い違う答え",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news021.html",
+    "summary": "退会者や削除済みデータの漏えい事例が相次ぐ中、退職者のアカウント停止時期を巡り、経営層とIT部門の回答に食い違いがあることがイエソドの調査で判明しました。退職した社員のIDが「いつ」止まるのかという管理体制において、経営層と現場の間で認識のズレが生じている現状が浮き彫りになっています。",
+    "category": "ビジネス・戦略",
+    "content_type": "news",
+    "collected_at": "2026-12-11T11:14:37.340275"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "「史上最悪のレンタカー体験」をブロガーが告白",
+    "link": "https://gigazine.net/news/20261211-worst-car-rental-ever/",
+    "summary": "ブロガーのロンさんが、「史上最悪のレンタカーを借りることになった」と自身の体験を告白しています。具体的なトラブルの詳細は記されていませんが、最悪だと形容されるほどの強烈なレンタカー体験をしたことが報告されています。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-11T11:14:42.003733"
+  },
+  {
+    "source": "Zenn",
+    "title": "Canvaの新AI「Cora」で、記事画像づくりはどこまで任せられるか",
+    "link": "https://zenn.dev/potechio/articles/7245726b3fa5fd",
+    "summary": "提供された記事の内容がタイトルのみとなっているため、可能な範囲で以下のように要約します。\n\nCanvaの新AI「Cora」の登場により、記事制作における画像作成業務をどこまで自動化・お任せできるのかが注目されています。「Cora」がどれほどの手間を削減し、デザインのクオリティを維持できるのかが検証のポイントです。具体的な数字や詳細な機能については、今後の検証やさらなる情報の公開が待たれる段階です。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-11T11:14:47.611314"
+  },
+  {
+    "source": "Qiita",
+    "title": "HappyWan vs Seedance 2.6（45秒・70参照）プレリリース整理と現行API実装ワークフロー",
+    "link": "https://qiita.com/beatapi/items/abf9cdc61797a9993e56",
+    "summary": "この記事では、2026年12月に予告された新型動画生成AI「Seedance 2.6」（45秒ワン\nテイク、最大70参照、キャラ維持）が、現時点では商用APIモデルIDや単価が未確定のプレリリース段階であると注意喚起しています。一方で、今すぐ本番利用可能な「HappyWan」（4〜45秒・1080p・最大70参照）や「Seedance 2.5 / 2.5 Flash」の技術仕様と円換算コストに基づいた実装ワークフローを解説しています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-11T11:14:54.716617"
+  },
+  {
     "source": "GIGAZINE",
     "title": "5000時間以上ある膨大なインターネットアーカイブのライブラリをテレビっぽく40チャンネルで24時間再生する「SPELUNKR」",
     "link": "https://gigazine.net/news/20261210-spelunkr/",
@@ -1312,41 +1348,5 @@
     "category": "開発・プログラミング",
     "content_type": "article",
     "collected_at": "2026-11-20T02:45:19.101643"
-  },
-  {
-    "source": "ITmedia",
-    "title": "認証なしでリモートコード実行の恐れ、Javaに脆弱性「Java4Shell」　JiraやJenkinsで攻撃実証の報告も",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/19/news055.html",
-    "summary": "米CISAとIPAは、認証なしでリモートコード実行（RCE）の恐れがあるJavaの脆弱性「Java4Shell」について注意喚起を公開しました。この脆弱性はJavaの実行環境に影響を与え、JiraやJenkinsといった環境での攻撃実証も報告されています。組織に対し、この修正プログラムを直ちに適用するよう強く求めています。",
-    "category": "セキュリティ",
-    "content_type": "news",
-    "collected_at": "2026-11-19T14:46:31.282785"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "録音の文字起こし・リアルタイム文字起こし・テキストの音声読み上げができる「speech.cpp」はGPU不要でCPUだけで動作可能",
-    "link": "https://gigazine.net/news/20261119-speech-cpp/",
-    "summary": "「speech.cpp」は、録音やリアルタイムでの文字起こし、テキストの音声読み上げができる日本語特化型の無料オープンソースツールです。\nこのツールは、GPUを必要とせずCPUだけで動作し、ブラウザから手軽に利用できる点が特徴です。\n具体的には、日本語音声認識AI「Haas-ja-v1.0」と音声合成AI「Irodori-TTS」などを統合して提供されています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-19T14:46:38.714725"
-  },
-  {
-    "source": "Zenn",
-    "title": "Decision Model「H2O Lightning」を試してみる：Colabで注文と納品書の画像を照合する",
-    "link": "https://zenn.dev/nakanishitf/articles/9d946756c074d4",
-    "summary": "本記事は、Decision Model「H2O Lightning」をGoogle Colab上で活用し、注文書と納品書の画像データを自動的に照合する試みを解説しています。これは、AIや機械学習を用いて、従来の文書照合業務に内在する手間やエラーリスクを削減し、効率化と精度向上を図るための実践的な検証です。異なる形式の文書間での情報の一致を正確に判断するモデルの構築と評価に焦点を当てており、経理や業務プロセスの自動化に貢献する可能性を探ります。記事の内容からは具体的な数値は読み取れません。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-19T14:46:47.919875"
-  },
-  {
-    "source": "Qiita",
-    "title": "NVIDIA Brev の侵害と、AI 開発プラットフォームが「狩られた」1 か月",
-    "link": "https://qiita.com/0xNurstar/items/2838925283717c174534",
-    "summary": "NVIDIAのGPU仮想マシン向けプラットフォームBrevが、16日間にわたる不正アクセスを受け、顧客VMへのSSHキー漏洩の可能性が浮上しました。NVIDIAはすでにキーをローテーションし、悪用証拠はないと発表しています。\n\nしかし、これは単発のインシデントではなく、10月初旬から11月中旬にかけてBrevを含め十数社のAI開発プラットフォームが同様の侵害を公表しています。これらの攻撃の共通の標的は、開発者がマシン上に残しているクレデンシャルであるとされています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-19T14:46:56.702931"
   }
 ]
