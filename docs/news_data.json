@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "Microsoft「.NET Framework」の脆弱性悪用が拡大　適用済みでも必要な確認とは",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/12/news007.html",
+    "summary": "Microsoftの「.NET Framework」に発見された脆弱性の悪用が、公表直後から急速に拡大しており、日米の公的機関が対応を呼び掛けています。企業などの組織は、更新プログラムを適用するだけでなく、それに伴う必要な確認作業を実施することが強く求められています。",
+    "category": "セキュリティ",
+    "content_type": "news",
+    "collected_at": "2026-12-11T22:31:29.481112"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "「XBOXをボイコットしよう」とBig Walkの開発元がThe Game Awardsの受賞スピーチで発言、Microsoftも声明を発表",
+    "link": "https://gigazine.net/news/20261212-xbox-responds-big-walk-creator-boycott-call/",
+    "summary": "「The Game Awards」にて、協力型マルチプレイヤーゲーム「Big Walk」がGames for Impact賞を受賞しました。その授賞式のスピーチで、開発元であるHouse Houseの共同創設者ジェイク・ストラッサー氏が「XBOXをボイコットしよう」と発言し、大きな話題となっています。この発言を受け、Microsoft側も声明を発表する事態となっています。",
+    "category": "開発・プログラミング",
+    "content_type": "news",
+    "collected_at": "2026-12-11T22:31:34.901911"
+  },
+  {
+    "source": "Zenn",
+    "title": "セルフホスト版 WordPress 向け MCP サーバーを TypeScript で自作｜誤爆防止ガード〜実サイト検証ログ",
+    "link": "https://zenn.dev/nurutto_ai/articles/20261210-wp-mcp-server-typescript",
+    "summary": "ご提示いただいた記事のタイトル・内容に基づき、3文で要約します。\n\nこの記事では、セルフホスト版WordPress向けのMCP（Model Context Protocol）サーバーをTypeScriptで自作した検証ログが紹介されています。AIからの誤操作を防ぐための「誤爆防止ガード」の仕組みが実装されている点が重要なポイントです。実際のライブサイトでの検証を通じて、安全にWordPressを操作・連携させるための具体的なアプローチが解説されています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-11T22:31:40.035746"
+  },
+  {
+    "source": "Qiita",
+    "title": "Muse 招待コード TP11V4",
+    "link": "https://qiita.com/farliitoo/items/fbdcbfa8361f2d629379",
+    "summary": "「Muse」はメール確認やタスク整理をサポートするパーソナルAIエージェントです。アカウント作成後48時間以内に招待コード「TP11V4」を入力すると、双方に10億トークンが付与されます。利用には、公式サイト（muse.ai/join）またはアプリからアカウント作成を行い、設定画面からコードを適用します。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-11T22:31:44.758487"
+  },
+  {
+    "source": "ITmedia",
     "title": "退会者データまで流出する時代、退職者のIDは「いつ」止まる？　経営層と現場で食い違う答え",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news021.html",
     "summary": "退会者や削除済みデータの漏えい事例が相次ぐ中、退職者のアカウント停止時期を巡り、経営層とIT部門の回答に食い違いがあることがイエソドの調査で判明しました。退職した社員のIDが「いつ」止まるのかという管理体制において、経営層と現場の間で認識のズレが生じている現状が浮き彫りになっています。",
@@ -1312,41 +1348,5 @@
     "category": "開発・プログラミング",
     "content_type": "article",
     "collected_at": "2026-11-20T14:28:27.140693"
-  },
-  {
-    "source": "ITmedia",
-    "title": "「名ばかりFDE」を見抜けるか？　依頼検討時に確認したい10項目",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/20/news028.html",
-    "summary": "「名ばかりFDE」と称されるAI導入支援サービスの実態に対し、エンジニアが現場で開発しているかどうかに疑問が呈されています。AI導入支援を手掛けるゴムマリは、信頼できるサービスを見抜くための依頼前に確認すべき10項目を整理しました。同社は国内40社の公式サイトでの記載状況を調査し、その結果を公表しており、IT部門が見積もり時に確認すべき重要なヒントとなります。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-20T02:44:51.243315"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "Windows PCを複数台接続して1個のAI処理クラスターとして扱う機能「RDMA over USB4」をMicrosoftが発表、USBケーブルのみで接続可能で専用機材不要",
-    "link": "https://gigazine.net/news/20261120-rdma-over-usb4-windows/",
-    "summary": "Microsoftは、Windows PCをUSB4ケーブルで相互接続する新機能「RDMA over USB4」を発表しました。これにより、複数のPCのメモリやGPU計算能力を共有し、単一のAI処理クラスターとして機能させることが可能になります。この機能は、大型AIモデルの処理を高速化することを目的としており、専用機材が不要でUSBケーブルのみで手軽に接続できます。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-20T02:44:58.468911"
-  },
-  {
-    "source": "Zenn",
-    "title": "長尺AI動画は「一発生成」から「AI制作チーム」へ――Googleが公開した4つのマルチエージェント研究",
-    "link": "https://zenn.dev/humanos_lab/articles/97f578b0eb47db",
-    "summary": "Googleは、長尺AI動画の制作アプローチが、これまでの「一発生成」から、複数のAIが連携する「AI制作チーム」によるものへと大きく転換していることを発表しました。\nこの新しいパラダイムでは、個々のAIが専門的な役割を分担し、複雑なタスクを協調的に処理することで、より高品質で長い動画の生成を目指します。\n具体的には、Googleがこの方向性を示す**4つのマルチエージェント研究**を公開し、AI動画制作の未来像を提示しています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-20T02:45:08.833918"
-  },
-  {
-    "source": "Qiita",
-    "title": "Motion Control AIでキャラクター画像に動画の動きを転送する",
-    "link": "https://qiita.com/haoli197654/items/806b07005599614e9676",
-    "summary": "「Motion Control AI」は、キャラクター画像（写真、アバター、イラストなど）に参考動画のダンスやジェスチャーといった動き、タイミング、カメラリズムを転送するAI動画生成サービスです。ブラウザ上でキャラクター画像とモーション動画を入力するだけで、新たなキャラクター動画を生成できます。\n\nこれにより、TikTokやReels向けのキャラクター動画や広告案を効率的に試作可能。出力品質、向き、背景、プロンプトなどの設定も細かく調整でき、開発者向けのAPIも提供されています。",
-    "category": "開発・プログラミング",
-    "content_type": "article",
-    "collected_at": "2026-11-20T02:45:19.101643"
   }
 ]
