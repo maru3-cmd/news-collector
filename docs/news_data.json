@@ -1,5 +1,32 @@
 [
   {
+    "source": "GIGAZINE",
+    "title": "3種類の主要プラグを搭載＆最大100Wの高出力に対応で海外でもコンパクトに複数の機器を同時充電できる「Anker Nano Universal Charger(4-in-1, 100W, Display)」レビュー",
+    "link": "https://gigazine.net/news/20261212-anker-nano-universal-charger/",
+    "summary": "Ankerは2026年11月24日に、世界各国の主要な3種類のプラグに対応したユニバーサルチャージャー「Anker Nano Universal Charger (4-in-1, 100W, Display)」を発売しました。本製品は最大100Wの高出力に対応し、複数の機器を同時にコンパクト充電することが可能です。さらに、リアルタイムの情報を確認できるディスプレイも搭載されており、海外旅行や出張に最適なアイテムとなっています。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-12T11:35:50.701496"
+  },
+  {
+    "source": "Zenn",
+    "title": "留保を埋めにいったら、また別の壁が見えた：出典検証の続編",
+    "link": "https://zenn.dev/penguin_2026/articles/506019c8f743ec",
+    "summary": "ご提示いただいた記事はタイトルと内容が同一であり、具体的な本文が含まれていないため詳細な要約を作成することができません。\n\n一般的な文脈として推測すると、この記事は「ある主張や情報の留保（確認不足な点）を解消するために出典の検証を行ったところ、さらなる新たな課題や疑問（別の壁）に直面した」というプロセスを報告する内容となっています。記事のURLや本文をご提供いただければ、記載されている重要なポイントや数字を含めて3〜4文で改めて要約いたします。",
+    "category": "その他",
+    "content_type": "article",
+    "collected_at": "2026-12-12T11:35:55.935736"
+  },
+  {
+    "source": "Qiita",
+    "title": "GEO対策（AI検索対策）とは？SEOとの違いを解説",
+    "link": "https://qiita.com/geocheck_teck/items/99a54f8d494342cbe5d2",
+    "summary": "GEO対策（Generative Engine Optimization）とは、ChatGPTやGeminiなどの生成AIが回答を生成する際、自社サイトを引用・参照してもらうための「AI検索対策」です。従来のSEOがGoogleなどの検索順位向上を目的とするのに対し、GEO対策はAIに「引用元として選ばれる」ことを目指します。生成AIが情報の提示主流になりつつある今、AIに引用されなければユーザーに情報を届けられないため、必要性が高まっています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-12T11:36:01.045501"
+  },
+  {
     "source": "ITmedia",
     "title": "Microsoft「.NET Framework」の脆弱性悪用が拡大　適用済みでも必要な確認とは",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/12/news007.html",
@@ -1321,32 +1348,5 @@
     "category": "セキュリティ",
     "content_type": "news",
     "collected_at": "2026-11-20T14:28:00.917653"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "VPN通信に使うWireGuardやOpenVPNをターミナルUIの1画面で管理できる「Vortix」、マルチトンネル制御・リアルタイムテレメトリ・リークガード機能を搭載",
-    "link": "https://gigazine.net/news/20261120-vortix/",
-    "summary": "複数のVPN（WireGuard、OpenVPNなど）利用時に生じる煩雑な管理や状態確認の課題を解決するため、無料のオープンソースツール「Vortix」が登場しました。Vortixは、ターミナルUIの1画面で複数のVPN接続を一元的に管理し、通信速度や遅延をリアルタイムで監視できます。さらに、情報漏えいの検出やVPN切断時の通信遮断（リークガード）機能も搭載し、セキュリティと利便性を向上させます。",
-    "category": "セキュリティ",
-    "content_type": "news",
-    "collected_at": "2026-11-20T14:28:08.933537"
-  },
-  {
-    "source": "Zenn",
-    "title": "質問と一緒に、図と表を使った説明ページをブラウザに表示する grill skill「show-and-grill」",
-    "link": "https://zenn.dev/kamo78/articles/show-and-grill-visual-design-interview",
-    "summary": "「show-and-grill」は、質問と一緒に図や表を用いた説明ページをブラウザに表示するgrill skillです。このスキルは、ユーザーが質問に対してより深く理解できるよう、視覚的な補助情報を提供します。質問内容と関連性の高い説明を即座に参照できるため、情報伝達の効率化を図ります。これにより、複雑な内容も分かりやすく伝えることが可能になります。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-11-20T14:28:18.374930"
-  },
-  {
-    "source": "Qiita",
-    "title": "README とドキュメントのライセンス表記、そして盗用チェックの考え方",
-    "link": "https://qiita.com/zhouxb2025/items/3a55aff9d023881907e5",
-    "summary": "この記事は、OSSのREADMEなどドキュメントを参考にする際、ライセンスと著作権を考慮する必要性を解説しています。筆者は、人気ライブラリのREADMEの\"Contributing\"セクションをMITライセンスだからとほぼコピーした際、「MITでも元の著作権表記が必要」と指摘された経験から、ドキュメントのライセンス問題を整理しました。\n\nREADMEを含むドキュメントも、コードと同様にMITやApache-2.0、またはCC BYといったライセンスで保護されており、無断でコピーすると著作権侵害となる可能性があります。特にMITライセンスの場合、元の著作権表示を保持して利用する義務があり、これはドキュメントの文章にも適用される重要なポイントです。",
-    "category": "開発・プログラミング",
-    "content_type": "article",
-    "collected_at": "2026-11-20T14:28:27.140693"
   }
 ]
