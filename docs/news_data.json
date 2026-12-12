@@ -1,6 +1,33 @@
 [
   {
     "source": "GIGAZINE",
+    "title": "OpenAIのサム・アルトマンCEOが開発中のAIデバイスについて発表時期を延期する方針を示唆",
+    "link": "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/",
+    "summary": "OpenAIのサム・アルトマンCEOは、ジョナサン・アイブ氏と共同で開発している新しいAIデバイスについて、計画を翻して2026年内に発表しない方針を示唆しました。このデバイスは、一時は2026年内の発表が予定されていましたが、時期の延期が決定された形となります。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-12T21:08:09.827802"
+  },
+  {
+    "source": "Zenn",
+    "title": ".NET 11の新しいBlazor AIコンポーネントとOllamaでチャット画面を作る",
+    "link": "https://zenn.dev/wkznyt/articles/e30295ad331017",
+    "summary": "ご提示いただいた記事の内容（タイトルと本文）を基に、3文で要約します。\n\n.NET 11の新しいBlazor AIコンポーネントと、ローカル環境で動作するOllamaを組み合わせることで、チャット画面の開発が可能になります。本記事では、これらを利用したAIチャットアプリケーションの実装方法について解説しています。最新のフレームワークとローカルLLMを活用した効率的な開発手法を学ぶことができます。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-12T21:08:14.769342"
+  },
+  {
+    "source": "Qiita",
+    "title": "qiitaで投稿して、直ぐに読まれるのは、なぜ。",
+    "link": "https://qiita.com/ohisama@github/items/d28a9dae48f39433ab00",
+    "summary": "Qiitaへの投稿後すぐにアクセスが集まるのは、新着記事がタイムラインやフォロー中のタグ一覧にリアルタイムで即座に掲載されるプラットフォームの構造が理由です。さらに、投稿直後の「いいね」や「ストック」によってトレンド欄にピックアップされることも、閲覧数が急増する要因となっています。また、人間だけでなく、システムや外部サービスの自動アクセス（Botなど）も閲覧数がすぐに伸びる一因となっています。",
+    "category": "その他",
+    "content_type": "article",
+    "collected_at": "2026-12-12T21:08:19.880377"
+  },
+  {
+    "source": "GIGAZINE",
     "title": "3種類の主要プラグを搭載＆最大100Wの高出力に対応で海外でもコンパクトに複数の機器を同時充電できる「Anker Nano Universal Charger(4-in-1, 100W, Display)」レビュー",
     "link": "https://gigazine.net/news/20261212-anker-nano-universal-charger/",
     "summary": "Ankerは2026年11月24日に、世界各国の主要な3種類のプラグに対応したユニバーサルチャージャー「Anker Nano Universal Charger (4-in-1, 100W, Display)」を発売しました。本製品は最大100Wの高出力に対応し、複数の機器を同時にコンパクト充電することが可能です。さらに、リアルタイムの情報を確認できるディスプレイも搭載されており、海外旅行や出張に最適なアイテムとなっています。",
@@ -1321,32 +1348,5 @@
     "category": "その他",
     "content_type": "news",
     "collected_at": "2026-11-21T02:55:08.555563"
-  },
-  {
-    "source": "Zenn",
-    "title": "MuseのAI秘書が忘れないメモリ設計の作り方｜3層に分けて古い決定と新しい決定の混線を防ぐ実践メモ",
-    "link": "https://zenn.dev/sktt_panda/articles/muse-memory-3layers",
-    "summary": "この記事は、MuseのAI秘書が情報を忘れずに機能するためのメモリ設計について解説しています。この設計は、古い決定と新しい決定が混線するのを防ぐために「3層」に分けて管理される点が特徴です。これによりAIの判断の一貫性が保たれ、実践的な課題解決を目指しています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-21T02:55:17.864493"
-  },
-  {
-    "source": "Qiita",
-    "title": "AI エージェント時代における評価駆動開発の優位性と大規模開発への拡張に関する調査",
-    "link": "https://qiita.com/hisashi-ito/items/ea31d324ac02f3fa5e4e",
-    "summary": "AIエージェントの普及により実装コストが劇的に低下したことで、特に非決定的で複雑なプログラム開発において「評価駆動開発（EDD）」の優位性が高まっています。EDDは一人や少人数での開発に適しており、本記事ではその進め方を整理します。さらに、OpenAIやAnthropicなどの公開資料を基に、大人数や多数のAIエージェントが関わる大規模な開発へEDDを拡張する際の課題と解決策を考察しています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-21T02:55:26.731626"
-  },
-  {
-    "source": "ITmedia",
-    "title": "nginxに深刻な脆弱性、遠隔からコードを実行される可能性も　「バージョン確認だけ」では不十分な理由",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/20/news039.html",
-    "summary": "Webサーバ「nginx」に、認証なしで遠隔からコードを実行される恐れのある深刻な脆弱性が発見されました。これに対処するため、修正版が公開されています。しかし、自社のサーバが安全かどうかの判断には、バージョン番号の確認だけでは不十分です。このため、システム管理者はバージョン情報以外の要素も確認し、適切な対策を講じる必要があります。",
-    "category": "セキュリティ",
-    "content_type": "news",
-    "collected_at": "2026-11-20T14:28:00.917653"
   }
 ]
