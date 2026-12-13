@@ -1,6 +1,33 @@
 [
   {
     "source": "GIGAZINE",
+    "title": "マクドナルドの「鬼滅の刃クルーセット」は小物入れにもなる炭治郎・善逸・伊之助のオリジナルフィギュア",
+    "link": "https://gigazine.net/news/20261214-mcdonalds-kimetsu-crew-set/",
+    "summary": "マクドナルドと『鬼滅の刃』がコラボした「鬼滅の刃クルーセット」の発売が決定しました。本商品は炭治郎、善逸、伊之助をモチーフにした小物入れとしても使えるオリジナルフィギュアです。2026年12月17日(木)から抽選販売の応募受付が開始され、翌18日(金)からはTVCMも放映されます。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-13T20:28:48.426868"
+  },
+  {
+    "source": "Zenn",
+    "title": "Claude CodeのMCPをapm listで棚卸し。1つ足りなかった",
+    "link": "https://zenn.dev/kazu_aiengineer/articles/apm-list-agent-config-inventory",
+    "summary": "この記事は、Claude CodeのMCP（Model Context Protocol）の環境を「apm list」コマンドで棚卸ししたところ、1つ足りないことが判明したという内容です。（本文が非常に短いため、概要も同様にシンプルになります）",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-13T20:28:53.541792"
+  },
+  {
+    "source": "Qiita",
+    "title": "【コピペ1回】インストール不要・完全オフラインで動く写真加工ツール「図形コンボ」を配布します ── チャット版 Gemini の Canvas だけで作った黒板・モザイク・吹き出しエディタ",
+    "link": "https://qiita.com/shu15511551/items/3d3f4b7ace73f3837348",
+    "summary": "この記事は、チャット版Geminiの「Canvas」機能のみで開発された、完全オフラインで動作する写真加工ツール「図形コンボ」を紹介するものです。HTMLファイル1枚のコードをコピーして保存するだけで、インストールや外部ライブラリの導入不要でブラウザ上で手軽に利用できます。画像はパソコン内だけで処理されるため、外部に送信される心配がなく、セキュリティ面も安心です。矢印の追加、モザイク処理、工事黒板の挿入などの簡単な編集作業を手間なく行えるのが特徴です。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-13T20:28:59.455849"
+  },
+  {
+    "source": "GIGAZINE",
     "title": "変形するにつれて硬化し続けるチタン合金を3Dプリンターで作製することに成功",
     "link": "https://gigazine.net/news/20261213-3d-print-titanium-alloy/",
     "summary": "香港科学技術大学の研究チームが、変形するにつれて硬化し続ける新しいチタン合金を3Dプリンターで作製することに成功しました。チタンおよびその合金は軽量で丈夫な反面、加工が難しいという欠点がありましたが、今回の3Dプリント技術がその克服につながる可能性があります。",
@@ -1321,32 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-11-22T01:46:53.645383"
-  },
-  {
-    "source": "Qiita",
-    "title": "2026年11月22日 今日のQiitaトレンド記事をポッドキャストで聴こう！",
-    "link": "https://qiita.com/ennagara128/items/70ce7e25f1122e7d56ce",
-    "summary": "Qiitaは、前日夜の最新トレンド記事をAIがポッドキャスト化し、毎日朝7時に更新するサービスを提供しています。これは通勤中などでの「ながら聴き」を想定しており、ユーザーからのフィードバックを募っています。例えば、2026年11月22日のトレンド記事では、Microsoft 365 CopilotがOneDriveファイルを直接編集できるようになった件などが取り上げられています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-22T01:47:02.533934"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "ヒヨコの脳細胞は酸素が極めて少なくても2時間以上生き延びる",
-    "link": "https://gigazine.net/news/20261121-chicken-brain-low-oxygen/",
-    "summary": "ウェイクフォレスト大学の研究により、ヒヨコの脳細胞は酸素が極めて少ない状態でも2時間以上にわたって電気信号を出し続けることが判明しました。これは、酸素不足で数分以内に一部が死に始める人間の脳細胞とは対照的です。この研究は、ヒヨコの脳組織が低酸素環境下で驚くべき生存能力を持つことを示しています。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-11-21T13:47:09.510989"
-  },
-  {
-    "source": "Zenn",
-    "title": "Museを使ってZOZOTOWNで買い物してみた",
-    "link": "https://zenn.dev/april_sugar/articles/muse-zozotown-shopping",
-    "summary": "この記事は、筆者がZOZOTOWNでAIファッションアシスタント「Muse」を使って買い物をした体験についてまとめています。\n\nMuseは、ユーザーの好みや閲覧履歴に基づき最適な商品を提案するZOZOTOWNの機能です。筆者は、このツールが実際の買い物においてどれほど効果的で便利であるかを検証した、そのプロセスと結果を紹介しています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-21T13:47:21.280446"
   }
 ]
