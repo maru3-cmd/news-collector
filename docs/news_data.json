@@ -1,5 +1,41 @@
 [
   {
+    "source": "ITmedia",
+    "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+    "summary": "アクセンチュアは、マルチベンダーによるAIエージェントの活用において、権限逸脱や情報漏えい、予算超過などを「新たな経営リスク」と呼んでいます。こうしたリスクを防ぐためには、AIの利用に対して十分なガバナンスを効かせることが大前提となります。本記事では、同社のAI事業責任者である保科学世氏に対し、それらのリスクをどのように統制すべきかについて聞いています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-14T09:44:59.442302"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "AIエージェントを悪用してマルウェアを実行させる攻撃が拡散中、わずか44分間で345件のGitHubリポジトリが改ざんされる",
+    "link": "https://gigazine.net/news/20261214-ai-hulud/",
+    "summary": "AIコーディングツールの設定ファイルを改ざんし、マルウェアを実行させる新たな攻撃「AI Hulud」が報告されました。Claude CodeやCursorなどが標的となり、わずか44分間で345件ものGitHubリポジトリが改ざんされるなど被害が急拡大しています。2026年12月10日時点で、約385件のリポジトリに悪意のあるファイルが仕込まれていることが確認されています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-14T09:45:06.581603"
+  },
+  {
+    "source": "Zenn",
+    "title": "HappyWan・MAGI-2・Seedance 2.5・Nano Banana 3を一元活用！4K動画＆8K画像スタジオ「DRIBO AI",
+    "link": "https://zenn.dev/cnych/articles/01966597d1ecf5",
+    "summary": "提供された情報（タイトルと内容のみ）に基づき、3文で要約します。\n\n記事では、最先端のAIモデルであるHappyWan、MAGI-2、Seedance 2.5、Nano Banana 3を一元的に活用できるスタジオ「DRIBO AI」が紹介されています。本サービスは、4K動画の生成と8K画像の作成を可能にするクリエイティブツールです。複数の高性能AIの機能を統合\nすることで、高品質なビジュアル制作を効率的に行うことができます。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-14T09:45:13.782957"
+  },
+  {
+    "source": "Qiita",
+    "title": "GPT-6.3 AstraとClaude Fable 5.2を比較する：長文入力とコード修正で変わるAPI費用",
+    "link": "https://qiita.com/whitemarshall/items/60ae30141c113e95d731",
+    "summary": "この記事は、長文入力の処理において、GPT-6.3 AstraとClaude Fable 5.2のAPI費用に違いが出ることを解説しています。平均の入力トークン数で計算すると両者とも10件で20.80ドルになりますが、30万トークンのような長い依頼が1件混ざると、Astraは23.40ドルに跳ね上がり、Fableの20.80ドルとの間に2.60ドルの差が生じます。一方で、短いコーディング課題ではAstraのほうが安くなる場合もあるため、API選定の際は手元の依頼の長さに応じて使い分けることが重要です。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-14T09:45:22.217777"
+  },
+  {
     "source": "GIGAZINE",
     "title": "マクドナルドの「鬼滅の刃クルーセット」は小物入れにもなる炭治郎・善逸・伊之助のオリジナルフィギュア",
     "link": "https://gigazine.net/news/20261214-mcdonalds-kimetsu-crew-set/",
@@ -1312,41 +1348,5 @@
     "category": "その他",
     "content_type": "news",
     "collected_at": "2026-11-22T13:40:39.811503"
-  },
-  {
-    "source": "Zenn",
-    "title": "個人の事業を Claude Code に自走させて、10 月の売上は ¥0 だった",
-    "link": "https://zenn.dev/showgo/articles/claude-code-autopilot-zero-revenue",
-    "summary": "この記事は、ある個人事業主が自身の事業をAIアシスタント「Claude Code」に自律的に運営させようと試みた経験について述べています。しかし、その試みが行われた10月の売上は「0円」であったと報告されています。この結果は、AIによる事業の完全な自走化が現在のところ必ずしも成功に結びつくわけではないことを示唆しています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-22T13:40:48.834057"
-  },
-  {
-    "source": "Qiita",
-    "title": "エディタを開かずに GAS を追加・編集・保存 ── GASクイックの Drive コピー導入と、チャット AI 連携の話",
-    "link": "https://qiita.com/shu15511551/items/0d0eb9d4c9f8318ae427",
-    "summary": "記事によると、「GASクイック」はAIを使わずに133本のマクロを管理・実行するツールですが、導入時に6つのファイル（合計1万2千行以上）の手動コピペやスクリプトIDの書き換えが必要で、マイマクロ編集時もApps Scriptエディタが別タブで開くなど利便性に課題がありました。\n\n筆者はこれらの問題を解決するため、大元のスクリプトをスプレッドシートとしてGoogle Driveコピーで一発導入可能にすることで、エディタを開かずにGASの追加・編集・保存ができるように改善する方針を示しています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-22T13:40:57.973793"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "SignalがAIエージェントによる情報収集を防ぐためアプリでのAIによるスクリーンショット撮影を制限、OSレベルのAIエージェントによる情報収集に警鐘",
-    "link": "https://gigazine.net/news/20261122-signal-restricts-mobile-screenshots-threat-ai-surveillance/",
-    "summary": "プライベートメッセンジャーアプリのSignalは、AIエージェントによる情報収集からユーザーのプライバシーを守るため、モバイルアプリでのAIによるスクリーンショット撮影機能を制限しました。これは、AIがSignalの築き上げてきたプライバシー保護機能を損なうと判断したためです。Signalはまた、OSレベルのAIエージェントによる広範な情報収集についても警鐘を鳴らしています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-22T01:46:45.361985"
-  },
-  {
-    "source": "Zenn",
-    "title": "Claude Code で会話をまたいでも忘れない引き継ぎの書き方｜HANDOVER は途中のものだけ・状態は1か所",
-    "link": "https://zenn.dev/orectic/articles/claude-code-session-handover-md",
-    "summary": "この記事は、Claude Codeを使ってAIとの会話が中断しても、前の文脈を忘れないように効果的な引き継ぎを行う方法を解説しています。主なポイントは二つで、一つは「HANDOVERは途中のものだけ」、つまり未完了のタスクのみを引き継ぎ対象とすることです。もう一つは「状態は1か所」で、タスクの現在の状態や進捗状況を一箇所で集中的に管理することの重要性を強調しています。これにより、AIとの共同作業において、中断や再開があってもスムーズなコミュニケーションと効率的なタスク管理を実現します。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-22T01:46:53.645383"
   }
 ]
