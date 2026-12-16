@@ -1,5 +1,32 @@
 [
   {
+    "source": "GIGAZINE",
+    "title": "AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能",
+    "link": "https://gigazine.net/news/20261216-open-artifacts/",
+    "summary": "「Open Artifacts」は、AIエージェントが生成した成果物の埋没や共有困難といった課題を解決する、オープンソースのセルフホスト型プラットフォームです。\nHTML、Markdown、PDFなどの成果物を自身のCloudflare環境上で公開し、バージョン管理や複数人での共有を行うことができます。\nまた、AIと外部ツールを連携させる標準規格のMCPに対応しています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-16T16:34:37.521663"
+  },
+  {
+    "source": "Zenn",
+    "title": "もう人間の雑誌に論文を投稿するのはやめよう――2026年12月、AIと研究して辿り着いた「Agent-Native 論文」という提案",
+    "link": "https://zenn.dev/vitroid/articles/agent-native-paper-2026",
+    "summary": "ご提示いただいた記事のタイトルと内容に基づき、3文で簡潔に要約いたします。\n\n2026年12月を見据え、人間の雑誌への論文投稿をやめ、AIと共に研究を進める「Agent-Native 論文」という新しい提案がなされています。これは、AIエージェントの特性を前提とした研究および論文のあり方を模索するものです。従来の人間中心の学術発表の枠組みを大きく変える可能性を持っています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-16T16:34:42.701321"
+  },
+  {
+    "source": "Qiita",
+    "title": "PixVerse V7 API & MCP実装ガイド：単一リクエスト最長60秒・ネイティブ2K・0.1秒[0.0s]カット制御とKling 4.5 / Wan 4.0使い分け設計",
+    "link": "https://qiita.com/wqtfdmscd/items/3e96a4c0a15d62d41056",
+    "summary": "AISphereが公開した「PixVerse V7」は、動画生成APIとして世界最高水準の性能を持ち、1回のAPIリクエストで最長60秒の連続マルチカット生成とネイティブ2K（2560x1440）出力を実現しました。\n本記事では、単一エンドポイントでの本番運用におけるパラメータ設計や、0.1秒単位のタイムスタンプ記述法、最大9枚までのキャラ・商品固定機能について解説しています。\nまた、2026年12月16日時点の実測レイテンシや、Kling 4.5、Wan 4.0との自動ルーティング設計についても網羅されています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-16T16:34:48.101294"
+  },
+  {
     "source": "ITmedia",
     "title": "トレンドマイクロ情報漏えい、副社長「われわれでさえ」侵害受けた　5万台超の対策を1台がすり抜ける",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news086.html",
@@ -1321,32 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-11-25T16:17:08.112628"
-  },
-  {
-    "source": "Qiita",
-    "title": "複数のAIエージェントに作業させたら、進捗管理のほうが先に壊れた話",
-    "link": "https://qiita.com/kirbykaito/items/d61df518ddfb2b1ed131",
-    "summary": "複数のAIエージェントに作業を分担させた際、成果物の質よりも進捗管理が最初に課題となり、「作業が終わったか」が不明瞭になる問題が頻発しました。これは、作業の状態管理が流れてしまう会話の中にしかなく、情報が埋もれてしまうことが原因でした。\n\nこの課題を解決するため、各作業の「担当・状態・最終更新」を1行で管理する「作業台帳」を導入しました。状態が変わるごとに担当エージェントが報告し、管理側が台帳を更新する仕組みです。\n\nこれにより、会話に頼らず台帳で進捗を確認できるようになり、進捗管理の問題が解消されました。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-25T16:17:16.583120"
-  },
-  {
-    "source": "ITmedia",
-    "title": "“悪意なき情報漏えい”をどう防ぐ？　生成AI時代のシャドーIT対策",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news016.html",
-    "summary": "従業員に悪意がなくても、生成AIへの入力、私用スマホでの撮影、SNSへの投稿といった日常行動から情報漏えいが発生するリスクがあります。特に生成AI時代においては、「シャドーAI」としてシャドーITの範囲が広がり、情報流出の新たな経路となっています。IT部門は、この悪意なき情報漏えいを防ぐため、シャドーIT/AIのリスクにどう向き合い、対策を講じるべきかが重要な課題です。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-25T04:41:11.179862"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "GPT-6シリーズが生物学に特化したAIなしでタンパク質を設計できることが判明、実験室での検証にも成功",
-    "link": "https://gigazine.net/news/20261125-openai-gpt-6-protein/",
-    "summary": "2026年11月24日、OpenAIは汎用大規模言語モデル(LLM)のGPT-6シリーズが、生物学に特化したAIなしで新たなタンパク質の立体構造とアミノ酸配列を設計できることを発表しました。この技術は、推論とコーディングだけで機能します。特にGPT-6.2による設計は、実際にタンパク質を合成し、意図した標的に結合することが実験室で検証されました。これは、AIが生命科学分野に大きな影響を与える可能性を示唆しています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-25T04:41:18.913262"
   }
 ]
