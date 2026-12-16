@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "アクセンチュアが指摘する「既存業務のAI化」の限界　業務をどう“作り直す”？",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html",
+    "summary": "アクセンチュアは、従来の業務プロセスのままAIを導入する「既存業務のAI化」には限界があり、十分な成果が出ないと指摘しています。AI活用で真の成果を上げるためには、業務の進め方そのものを根本から「創り直す」ことが不可欠です。企業は現在、単なるAI導入の先にある、業務プロセスの再構築という大きな課題に向き合うことを迫られています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-16T01:39:35.228943"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "The New York TimesがGoogleとAIライセンス契約を締結",
+    "link": "https://gigazine.net/news/20261216-the-new-york-times-google-expand-relationship-ai/",
+    "summary": "2026年12月15日、The New York TimesはGoogleとの商業パートナーシップを拡大し、AI製品やサービス向けにコンテンツを提供するライセンス契約を締結したと発表しました。これにより、同紙のコンテンツがGoogleのAI展開に活用されることになります。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-16T01:39:40.581703"
+  },
+  {
+    "source": "Zenn",
+    "title": "Seedance 2.0 Fast の実測コスト：5秒720p動画は1本いくら？",
+    "link": "https://zenn.dev/modeltunnel/articles/fa818597e8361c",
+    "summary": "提供された記事の内容はタイトルのみであり、具体的なコストに関する数値や本文が含まれていないため、要約を作成することができません。記事の本文をご提供いただければ、3〜4文で簡潔に要約いたします。",
+    "category": "その他",
+    "content_type": "article",
+    "collected_at": "2026-12-16T01:39:45.478347"
+  },
+  {
+    "source": "Qiita",
+    "title": "Codex × MCP × Glypha：AIにデジタルサイネージを運用させてみた",
+    "link": "https://qiita.com/atelier-kame/items/c11ade2fa797ae68cb9a",
+    "summary": "この記事は、自作のデジタルサイネージシステム「Glypha」と名古屋の天気予報を取得するMCPサーバーを組み合わせ、AI（Codex）にデジタルサイネージの運用を自動化させた取り組みを紹介しています。天気予報データの取得から、表示するコンテンツの作成、そしてGlyphaの画面更新までのすべてのプロセスをCodexに担当させました。AIを活用することで、デジタルサイネージの運用効率化と動的なコンテンツ更新が可能になることを示しています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-16T01:39:53.442313"
+  },
+  {
+    "source": "ITmedia",
     "title": "「さくらのSSL」のJPRS証明書が19日から失効　利用者が18日までにすべきこと",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news039.html",
     "summary": "JPRSが発行した一部のサーバ証明書が2026年12月19日から順次失効するため、さくらインターネットは「さくらのSSL」利用者に対し、同年12月18日までの証明書入れ替えを求めています。必要な作業は証明書の種別や発行時期によって異なり、利用者は自身の契約内容に応じた対応を確認する必要があります。（3文、数字を含めて要約）",
@@ -1312,41 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-11-24T16:34:30.930235"
-  },
-  {
-    "source": "Qiita",
-    "title": "GLM-5.4はどこまで完成品を渡せたか？GPT-6.1 Solとの同一6課題で検証",
-    "link": "https://qiita.com/whitemarshall/items/dafd1c3050c042b0c149",
-    "summary": "GLM-5.4は数学の全5問を正解し、ブラウザで動作するHTMLのポモドーロタイマーや、家、降雪、煙を含む雪の村の映像をコードから生成するなど、高い能力を示しました。一方で、SVGのコードブロック付加の不完全さや、映像のカメラワークに課題が残る場面もありました。\n\nGPT-6.1 Solとの同一6課題での比較検証では、GLM-5.4が90.50/100点に対し、GPT-6.1 Solは98.33/100点と、後者が優勢でした。数学やWebページ・Pythonの課題では同点でしたが、この得点差の大半は文章の厳密な制約から生じたものです。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-24T16:34:42.188575"
-  },
-  {
-    "source": "ITmedia",
-    "title": "CrowdStrikeがZscalerを約439億ドルで買収へ　顧客の契約は「いつ」「どう」変わる？",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/24/news053.html",
-    "summary": "CrowdStrikeが、ネットワーク接続を守るZscalerを企業価値ベースで約439億ドルで買収し、エンドポイントとネットワークセキュリティの統合を目指します。しかし、この買収手続きの完了は早くても2027年8月になる見込みです。両社の製品を利用している顧客の契約が「いつ」「どのように」変更されるかは、今後の焦点となります。",
-    "category": "セキュリティ",
-    "content_type": "news",
-    "collected_at": "2026-11-24T05:40:32.786083"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "独自開発のブラウザエンジンを搭載した独立系ウェブブラウザ「Ladybird」のアルファ版が登場",
-    "link": "https://gigazine.net/news/20261124-ladybird-now-alpha/",
-    "summary": "Google ChromeやMicrosoft Edgeなど主要なウェブブラウザの多くがGoogle主導のChromiumを基盤とする中、独自開発のブラウザエンジンを搭載した独立系ブラウザ「Ladybird」が登場しました。これはGoogleのエコシステムから離れた新しい選択肢を提供します。今回、その「Ladybird」のアルファ版が正式にリリースされました。",
-    "category": "開発・プログラミング",
-    "content_type": "news",
-    "collected_at": "2026-11-24T05:40:39.236827"
-  },
-  {
-    "source": "Zenn",
-    "title": "Claude Code の新しい /ship で、PR のレビューから修正までを任せてみた",
-    "link": "https://zenn.dev/visionarray/articles/c14b6f8aa9056e",
-    "summary": "本記事は、AnthropicのAIモデルであるClaude Codeに導入された新機能「/ship」の試用レポートです。筆者は、ソフトウェア開発におけるプルリクエスト（PR）のレビュープロセスから、指摘されたコードの修正作業まで、一連のタスクをこのAIに任せてみました。AIがどこまで自律的にレビューと修正を行えるのか、その実用性や効果について検証しているものと考えられます。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-24T05:40:48.769454"
   }
 ]
