@@ -1,5 +1,41 @@
 [
   {
+    "source": "ITmedia",
+    "title": "情報漏えい多発でECサイトの「退会手続き」は増えたのか　32社のデータで検証",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news022.html",
+    "summary": "2026年10月に不正アクセスによる個人情報漏えいの公表が急増したことを受け、ECサイト32社のデータをもとに退会手続きページの訪問者数の変化が検証されました。（3文）",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-17T01:58:19.105438"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張",
+    "link": "https://gigazine.net/news/20261217-state-ags-say-not-need-new-laws-frontier-ai/",
+    "summary": "2026年12月16日、アメリカの超党派の州司法長官グループが、米中の大手AI企業計10社（Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX、Alibaba、DeepSeek、Moonshot AI、Z.ai）を相手取って訴訟を提起しました。司法長官らは、最先端のAI技術を規制するために新たな法律を制定する必要はなく、既存の法律ですでに規制が可能であると主張しています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-17T01:58:24.691878"
+  },
+  {
+    "source": "Zenn",
+    "title": "Grok Bot にイベント探しを任せたら、1ヶ月で3回登壇してた件",
+    "link": "https://zenn.dev/imu_imu/articles/grok-bot-event-habit-first-talk",
+    "summary": "ご提示いただいた記事（タイトルと内容が同一）を3〜4文で簡潔に要約します。\n\n著者がAIチャットボット「Grok Bot」にイベント探しを任せたところ、その提案を積極的に活用した結果、1ヶ月間で合計3回ものイベント登壇を実現しました。Grok Botのレコメンド機能が、活動の幅を広げる上で非常に効果的であったことが示されています。AIを活用することで、これまで見つけられなかったような外部での発表機会を効率的に獲得できたという事例です。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-17T01:58:30.596926"
+  },
+  {
+    "source": "Qiita",
+    "title": "Delivery Checks for Pre-Recorded Personalized Video Greetings",
+    "link": "https://qiita.com/fabryluka142/items/7b5fb448cda0492f403b",
+    "summary": "この記事は、事前録音されたパーソナライズド動画の配信において、名前の誤発音やペットの除外、音声の途切れなど、多くのエラーが発生するリスクを指摘しています。一見シンプルに見える動画の裏側には、様々な配信ミスが起こりうる複雑な制作パイプラインが存在しています。",
+    "category": "その他",
+    "content_type": "article",
+    "collected_at": "2026-12-17T01:58:35.736331"
+  },
+  {
     "source": "GIGAZINE",
     "title": "AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能",
     "link": "https://gigazine.net/news/20261216-open-artifacts/",
@@ -1312,41 +1348,5 @@
     "category": "開発・プログラミング",
     "content_type": "news",
     "collected_at": "2026-11-26T03:50:53.391249"
-  },
-  {
-    "source": "Zenn",
-    "title": "Claudeの週の使用量が91%に達して、記事制作のどこをCodexに渡すか考えた",
-    "link": "https://zenn.dev/orectic/articles/claude-usage-limit-codex-offload-judgment",
-    "summary": "AIツールClaudeの週使用量が91%という高い水準に達しました。これを受け、記事制作のワークフローを最適化するため、現状の運用を見直す必要が生じています。具体的には、記事制作プロセスのどの部分を別のAIツールであるCodexに割り振るべきか、検討が進められています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-26T03:51:04.020292"
-  },
-  {
-    "source": "Qiita",
-    "title": "【Windows版】claude-memプラグインのインストールから起動テストまで完全ガイド",
-    "link": "https://qiita.com/goyle/items/82e0267ddf8128128f1d",
-    "summary": "この記事は、Claude Codeのセッション履歴を永続化・検索するプラグイン「claude-mem」をWindows環境にインストールし、動作テストする手順を解説する完全ガイドです。従来の導入手順でWindows環境での問題があったため、本記事ではその修正版が提供されています。Windows 10/11とNode.js v18以上を動作確認環境とし、claude-memをWindowsで導入したいClaude Codeユーザーを対象としています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-26T03:51:13.667875"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "無料のCloudflareアカウントを使って動かすパーソナルAIエージェント「Talorys」",
-    "link": "https://gigazine.net/news/20261125-talorys/",
-    "summary": "自分専用のAIエージェントを運用する際にかかるVPS契約料や有料AIのAPI利用料、管理の手間といったコストを解決するため、オープンソースの「Talorys」が紹介されました。これはCloudflareの無料アカウントを利用し、コマンド1つで手軽に構築できるパーソナルAIエージェントです。AIチャット、タスク管理、メモリー、リマインダーといった多様な機能を備え、低コストで自分だけのAI環境を実現します。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-25T16:16:59.636647"
-  },
-  {
-    "source": "Zenn",
-    "title": "AIで作ったLPをPlaywrightで測るClaude Codeスキルを作った",
-    "link": "https://zenn.dev/futaake/articles/d9d176b0362805",
-    "summary": "この記事は、AI（特にClaude Codeスキル）を活用し、AIが生成したLP（ランディングページ）のパフォーマンスをPlaywrightで計測するシステムを開発した事例を紹介しています。このシステムは、AIによるLP作成からPlaywrightを用いた効果測定までを自動化し、開発・検証プロセスの効率化を図ります。AIが実用的なWebアプリケーションの構築とその評価までを一貫して行える、新たな可能性を示唆する画期的な取り組みです。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-25T16:17:08.112628"
   }
 ]
