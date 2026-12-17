@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった　Anthropicが指摘する“真の元凶”",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
+    "summary": "Anthropic社によると、企業のAIエージェント開発が遅れる原因はエージェント構築の難しさではないという。同社の顧客支援エンジニア15人中14人が、別の共通する「真の元凶」が存在することを指摘している。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-17T11:58:44.501201"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "「地球上で最も恐ろしいウイルス」とは何なのか？",
+    "link": "https://gigazine.net/news/20261217-most-terrifying-virus-on-earth-hiv/",
+    "summary": "科学系YouTubeチャンネルのKurzgesagtが、「地球上で最も恐ろしいウイルス」について解説する動画を公開しました。ウイルスは他の生物の細胞を利用して複製する微小な構造体であり、感染してさまざまな病気を引き起こすことで知られています。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-17T11:58:52.513489"
+  },
+  {
+    "source": "Zenn",
+    "title": "AI時代でもコード品質は落とさない、むしろ重要になる。『「コード品質に 10+ 年注力してきた人」は、AI 時代に何を思うか』を読んで",
+    "link": "https://zenn.dev/peipei/articles/4ea70324eb10ad",
+    "summary": "AI時代においてもコード品質は低下させるべきではなく、むしろその重要性は一層高まっています。AIの活用が進む現代においても、10年以上にわたりコード品質に向き合ってきた知見が示すように、保守性や信頼性の高いコードを書くことの本質は変わりません。AIが生成するコードを適切に管理・評価するためにも、エンジニアによる品質担保の取り組みは引き続き不可欠です。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-17T11:58:57.572852"
+  },
+  {
+    "source": "Qiita",
+    "title": "How to Keep Control of AI Agent Teams：複数のAIエージェントを安全に管理する6つのポイント",
+    "link": "https://qiita.com/hervekom37/items/b5620d29cef655c011bd",
+    "summary": "この記事では、複数のAIエージェントを安全に管理するための6つのポイントのうち、主に前半の3つが紹介されています。重要な管理ポイントとして、最小権限の原則に基づく「アクセス権限の明確化」、本番環境などの「作業範囲の制限」、そしてリソース競合やコスト増加を防ぐための「同時実行数の管理」が挙げられています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-17T11:59:02.569889"
+  },
+  {
+    "source": "ITmedia",
     "title": "情報漏えい多発でECサイトの「退会手続き」は増えたのか　32社のデータで検証",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news022.html",
     "summary": "2026年10月に不正アクセスによる個人情報漏えいの公表が急増したことを受け、ECサイト32社のデータをもとに退会手続きページの訪問者数の変化が検証されました。（3文）",
@@ -1312,41 +1348,5 @@
     "category": "クラウド・インフラ",
     "content_type": "news",
     "collected_at": "2026-11-26T15:53:41.926369"
-  },
-  {
-    "source": "Zenn",
-    "title": "プロジェクトごとに、ルールが少しずつ違っていく。1つの標準を十数のプロジェクトに配るまで",
-    "link": "https://zenn.dev/intprime/articles/devstd-01-one-standard-many-repos",
-    "summary": "この記事は、プロジェクトごとにルールが少しずつ異なってしまう現状を課題としています。その解決策として、複数のプロジェクトで共通して利用できる「1つの標準」を確立する重要性を説いています。特に、この標準を**十数**ものプロジェクト全体に浸透させ、適用するまでの道のりや課題に焦点を当てています。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-11-26T15:53:53.416512"
-  },
-  {
-    "source": "Qiita",
-    "title": "IBM Bob／PP4iで本番環境への誤更新を防ぐ【① IBM iのユーザープロファイル・権限管理編】",
-    "link": "https://qiita.com/onoyu1o12/items/0d944e2d9814d304e06d",
-    "summary": "IBM Bob Premium Package for i (PP4i) を使用し、IBM i側の権限管理によって本番環境への誤更新が防止できるか検証されました。特殊権限を持たないBob専用ユーザーに対し、テスト環境には`*CHANGE`、擬似本番環境には`*USE`の権限を設定し、データ更新を試みました。\n\nその結果、擬似本番環境では更新が権限エラー（SQL0551）により拒否され、在庫数は元の100のまま保護されることが確認されました。この検証により、IBM i側の権限管理が、AIエージェントによる開発においても本番環境のデータを守るセキュリティ基盤として機能することが示されました。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-26T15:54:01.999310"
-  },
-  {
-    "source": "ITmedia",
-    "title": "内製化してもリードタイムが縮まらない原因はテスト　コクヨが約150件を自動化した方法",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/26/news023.html",
-    "summary": "コクヨは開発の一部を内製化しましたが、テストとリリースが従来のままでリードタイムが短縮されない課題に直面していました。この解決策として自動テストを導入し、約150件のテストを延べ1～2カ月という短期間で構築することに成功しました。これによりテスト工程の効率化を図り、リードタイム短縮を目指しており、記事ではその具体的なツール選択やテストプロセスの変革について解説されています。",
-    "category": "DX・業務改善",
-    "content_type": "news",
-    "collected_at": "2026-11-26T03:50:43.896843"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "曲げたり引っ張ったりすればするほど強度を増す素材が開発される",
-    "link": "https://gigazine.net/news/20261126-get-stronger-polymer/",
-    "summary": "ワシントン大学の研究チームが、従来の常識を覆す画期的な新素材を開発しました。この素材は、曲げたり引っ張ったりといった力が加わると、その部分だけが硬化する特性を持ちます。さらに、単に硬くなるだけでなく、劣化することなく、力を加えれば加えるほど強度が増していくという驚くべき特徴を備えています。",
-    "category": "開発・プログラミング",
-    "content_type": "news",
-    "collected_at": "2026-11-26T03:50:53.391249"
   }
 ]
