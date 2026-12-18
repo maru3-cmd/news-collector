@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "Node.js 26に「緊急」の脆弱性、更新だけでは終わらない、全プロセスの再起動を",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news097.html",
+    "summary": "Node.js 26に深刻度「緊急」の脆弱性が発見され、認証されていない遠隔の攻撃者からサービス拒否やコード実行攻撃を受ける恐れがあります。JSONを受け取るアプリで発生し、独自のエラー処理を実装していても防ぐことはできません。対策にはソフトウェアの更新だけでなく、すべてのプロセスの再起動が必要です。",
+    "category": "セキュリティ",
+    "content_type": "news",
+    "collected_at": "2026-12-18T11:40:54.012991"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "AIエージェントを使ってこれまで知られていなかった「シェイクスピアが借金で訴えられていた裁判記録」を発見することに成功",
+    "link": "https://gigazine.net/news/20261218-ai-finding-shakespeare/",
+    "summary": "歴史学者のベンジャミン・ブリーン氏が、Claude CodeやCodexといったAIエージェントを活用し、ウィリアム・シェイクスピアに関する新たな資料の発見に成功しました。見つかったのは、これまで知られていなかったシェイクスピアが借金で訴えられていた裁判記録です。AIを活用した歴史研究の新たな可能性を示す成果となっています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-18T11:41:00.069425"
+  },
+  {
+    "source": "Zenn",
+    "title": "マルチエージェント創作基盤の設計①　認知負荷を下げ、作品の質を高めるための週次レビュー",
+    "link": "https://zenn.dev/kurotoppo/articles/11366372f24f6c",
+    "summary": "この記事は、マルチエージェントを用いた創作基盤の設計において、クリエイターの認知負荷を下げ作品の質を高めるための「週次レビュー」の重要性について解説しています。（情報量がタイトルの繰り返しのみであるため、タイトルから読み取れる目的\nを簡潔にまとめています。）",
+    "category": "その他",
+    "content_type": "article",
+    "collected_at": "2026-12-18T11:41:05.308544"
+  },
+  {
+    "source": "Qiita",
+    "title": "Amazon Bedrockに来るかもしれないAIチップ「Cerebras」の性能",
+    "link": "https://qiita.com/ys-yoshida/items/9d9e7bb1ef399f448c09",
+    "summary": "AWSとCerebrasの提携拡大により、今後Amazon BedrockでCerebrasによる高速なAI推論が利用できるようになる可能性があります。この記事では、両方で利用可能な「gpt-oss-120b」モデルを使い、基盤の違いによる速度や安定性、機能互換性の検証を行っています。検証では、OpenAI互換のChat Completions APIを用いて性能比較が実施されています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-18T11:41:10.413126"
+  },
+  {
+    "source": "ITmedia",
     "title": "複合機のメールが止まっても「仕様通り」　Exchange OnlineのSMTP基本認証、1月末から無効化",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news037.html",
     "summary": "Microsoftは、Exchange OnlineのSMTP AUTH基本認証を2027年1月末から順次無効化するとあらためて告知しました。遮断後の緊急要請は受け付けない方針のため、OAuthへの移行や、最大50メールボックスを対象とした猶予申請を事前に行う必要があります。対応が遅れて複合機のメール送信などが停止しても「仕様通り」となるため、早急な確認と対策が求められています。",
@@ -1312,41 +1348,5 @@
     "category": "その他",
     "content_type": "news",
     "collected_at": "2026-11-27T15:41:50.910711"
-  },
-  {
-    "source": "Zenn",
-    "title": "AI動画の「カットごとに顔が変わる・尺が合わない・文字が潰れる」を解決する『音声先行クロック＋IDロック』演出術",
-    "link": "https://zenn.dev/coco666/articles/68a496ecd207c8",
-    "summary": "この記事は、AI動画制作で頻発する「カットごとに顔が変わる」「動画の尺が合わない」「文字が潰れる」といった課題への解決策を提示しています。これらの問題に対し、解決策として「音声先行クロック」と「IDロック」という演出術が提案されています。音声先行クロックは音声を基準に動画の尺とタイミングを制御し、IDロックはキャラクターの顔などを特定のIDで固定することで、動画全体の一貫性を保ちます。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-27T15:41:58.984929"
-  },
-  {
-    "source": "Qiita",
-    "title": "数学が苦手な人のための電験三種数学入門",
-    "link": "https://qiita.com/mahaya123/items/bdaacfee44e3462ce8ef",
-    "summary": "本記事は、数学が苦手な人でも電験三種の学習に必要な数学を基礎から学べる入門書です。難しい公式の証明は省略し、公式の意味、計算方法、そして計算結果から何が判断できるかに焦点を当て、数学を課題解決の手段として解説します。\n\n例えば第1章では、四則演算と括弧の計算優先順位を学び、12Vの電源と2Ω、4Ωの抵抗からなる直列回路に2Aの電流が流れる例を通して、電気の基本計算を習得します。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-11-27T15:42:08.297990"
-  },
-  {
-    "source": "ITmedia",
-    "title": "退会者の免許証がなぜ7年残る？　漏えいが問う“データの持ち方”",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/27/news030.html",
-    "summary": "タイムズカーへの不正アクセスにより、退会者を含む約160万件の本人確認書類画像が漏洩しました。この事案で問題となっているのは、退会後も免許証などのデータがなぜ7年間も保管されていたのかという点です。これは、相次ぐ情報漏洩事案を踏まえ、企業が顧客データをどのように保有・管理すべきかという「データの持ち方」を根本的に問い直すものです。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-11-27T03:52:18.735839"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "NVIDIAが画像生成AI「Nemotron-Labs-Image-30B-A3B」を公開、拡散モデルではなく自己回帰モデルを採用しハーネスと組み合わせてGPT-Image-2超えを達成",
-    "link": "https://gigazine.net/news/20261127-nemotron-labs-image-30b-a3b/",
-    "summary": "NVIDIAは、画像生成AIモデル「Nemotron-Labs-Image-30B-A3B」を無償のオープンウェイトモデルとして公開しました。この300億パラメータを持つモデルは、従来の拡散モデルではなく自己回帰モデルを採用しているのが特徴です。ハーネスと組み合わせることで、GPT-Image-2を超える高い画像生成能力を発揮します。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-27T03:52:27.075460"
   }
 ]
