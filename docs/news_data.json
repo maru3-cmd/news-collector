@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "複合機のメールが止まっても「仕様通り」　Exchange OnlineのSMTP基本認証、1月末から無効化",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news037.html",
+    "summary": "Microsoftは、Exchange OnlineのSMTP AUTH基本認証を2027年1月末から順次無効化するとあらためて告知しました。遮断後の緊急要請は受け付けない方針のため、OAuthへの移行や、最大50メールボックスを対象とした猶予申請を事前に行う必要があります。対応が遅れて複合機のメール送信などが停止しても「仕様通り」となるため、早急な確認と対策が求められています。",
+    "category": "セキュリティ",
+    "content_type": "news",
+    "collected_at": "2026-12-18T01:04:51.307520"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "現在のAIは人間の「自律性」「集中力」「柔軟性」を損なっているという指摘",
+    "link": "https://gigazine.net/news/20261218-ai-miserable/",
+    "summary": "サンフランシスコ大学のレイチェル・トーマス氏によると、現在のAIは人間の作業効率化や難問解決に貢献する一方で、人々の「自律性」「集中力」「柔軟性」を損ない、多くの人々を不幸にしていると指摘されています。この記事では、現在のAIの発展方向性が、効果的な問題解決に関する数十年にわたる研究成果をどのように損なっているのかが解説されています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-18T01:04:56.774621"
+  },
+  {
+    "source": "Zenn",
+    "title": "入社 2 か月、AI 駆動開発の認知負荷とどう付き合ってきたか",
+    "link": "https://zenn.dev/hacobu/articles/a072cd829f43cd",
+    "summary": "ご提示いただいた記事の内容はタイトルのみであるため、そのタイトルに沿って以下のように3文で要約します。\n\n入社2ヶ月目の著者は、AI駆動開発を導入する中で生じる特有の認知負荷と向き合ってきました。AIを活用した効率的な開発を進める一方で、大量の情報を処理し理解するための工夫が求められています。試行錯誤を重ねながら、この新たな開発スタイルに適応するための付き合い方を模索しています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-18T01:05:01.956423"
+  },
+  {
+    "source": "Qiita",
+    "title": "AIテスト設計のレビューを軽くするには？1行1観点の作り方｜本日のQiitaトレンド 26.12.18｜12/18のQiitaトレンド20本をポッドキャストで",
+    "link": "https://qiita.com/ennagara128/items/78b912c0ef10dee0a446",
+    "summary": "この記事は、2026年12月18日のQiitaトレンド記事を紹介するポッドキャストの案内です。AIエージェントや生成AIなどの最新トレンド記事20本を、通勤中などに「ながら聴き」できるように音声で配信しています。今回の注目記事として、「AIテスト設計のレビューを軽くするには？1行1観点の作り方」や「日本人はAIに対する考え方を間違えている」などが取り上げられています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-18T01:05:07.009234"
+  },
+  {
+    "source": "ITmedia",
     "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった　Anthropicが指摘する“真の元凶”",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
     "summary": "Anthropic社によると、企業のAIエージェント開発が遅れる原因はエージェント構築の難しさではないという。同社の顧客支援エンジニア15人中14人が、別の共通する「真の元凶」が存在することを指摘している。",
@@ -1312,41 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "news",
     "collected_at": "2026-11-27T03:52:27.075460"
-  },
-  {
-    "source": "Zenn",
-    "title": "「使っていない人のプロファイルまで毎時作られる」は本当か｜核は公式ヘルプでも裏が取れた",
-    "link": "https://zenn.dev/ocha50107/articles/56b70a8ff61540",
-    "summary": "あるサービスにおいて、「利用していない人のプロファイルまで毎時作成されている」という懸念が取り沙汰されていました。この記事はこの主張の真偽を検証し、その結果、公式ヘルプによってこの事実が裏付けられたと報じています。つまり、ユーザーが直接サービスを利用していない状況でも、継続的にデータが収集され、プロファイルが作成されている実態が確認されました。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-11-27T03:52:36.188750"
-  },
-  {
-    "source": "Qiita",
-    "title": "MAGI-2 Prompt Engineering Guide: Five-Part Shot Formula, Native Dialogue Sync & 20-Reference Control",
-    "link": "https://qiita.com/mryangsd/items/ffe331b34f0eb8fd44c1",
-    "summary": "このガイドは、Magi2Proプラットフォーム上でReference-to-Videoワークフローを活用し、高精度プロンプトを作成するための主要な技術を解説しています。各プロンプトは、480B MoE推論エンジンと直接連携し、1080p 25fpsの動画とネイティブオーディオを単一パスで生成します。本ガイドは、Five-Part Shot Formulaを核とし、Native Dialogue Syncや20-Reference Controlといった特徴も扱います。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-11-27T03:52:47.258717"
-  },
-  {
-    "source": "ITmedia",
-    "title": "1Passwordに不正アクセス、顧客の氏名など流出　「保管庫は無事」でも残る注意点は",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/26/news054.html",
-    "summary": "パスワード管理ツールを提供する1Passwordが不正アクセスを受け、一部顧客の氏名や電子メールアドレスなどが流出しました。同社は、パスワードが保管されている「保管庫」の中身は無事だと説明し、顧客のパスワード自体は安全であると強調しています。しかし、攻撃者がどのようにシステムに侵入したのかは依然として不明であり、今後の注意が必要とされます。",
-    "category": "セキュリティ",
-    "content_type": "news",
-    "collected_at": "2026-11-26T15:53:35.546515"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "Windows・Mac・Linux・AndroidでファイルやテキストをLAN・インターネット経由で共有できる「flipflop」を使ってみた",
-    "link": "https://gigazine.net/news/20261126-flipflop/",
-    "summary": "「flipflop」は、Windows、Mac、Linux、Android間でファイルやテキストを共有できる無料のオープンソースアプリです。クラウドストレージへのアップロードや端末を探す手間を省き、一度ペアリングした端末間で簡単にデータ共有が可能です。LANやインターネット経由はもちろん、実験的機能としてBluetoothでのファイル転送にも対応しています。",
-    "category": "クラウド・インフラ",
-    "content_type": "news",
-    "collected_at": "2026-11-26T15:53:41.926369"
   }
 ]
