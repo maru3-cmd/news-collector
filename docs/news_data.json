@@ -1,5 +1,32 @@
 [
   {
+    "source": "GIGAZINE",
+    "title": "無料でやることリストを管理できる「OpenTodo」、iOS・AndroidアプリやWindows・macOS・LinuxのPWAに対応しオフライン起動・複数ユーザー同期・セルフホスト可能",
+    "link": "https://gigazine.net/news/20261219-opentodo/",
+    "summary": "「OpenTodo」は、無料で利用できるセルフホスト型のタスク管理アプリです。iOS・Androidアプリや主要OSのPWAに対応し、オフライン起動や複数ユーザーでの同期機能を備えています。自分のサーバーでデータを管理できるため、外部サービスに依存せず安全にやことリストを同期・管理することが可能です。",
+    "category": "クラウド・インフラ",
+    "content_type": "news",
+    "collected_at": "2026-12-19T11:07:32.459254"
+  },
+  {
+    "source": "Zenn",
+    "title": "AIが自己改善する時代を、サイト修正ログの小さなズレから考える",
+    "link": "https://zenn.dev/mokudesignworks/articles/ai-self-improvement-site-fix-log",
+    "summary": "ご提示いただいた記事の内容を3〜4文で要約します。\n\nAIが自ら学習して自己改善を進める時代において、Webサイトの修正ログに生じるわずかなズレは、AIの思考プロセスや進化の過程を読み解く重要な手がかりとなります。人間が意図しない微細な変化やエラーの蓄積を分析することで、AIがどのように自律的にコードやコンテンツを最適化しているのかが見えてきます。こうした小さな兆候に注目することは、今後のAIの挙動を予測し、適切に制御・共生していく上で不可欠な視点となります。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-19T11:07:37.720402"
+  },
+  {
+    "source": "Qiita",
+    "title": "333件提出・売上0でも、実測サイト2本を公開した日",
+    "link": "https://qiita.com/starwingmaxx/items/022efc6ece079d13ce90",
+    "summary": "この記事は、松本とAIのスピキが実施した1日の作業記録です。当日はバウンティ定時便への9件提出や決着確認、159件の武器台帳を含む「実測データサイト」など2つのサイト公開が行われました。さらに、note無料記事の公開や「AI WINTER MAGIC 2026」への応募も完了しています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-19T11:07:43.349146"
+  },
+  {
     "source": "ITmedia",
     "title": "IT予算増額分の4割、値上げで“消える”　サプライヤーに確認すべき2つのポイント",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/19/news002.html",
@@ -1321,32 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-11-28T14:38:10.598016"
-  },
-  {
-    "source": "Qiita",
-    "title": "【第075回】Googleマップのiframeまで翻訳されて崩壊！？DOM翻訳フィルターの除外リスト完全防壁",
-    "link": "https://qiita.com/Waipe/items/79ad285d66ce9e5cc9be",
-    "summary": "「つゔぁいちゃんねる」の開発録第75回では、自動言語判定機能の実装後、Googleマップの埋め込みが自動翻訳によって破壊される「HTMLタグ誤爆事件」が発生しました。これは、日本人の投稿にもかかわらずGoogleマップのiframeタグが英語と誤認され、翻訳エンジンがHTMLタグ自体を切り刻んでしまったのが原因です。その結果、地図は消滅し、壊れたタグや謎の長文英語が残り、誤って外国語用の翻訳枠まで付与されました。記事は、この技術的真相を解明し、「実質テキスト判定」などを用いてDOM翻訳フィルターの除外リストを強化するとしています。",
-    "category": "開発・プログラミング",
-    "content_type": "article",
-    "collected_at": "2026-11-28T14:38:20.226122"
-  },
-  {
-    "source": "ITmedia",
-    "title": "運用担当者はなぜ離脱するのか？　“消耗の背景”に迫る調査結果が発表",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/28/news005.html",
-    "summary": "大企業の運用担当者は、システム障害に備えて勤務時間外も待機しており、その過半数が心身ともに消耗していることが調査で明らかになりました。\nさらに、2年以内に現在の勤務先を離れる可能性が高いと回答した割合も半数を超えています。\nこの結果は、運用担当者の「消耗」が深刻な問題であり、その背景にある原因究明が必要であることを示唆しています。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-11-28T03:38:34.835804"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "リモートワークをすると1日あたり「21分」の運動時間を失うという研究結果",
-    "link": "https://gigazine.net/news/20261128-remote-work-costs-21-minutes-exercise/",
-    "summary": "リモートワークは通勤時間がなくなり仕事がはかどるメリットがある一方で、日々の運動時間を減少させる可能性があるという研究結果が発表されました。この研究によると、リモートワークによって1日あたり平均**21分**の運動時間を失うことが示されています。これは、朝晩の通勤やオフィスビル内の移動がなくなるためです。結果として、リモートワークは日々の運動量の低下に繋がる可能性があります。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-11-28T03:38:42.405407"
   }
 ]
