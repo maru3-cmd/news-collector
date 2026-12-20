@@ -1,6 +1,33 @@
 [
   {
     "source": "GIGAZINE",
+    "title": "Amazonがドローン配送業者のZiplineと提携しAmazon Nowなどの配送サービスを強化",
+    "link": "https://gigazine.net/news/20261220-amazon-zipline-sign-agreement-drone-delivery/",
+    "summary": "Amazonは2026年12月18日、ドローン配送業者のZiplineと提携し、アメリカ全土でドローン配送を行う契約を締結しました。この提携により、主に2027年から開始予定の「Amazon Now」における30分配送サービスが強化されます。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-20T00:16:07.346892"
+  },
+  {
+    "source": "Zenn",
+    "title": "QAの現場にAIのチームができるまで #4 AIに声を与えたら、資料の説明と質疑応答まで任せられた",
+    "link": "https://zenn.dev/deepgroove_blog/articles/ff66ec42c61ca6",
+    "summary": "ご提示いただいた記事のタイトルと内容は非常に短いため、その限られた情報を基に以下のように要約いたします。\n\nQA（品質保証）の現場にAIチームを導入する取り組みの第4弾として、AIに「声」を与える試みが紹介されています。音声機能を備えたAIを活用することで、従来の枠を超えて資料の説明や質疑応答といった業務まで任せられるようになりました。QA業務におけるAIの新たな可能性と活用事例を示す内容となっています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-20T00:16:12.425404"
+  },
+  {
+    "source": "Qiita",
+    "title": "AIにSPAのデプロイを任せるときに確認すること",
+    "link": "https://qiita.com/bgkim/items/ab0869ae45d79854e50d",
+    "summary": "この記事は、AIにSPAのデプロイを任せる際の注意点について解説しています。AIは、画面が表示されるという理由だけで、運用環境で開発サーバー（`npm run dev`）を実行してしまうことがあるため注意が必要です。そのため、単に画面が表示されるかだけでなく、運用サーバーで開発サーバーが実行されていないかなど、実際に配置した内容を確認することが重要です。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-20T00:16:17.738855"
+  },
+  {
+    "source": "GIGAZINE",
     "title": "無料でやることリストを管理できる「OpenTodo」、iOS・AndroidアプリやWindows・macOS・LinuxのPWAに対応しオフライン起動・複数ユーザー同期・セルフホスト可能",
     "link": "https://gigazine.net/news/20261219-opentodo/",
     "summary": "「OpenTodo」は、無料で利用できるセルフホスト型のタスク管理アプリです。iOS・Androidアプリや主要OSのPWAに対応し、オフライン起動や複数ユーザーでの同期機能を備えています。自分のサーバーでデータを管理できるため、外部サービスに依存せず安全にやことリストを同期・管理することが可能です。",
@@ -1321,32 +1348,5 @@
     "category": "その他",
     "content_type": "article",
     "collected_at": "2026-11-29T02:44:32.796081"
-  },
-  {
-    "source": "Qiita",
-    "title": "複数の AI コーディングエージェントを連携させる：役割分担のレシピと、つなぎ方の選び方（2026年11月版）",
-    "link": "https://qiita.com/devEric_ai/items/c61be1316592e4b224a7",
-    "summary": "2026年11月29日時点の情報に基づくこの記事は、複数のAIコーディングエージェントを連携させる際の役割分担レシピと接続方法について論じています。筆者はオープンソースのADE（エージェンティック開発環境）「TaroBird」の作者であり、記事はその文脈で議論を展開しています。具体的には、AIエージェントの活用例として、Claude Codeにコード実装を任せ、別のAIがレビューを行うといった役割分担の議論を開始しています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-29T02:44:44.621356"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "正しい情報ほど煽りタイトルは逆効果で信頼性を失ってしまうという研究結果",
-    "link": "https://gigazine.net/news/20261128-clickbait-paradox/",
-    "summary": "動画のサムネイルや記事の見出しに誇張した表現を使う「クリックベイト」は、再生数やアクセス数を増やすために利用されます。しかし、ある研究結果によると、若いSNSユーザーはクリックベイトに引きつけられなくなっています。むしろ、発信する情報が正しくても、クリックベイトが原因でコンテンツが敬遠され、信頼性を損なう可能性があると示されています。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-11-28T14:38:01.259359"
-  },
-  {
-    "source": "Zenn",
-    "title": "Windows で Claude Code・Codex CLI が黙って壊れる40か所の地図と、PC を調べる1行",
-    "link": "https://zenn.dev/kamijo_aoto/articles/windows-claude-code-silent-map",
-    "summary": "この記事は、Windows環境でClaude CodeやCodex CLIがエラーメッセージなしに動作を停止する「サイレントクラッシュ」問題について解説しています。具体的には、こうした問題が発生する可能性のある40箇所の原因や場所を特定した「地図」が示されています。さらに、ユーザーが自身のPC環境を診断し、問題の原因を特定するための簡潔な1行のコマンドも提供されています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-28T14:38:10.598016"
   }
 ]
