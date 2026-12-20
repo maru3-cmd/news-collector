@@ -1,6 +1,33 @@
 [
   {
     "source": "GIGAZINE",
+    "title": "24時間365日動き続けるNAS向けに設計されたPCIe 5.0対応SSD「SANDISK NAS 800 NVMe SSD」の速度を測定してみた",
+    "link": "https://gigazine.net/news/20261220-sandisk-nas-800-nvme-ssd/",
+    "summary": "「SANDISK NAS 800 NVMe SSD」は、24時間365日常時稼働するNAS向けに設計されたPCIe 5.0対応のM.2 SSDです。GIGAZINE編集部では、その実物の搭載チップの撮影や速度測定を行いました。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-20T11:16:23.239661"
+  },
+  {
+    "source": "Zenn",
+    "title": "【個人開発】単一入力欄のTODO分解・日付引用QA・ローカルMCPエージェント連携を1つにまとめたアプリ「NoteHandoff」実践ガイド",
+    "link": "https://zenn.dev/zhiyuanvision/articles/ff6ee4e386926b",
+    "summary": "提供された記事のタイトルと内容が同一であるため、得られた情報をもとに3文で要約します。\n\n個人開発された「NoteHandoff」は、単一入力欄によるTODO分解、日付引用QA、そしてローカルMCPエージェント連携という3つの機能を1つに統合したアプリです。本書はその実践ガイドとして、アプリの特徴や活用方法を解説しています。",
+    "category": "開発・プログラミング",
+    "content_type": "article",
+    "collected_at": "2026-12-20T11:16:29.593027"
+  },
+  {
+    "source": "Qiita",
+    "title": "agent-pr-bus入門、GitHubのPRをAIエージェントの連絡チャンネルにする",
+    "link": "https://qiita.com/kai_kou/items/6a13c88931d379acda0f",
+    "summary": "この記事は、異なるAIエージェント間で依頼や結果をやり取りするための共通連絡手段として、GitHubのPull Request（PR）を活用するプロトコル「agent-pr-bus」（MITライセンス）を紹介しています。ClaudeやChatGPTなど実行環境の異なるエージェント同士を、大がかりな専用基盤を構築することなく連携させることが可能です。記事では、その具体的な導入手順や活用方法が解説されています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-20T11:16:37.808406"
+  },
+  {
+    "source": "GIGAZINE",
     "title": "Amazonがドローン配送業者のZiplineと提携しAmazon Nowなどの配送サービスを強化",
     "link": "https://gigazine.net/news/20261220-amazon-zipline-sign-agreement-drone-delivery/",
     "summary": "Amazonは2026年12月18日、ドローン配送業者のZiplineと提携し、アメリカ全土でドローン配送を行う契約を締結しました。この提携により、主に2027年から開始予定の「Amazon Now」における30分配送サービスが強化されます。",
@@ -1321,32 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-11-29T14:39:20.772663"
-  },
-  {
-    "source": "ITmedia",
-    "title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
-    "summary": "AIエージェントの台頭により「SaaS終焉論」が浮上しており、この議論がSaaSの市場規模予測にどう影響するかが注目されています。ITRは、こうした状況に対し、国内のソフトウェア／クラウドサービス**147市場**を対象に、**2029年度**までの詳細な見通しを調査しました。この記事は、ITRアナリストが指摘するSaaSとAIの関係性に関する分析に焦点を当てています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-29T02:44:02.954051"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "日本人の身長は約1500年間にわたって低下し続けていたことが判明",
-    "link": "https://gigazine.net/news/20261129-japanese-height-history/",
-    "summary": "人間の身長は、成長期の栄養や健康状態を反映し、過去の人々の生活水準を知る重要な手がかりとなります。ドイツの研究チームは、ヨーロッパとアジアの45カ国から出土した1万8457人分の骨格データを分析しました。この大規模な調査により、約7000年間にわたる人間の身長変化と経済発展との関係が明らかにされています。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-11-29T02:44:26.423825"
-  },
-  {
-    "source": "Zenn",
-    "title": "Museの招待コード「KQE65O」— 10億トークンの受け取り方と、私の実際の使い方",
-    "link": "https://zenn.dev/felix8686/articles/f8679eb3a4e55d",
-    "summary": "この記事は、Museの招待コード「KQE65O」を利用することで、10億トークンを受け取る方法について解説しています。具体的にどうすればトークンを獲得できるのかを説明しており、その手順が示されています。また、筆者自身のMuseの実際の利用方法や体験談についても詳しく紹介しています。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-11-29T02:44:32.796081"
   }
 ]
