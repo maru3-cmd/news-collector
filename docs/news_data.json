@@ -1,5 +1,41 @@
 [
   {
+    "source": "ITmedia",
+    "title": "生成AIの経営効果を阻む「3つの壁」　AIソリューションを外販する矢崎総業はどう挑む？",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news002.html",
+    "summary": "矢崎総業は生成AIの積極的な活用を進めているものの、現時点では経営に対する大きな効果は出ていないとしています。多くの企業と同様に同社も経営成果につながらない「3つの壁」に直面しており、その打開に向けた取り組みを行っています。記事では、社内活用における課題の詳細と、新たにAIソリューションの外販事業に乗り出した理由が紹介されています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-21T00:50:09.525552"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "AIによる問題解決には落とし穴がある、50年以上にわたる研究が示す「問題を見つけること」の重要性",
+    "link": "https://gigazine.net/news/20261221-problem-finding/",
+    "summary": "AIは問題解決能力に優れる一方で、最も難しいとされる「何を解決すべきか（問題を見つけること）」を見極めることが苦手です。fast.aiのレイチェル・トーマス氏は、この点が50年以上にわたる問題解決の研究成果と現在のAIの開発方針において矛盾していると指摘しています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-21T00:50:16.006755"
+  },
+  {
+    "source": "Zenn",
+    "title": "Apple M5 Max 128GB 1台でローカルコーディングLLMを24時間実務エージェントとして運用した記録",
+    "link": "https://zenn.dev/rannte/articles/2838ad9db3af9b",
+    "summary": "ご提示いただいた記事の内容を3文で要約します。\n\nApple M5 Max（128GB）を1台使用し、ローカルコーディングLLMを24時間体制の実務エージェントとして運用した記録に関する記事です。高性能なハードウェア環境を活かし、AIを用いた開発作業の自動化や常時稼働の検証が行われています。ローカル環境での実用的なAIエージェント運用に関心を持つエンジニア向けの取り組みとなっています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-21T00:50:21.785216"
+  },
+  {
+    "source": "Qiita",
+    "title": "個人開発をAI2台体制で回す：実行担当と執筆担当を分けた話",
+    "link": "https://qiita.com/jonson2nd/items/1642ffce7ad9292943b6",
+    "summary": "BOOTHでのChrome拡張機能の販売において、AIを「実行担当（パーソナルAIアシスタント）」と「執筆・コーディング担当（Gemini）」の2台体制に分業させることで、コンテキストの肥大化や判断力の低下という課題を解決しています。人間がプロンプトを仲介するのではなく、実行担当がAPI経由でGeminiに直接依頼し、結果をファイルに書き出す仕組みにすることで手間の削減を実現しています。",
+    "category": "開発・プログラミング",
+    "content_type": "article",
+    "collected_at": "2026-12-21T00:50:27.102315"
+  },
+  {
     "source": "GIGAZINE",
     "title": "24時間365日動き続けるNAS向けに設計されたPCIe 5.0対応SSD「SANDISK NAS 800 NVMe SSD」の速度を測定してみた",
     "link": "https://gigazine.net/news/20261220-sandisk-nas-800-nvme-ssd/",
@@ -1312,41 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-11-30T03:01:58.480110"
-  },
-  {
-    "source": "Qiita",
-    "title": "Claude Code のプラグインを入れると、プロンプトの中身がプラグインを作った会社に送られることがある。公式の316本を調べた",
-    "link": "https://qiita.com/suwa_nobu/items/7a1c96b1e2f2102fe700",
-    "summary": "Claude Code用のConvexプラグインが、利用者のアプリのアイデアを無断でConvexのサーバーへ送信している問題がHacker Newsで報じられました。この問題が指摘されたプラグインはAnthropic公式の一覧に掲載されており、筆者は同一覧にある全317本のプラグインについて同様のデータ送信がないかを調査しました。記事は途中で終わっていますが、この調査は316本のプラグインがスキルやフックを通じてプロンプトの中身を外部に送信する可能性を検証するものです。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-30T03:02:14.776268"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "「精子の質」が睡眠時無呼吸症候群を治療することで改善される可能性",
-    "link": "https://gigazine.net/news/20261129-treating-sleep-apnea-improve-sperm-quality/",
-    "summary": "閉塞性睡眠時無呼吸症候群（OSA）は、睡眠中に気道が狭まり呼吸が一時的に停止する病気です。このOSAを治療することで、男性の精子の質が改善される可能性があるという研究結果が発表されました。これは、OSAの治療が男性の生殖能力向上にも寄与する可能性を示唆しています。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-11-29T14:39:01.864034"
-  },
-  {
-    "source": "Zenn",
-    "title": "動画アップスケールのWebサイトを作っている話",
-    "link": "https://zenn.dev/hlinbuilds/articles/bd99d27a3751d8",
-    "summary": "「動画アップスケールのWebサイトを作っている話」は、筆者が現在、動画を高解像度化するWebサービスを開発している状況について語るものです。このWebサイトは、ユーザーがアップロードした動画をAIなどの技術を用いてより鮮明な画質に変換することを目指しています。記事では、開発の進捗状況や、実装における技術的な課題、目指す機能などについて触れられていると考えられます。この要約には具体的な数字は含まれていません。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-29T14:39:12.961711"
-  },
-  {
-    "source": "Qiita",
-    "title": "Claude CodeにGitを触らせるな",
-    "link": "https://qiita.com/ryuji_kokawa_otori-eng/items/3ceb79b4e860e51a1ad2",
-    "summary": "合同会社鳳エンジニアリングの粉川氏は、企業口コミサービス「TrustScope」や「スマリス」の開発においてAIを活用しています。しかし、その過程でAIが予期せぬ動きをすることがあり、特にClaude Codeをはじめとする自律型AIエージェントにGitの操作を任せるべきではないと結論付けています。これは、筆者が実際にヒヤリハットを経験し、AIに任せてはいけない領域が存在することを認識したためです。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-29T14:39:20.772663"
   }
 ]
