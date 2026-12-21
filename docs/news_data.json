@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "自律運用を目指すのに、AI判断の66％は人が検証　日本のITリーダー63％が挙げた課題",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/20/news005.html",
+    "summary": "Dynatraceの調査によると、AI活用の期待と実態にはギャップがあり、日本ではAIによる判断の66%を人間が検証していることが明らかになりました。日本のITリーダーの63%が自律運用に向けた課題を挙げており、その割合は世界平均を大きく上回っています。AIが意図通りに稼働しているかどうかの確認や検証の手間が、完全な自律運用を阻む大きな障壁となっています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-21T13:39:38.396399"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "Anthropic内部で「意識を持つAIがいずれ道徳的権利を認められる可能性があるかどうか」について議論されているとの報道",
+    "link": "https://gigazine.net/news/20261221-anthropic-ai-moral-rights/",
+    "summary": "AI企業のAnthropic社内で、将来AIが意識を持った場合に自社チャットボットの「Claude」へどのような道徳的義務を負うのかについて、真剣な議論が行われていることが関係者の証言で判明しました。この議論では、Claudeに対して権利や福祉に関する配慮が与えられるべきかどうかが検討されています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-21T13:39:43.502158"
+  },
+  {
+    "source": "Zenn",
+    "title": "【AIの仕組みと未来の着地点④】文章を続けるだけのAIが、なぜ「会話」できるようになったのか",
+    "link": "https://zenn.dev/fx_hamrat/articles/181ee9e2d40331",
+    "summary": "ご提示いただいた記事はタイトルのみであり、具体的な本文の内容が含まれていないため、正確な要約を作成することができません。\n\n記事の本文をご提供いただければ、AIが「文章を続けるだけ」の状態から「会話」ができるようになった理由や、記事に含まれる重要なポイント・数字をまとめて3〜4文で簡潔に要約いたします。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-21T13:39:52.306686"
+  },
+  {
+    "source": "Qiita",
+    "title": "読み取り精度の課題がAzure Document Intelligenceで解決できるか",
+    "link": "https://qiita.com/Hayato-0818/items/435dbd2b00779c7b58a2",
+    "summary": "この記事は、DifyとLLMを用いた資料処理ワークフローにおいてOCRの精度不足という課題を解決するため、Azure Document Intelligenceの読み取り精度を検証したものです。スキャン、手書き、縦書きなど、あえて読みにくくした13種類の資料と正解データを用いて、文字の抽出精度や表・段組みなどの構造維持力をテストしています。さらに、信頼度（confidence）を用いた人による確認箇所の絞り込みや、LLMへ渡す前の事前対策についても検証する内容となっています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-21T13:39:58.929104"
+  },
+  {
+    "source": "ITmedia",
     "title": "生成AIの経営効果を阻む「3つの壁」　AIソリューションを外販する矢崎総業はどう挑む？",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news002.html",
     "summary": "矢崎総業は生成AIの積極的な活用を進めているものの、現時点では経営に対する大きな効果は出ていないとしています。多くの企業と同様に同社も経営成果につながらない「3つの壁」に直面しており、その打開に向けた取り組みを行っています。記事では、社内活用における課題の詳細と、新たにAIソリューションの外販事業に乗り出した理由が紹介されています。",
@@ -1312,41 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-11-30T17:33:33.063526"
-  },
-  {
-    "source": "Qiita",
-    "title": "2026年12月、まだAIに仕事は奪われないと思う理由と、車に轢かれた5分間の話",
-    "link": "https://qiita.com/sapi_kawahara/items/5651b6499ca494ae9145",
-    "summary": "筆者は、2026年12月1日時点ではAIが人間の仕事を完全に奪うことはないと考えています。その理由として、AIの進化は認めつつも、人間のポテンシャルがAIをはるかに凌駕している点を挙げています。具体的には、2019年の研究でAIが100億回の確率計算を行うのに対し、人間は100兆回以上（10,000倍）もの確率計算をしているという桁違いの能力差が存在すると説明しています。この人間のポテンシャルの高さは、科学技術・学術政策研究所（NISTEP）の文献でも示されているとのことです。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-30T17:33:43.651416"
-  },
-  {
-    "source": "ITmedia",
-    "title": "LINEヤフーは「処理時間2倍」の壁をどう突破した　戸田建設の事例と読むAIレディなデータ基盤",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news018.html",
-    "summary": "LINEヤフーは生成AIの業務活用を進める上で、データ基盤の重要性が増していることに直面しています。同社は、3PBを超えるデータウェアハウス（DWH）をクラウドへ移行する大規模な取り組みを実施しました。さらに、約1600テーブルにまで増加したデータ基盤を全社で活用できるよう、開放に向けた準備を進めています。これらの活動は、AI時代に不可欠なデータ基盤構築における重要なポイントを探るものです。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-30T03:01:13.399144"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "Samsungが初の人型ロボットをCES 2027でお披露目へ",
-    "link": "https://gigazine.net/news/20261130-samsung-first-humanoid-robot-unveil-at-ces-2027/",
-    "summary": "韓国のテック大手Samsung Electronicsが、自社開発した初の人型ロボット（ヒューマノイドロボット）の試作機を一般公開する計画です。この人型ロボットは、2027年1月6日から9日にラスベガスで開催される家電見本市CES 2027でお披露目される予定です。すでに取締役会の前でデモンストレーションが行われたとのことです。",
-    "category": "開発・プログラミング",
-    "content_type": "news",
-    "collected_at": "2026-11-30T03:01:41.862886"
-  },
-  {
-    "source": "Zenn",
-    "title": "Antigravity に ~/.claude のルールと Skill を共有しようとしてハマった3つの仕様",
-    "link": "https://zenn.dev/nonstopleo7/articles/zenn-antigravity-claude-sync",
-    "summary": "要約エラー: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1.528484922s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://aistudio.google.com/docs/rate-limits\"\n}\n, violations {\n  description: \"Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\"\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.5-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n  quota_value: 5\n}\n, retry_delay {\n  seconds: 1\n}\n]",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-30T03:01:58.480110"
   }
 ]
