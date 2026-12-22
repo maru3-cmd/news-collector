@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "メモリ価格7倍超でも企業はプライベートITを選ぶ　稼働率20％のサーバの引き上げて対応する方法",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news026.html",
+    "summary": "IDCの予測によると、企業のパブリッククラウド優先は15％未満にとどまり、メモリ価格が7倍超に高騰する中でもプライベートITへの再投資が進んでいます。このインフラ刷新の背景には、約20％にとどまるサーバの稼働率を引き上げるなどの対策が存在します。企業はコスト高に対応しながら、独自のIT環境の維持・活用を進めています。",
+    "category": "クラウド・インフラ",
+    "content_type": "news",
+    "collected_at": "2026-12-22T02:56:39.936490"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "AIエージェントプラットフォーム「Google Antigravity」のスマホアプリがAndroidとiOS向けに登場",
+    "link": "https://gigazine.net/news/20261222-google-anticravity-mobile/",
+    "summary": "AIを活用したソフトウェア開発プラットフォーム「Google Antigravity」のモバイル向けアプリが登場しました。本アプリは、AndroidとiOSの両方のプラットフォームに対応しています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-22T02:56:46.131154"
+  },
+  {
+    "source": "Zenn",
+    "title": "Claude Code に Whisker の公式 Skill を入れて画面拡張と3段検証を回す手順",
+    "link": "https://zenn.dev/mathru/articles/3390f6f9d570a8",
+    "summary": "この記事では、Claude CodeにWhiskerの公式Skillを導入し、画面拡張機能と3段検証のプロセスを実行する手順について解説しています。具体的な手順に従\nうことで、Claude Codeの機能を拡張し、より高度な検証を伴う開発作業を効率的に回すことが可能になります。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-22T02:56:54.508008"
+  },
+  {
+    "source": "Qiita",
+    "title": "AI時代のオブザーバビリティのトレンドを把握しよう - 2026年調査レポートを読む",
+    "link": "https://qiita.com/kobadain/items/67bb5826c4438cfbd4af",
+    "summary": "New Relicが公開した「2026年オブザーバビリティ予測レポート」は、世界2,575名を対象にした調査をもとに、AI時代の運用戦略について解説しています。記事では、AIによる開発の高速化がダウンタイム等のトラブル対応相殺されるというジレンマを指摘し、運用時の信頼性確保における観測の重要性を提言しています。本レポートを通じて、導入動機の傾向やAIを活用したインシデント対応、ROIに関する最新のトレンドを把握することができます。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-22T02:57:05.647196"
+  },
+  {
+    "source": "ITmedia",
     "title": "自律運用を目指すのに、AI判断の66％は人が検証　日本のITリーダー63％が挙げた課題",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/20/news005.html",
     "summary": "Dynatraceの調査によると、AI活用の期待と実態にはギャップがあり、日本ではAIによる判断の66%を人間が検証していることが明らかになりました。日本のITリーダーの63%が自律運用に向けた課題を挙げており、その割合は世界平均を大きく上回っています。AIが意図通りに稼働しているかどうかの確認や検証の手間が、完全な自律運用を阻む大きな障壁となっています。",
@@ -1312,41 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-12-01T10:17:26.446654"
-  },
-  {
-    "source": "Qiita",
-    "title": "AIに月額課金したら、自分に「使い切るノルマ」を課していた",
-    "link": "https://qiita.com/yangon/items/ba91bebf76404f6a25cc",
-    "summary": "月額課金型のAIサービス（Claude、ChatGPT、Geminiなど）を利用する際、ユーザーは「利用枠を使い切らないともったいない」と感じる心理に陥ることがあると指摘されています。しかし、この心理は本来の目的である「仕事を減らし自由時間を増やす」ことと矛盾し、急ぎでないリファクタリングなど、かえって不要な作業を生み出す原因となります。\n\nその結果、AIの利用量は増えても、自分の自由時間は減り、月額料金と引き換えに時間を支払うという皮肉な状況に陥ってしまいます。記事は、AI使用量の上限（便宜的に「100%」と表現）に達することがタスクの完了条件ではないとして、この「使い切るノルマ」という考えを見直すよう促しています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-01T10:17:36.849386"
-  },
-  {
-    "source": "ITmedia",
-    "title": "日本企業のAIエージェント活用、なぜ部分最適で止まるのか？　ServiceNow Japan社長に聞いた",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news065.html",
-    "summary": "日本企業ではAIエージェントの活用が広がりつつありますが、サイロ化した業務やシステムが障壁となり、導入が部分最適に留まる懸念があります。この状況では、期待されるROI（投資対効果）を出すことが難しいとされています。記事は、ServiceNow Japan社長に、部分最適から全体最適へ移行し、AIエージェントのROIを向上させるための重要なポイントについて問いかけています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-11-30T17:33:12.084727"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "無料でデジタル文書の電子署名ができる「DocuSeal」、最大100MBのPDF・DOCX・XLSX・画像形式に対応して署名ワークフローを自動化しセルフホスト可能",
-    "link": "https://gigazine.net/news/20261130-docuseal/",
-    "summary": "「DocuSeal」は、契約書などのデジタル文書の電子署名を無料で実現するオープンソースプラットフォームです。PDF、DOCX、XLSX、画像といった多様な形式のファイルを1件あたり最大100MBまで変換不要で直接読み込み、署名ワークフローを自動化します。これにより、ファイルの変換手間や外部サービスの利用料が不要となり、セルフホストも可能です。",
-    "category": "DX・業務改善",
-    "content_type": "news",
-    "collected_at": "2026-11-30T17:33:22.023899"
-  },
-  {
-    "source": "Zenn",
-    "title": "どの入口からでも、同じコンテキストとタスクを扱いたい。AIエージェントの環境の全体像",
-    "link": "https://zenn.dev/kaminariume/articles/agent-environments-overview",
-    "summary": "この記事は、AIエージェントの環境構築における重要なビジョンを提示しています。それは、エージェントがどのような入力経路（入口）からアクセスされても、常に同一のコンテキスト（状況認識）とタスクを処理できることです。これにより、エージェントの一貫した動作と効率性が確保され、ユーザーは経路に依存しないシームレスな体験を享受できるようになる点が、この全体像における重要なポイントです。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-11-30T17:33:33.063526"
   }
 ]
