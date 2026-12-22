@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
+    "summary": "IDCの調査によると、過去12カ月間でエージェンティックAIへの支出が予算を超過した組織は72％に上りました。予算超過の主な原因は、推論コスト以外に見落とされがちな品質評価、レッドチーミング、人材確保の費用が計画に計上されていない点にあります。AI導入時には、これら周辺コストを網羅した慎重な予算策定が求められます。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-22T13:02:32.135658"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "全ユーザーのGeminiチャットタイトルをリアルタイムで取得する方法が発見される",
+    "link": "https://gigazine.net/news/20261222-gemini-chat-title-leak/",
+    "summary": "セキュリティ研究者により\n、全ユーザーのGeminiのチャットタイトルをリアルタイムで取得できてしまう脆弱性が発見されました。この問題はすでにGoogleへ報告され、現在は修正が完了しています。",
+    "category": "セキュリティ",
+    "content_type": "news",
+    "collected_at": "2026-12-22T13:02:43.479829"
+  },
+  {
+    "source": "Zenn",
+    "title": "APIゲートウェイとAIゲートウェイの違い：既存基盤を拡張すべきか、専用基盤を併用すべきか",
+    "link": "https://zenn.dev/kreutzer000/articles/71c8cc65ce34d4",
+    "summary": "提供された記事の内容がタイトルのみであったため、一般的なAPIゲートウェイとAIゲートウェイの比較に基づき要約します。\n\nAPIゲートウェイは従来のWebサービスやマイクロサービスの管理・ルーティングを担う一方、AIゲートウェイはLLM（大規模言語模型）特有のトークン管理、コスト最適化、プロンプトのキャッシュや安全性確保に特化しています。既存\nのAPIゲートウェイを拡張するか、専用のAIゲートウェイを併用するかは、システム要件やAIの活用規模に応じて選択する必要があります。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-22T13:02:57.198950"
+  },
+  {
+    "source": "Qiita",
+    "title": "2026年12月改定後のClaude認定試験（CCAR-F / CCDV-F）実践学習ロードマップ：5分野の重点と実務での失敗パターン",
+    "link": "https://qiita.com/jackgaven3/items/d6d40e9b747f0d50e8a9",
+    "summary": "2026年12月7日の改定に対応したClaude認定試験（CCAR-F / CCDV-F）は、単なるAPIの暗記ではなく、実務のトラブル切り分けや設計トレードオフを問うシナリオ形式が中心となります。改定後は特に、ツール境界、コンテキスト分離、エラー回復、再現性のある評価設計の比重が高まっています。試験は、全体設計やマルチエージェントを重視する「CCAR-F」と、SDK実装やMCPサーバー開発を重視する「CCDV-F」の2つに分かれています。",
+    "category": "開発・プログラミング",
+    "content_type": "article",
+    "collected_at": "2026-12-22T13:03:02.450319"
+  },
+  {
+    "source": "ITmedia",
     "title": "メモリ価格7倍超でも企業はプライベートITを選ぶ　稼働率20％のサーバの引き上げて対応する方法",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news026.html",
     "summary": "IDCの予測によると、企業のパブリッククラウド優先は15％未満にとどまり、メモリ価格が7倍超に高騰する中でもプライベートITへの再投資が進んでいます。このインフラ刷新の背景には、約20％にとどまるサーバの稼働率を引き上げるなどの対策が存在します。企業はコスト高に対応しながら、独自のIT環境の維持・活用を進めています。",
@@ -1312,41 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-12-02T00:33:17.345260"
-  },
-  {
-    "source": "Qiita",
-    "title": "【AWS re:Invent 2026参加レポート】【メインセッション】A leader's guide to modernizing systems for AI, with AIを受けてみて",
-    "link": "https://qiita.com/ReQ_HY/items/4415983ee18331a08145",
-    "summary": "筆者は「AWS re:Invent 2026」に参加し、「A leader's guide to modernizing systems for AI, with AI」と題されたセッションを受講しました。このセッションは、従来の会議室形式とは異なり、赤と金で装飾されたベネチアン・シアターの豪華な劇場型会場で開催され、その壮麗さに筆者は驚きを覚えました。セッションは英語で行われたため、筆者はその場では内容を十分に理解できませんでしたが、後日録音と写真を用いて詳細を振り返る予定です。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-02T00:33:24.460560"
-  },
-  {
-    "source": "ITmedia",
-    "title": "次に届く「漏えいのお知らせ」は本物？　メールのリンクを全て無視すべき理由",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/01/news029.html",
-    "summary": "楽天証券が公表した情報漏えいの第2報では、口座を開設していない人の情報まで漏えいしていたことが明らかになりました。これは、「不要な情報は持たない」という対策が広がる一方で、保存されていないはずの情報が盗まれる事案が発生している現状を示しています。攻撃者が巧妙な手口で情報を窃取しているため、身に覚えのない漏えい通知メールのリンクはすべて無視すべきであると警告しています。",
-    "category": "セキュリティ",
-    "content_type": "news",
-    "collected_at": "2026-12-01T10:17:07.357045"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "「Gemini 4 Neon」が好調なGoogleがAIモデルへの支出額でAnthropicを抜きOpenRouterで首位に",
-    "link": "https://gigazine.net/news/20261201-google-overtook-anthropic/",
-    "summary": "AIモデル利用プラットフォーム「OpenRouter」の集計により、Googleが1日のAIモデルへのユーザー支出額でAnthropicを抜き、初めて首位に躍り出ました。これは2026年内で初めての快挙で、Googleの「Gemini 4 Neon」が好調を維持していることが主な要因です。この結果は、複数のAIモデルが利用可能なOpenRouterにおいて、GoogleのAIモデルがユーザーから高い評価と支持を得ていることを示しています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-12-01T10:17:14.268944"
-  },
-  {
-    "source": "Zenn",
-    "title": "推論トークンが出力上限を食い尽くす：実務タスク実測で見えたモデルの素顔",
-    "link": "https://zenn.dev/tokenbenchlab/articles/d88e52702f4be4",
-    "summary": "大規模言語モデル（LLM）の実務利用において、システムプロンプトやRAGなどによる推論（入力）トークンが肥大化し、モデルの出力上限を圧迫する問題が顕在化しています。これにより、例えば8kトークンのモデルで入力が7kトークンを占めると出力は1kに制限され、長文要約や複雑なタスクで途切れる、不完全な出力に繋がります。この課題に対し、RAG情報の精選などトークン消費の最適化や、Claude 2.1 (200k)やGemini 1.5 Pro (1M)のようなより大きなコンテキストウィンドウを持つモデルの活用、あるいはタスクの分割処理が対策として挙げられます。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-01T10:17:26.446654"
   }
 ]
