@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "AIが脆弱性を掘り起こす？　CVE年10万件超、即日対応が必要なのは何件だったか",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news036.html",
+    "summary": "2026年11月末時点で公開された脆弱性は10万件を超え、前年同期の約2.4倍に急増しました。WindowsやGoogle Chromeなどでも件数が増加しています。企業は全ての脆弱性に対応することが困難な中、どの脆弱性から優先して対処すべきかという課題に直面しています。",
+    "category": "セキュリティ",
+    "content_type": "news",
+    "collected_at": "2026-12-23T12:46:40.856811"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
+    "link": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
+    "summary": "Vals AIは、OpenAIの「GPT-Ada」で動作する200体のCodexエージェントを用い、学習を一切行わずに1億パラメータの言語モデル「Loch Ericht」の構築に成功しました。\nかかった時間はわずか73時間で、エージェントがパラメータを直接「記入」するという手法がとられました。\n完成したモデルは、120桁の数値の足し算や数学の文章問題にも対応可能とのことです。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-23T12:46:45.959517"
+  },
+  {
+    "source": "Zenn",
+    "title": "AIにあの手この手でCIAの未解読暗号「Kryptos K4」を解かせようとした全記録",
+    "link": "https://zenn.dev/equalmuse/articles/kryptos-k4-ai-challenge-record",
+    "summary": "提供された記事のタイトルと内容が非常に簡潔であるため、その前提に基づき推測を含む形で3文で要約します。\n\nこの記事では、CIA本部にある未解読の彫刻暗号「Kryptos K4」を、最新のAIを用いて解読しようと試みた全記録が綴られています。AIにあらゆるアプローチや手法を試行錯誤させましたが、現時点では決定的な解読には至っていません。しかし、難解な暗号にAIがどのように挑んだのか、その興味深いプロセスと結果が詳細に記録されています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-23T12:46:52.766054"
+  },
+  {
+    "source": "Qiita",
+    "title": "Claude Codeとの会話を「1会話1ファイル」でObsidianに残すスキルを作った",
+    "link": "https://qiita.com/suzukibelltree/items/050ea915a212a97bd038",
+    "summary": "この記事では、Claude Codeでの開発における「なぜそうしたか」という会話の文脈を記録するため、会話を要約して「1会話1ファイル」でObsidianに保存するスキル「`save-obsidian`」を自作したことが紹介されています。ターミナル内で完結する設計の相談や調査、実装の経緯を後から振り返るための仕組みで、使い始めてから約1ヶ月が経過しています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-23T12:46:58.447142"
+  },
+  {
+    "source": "ITmedia",
     "title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
     "summary": "富士通が「脱人月」を宣言した背景には、AIの台頭によるITサービスの価格モデルの転換があります。今後は「使った労働時間（人月）」ではなく、「成果」に対して対価を支払う仕組みへと変わりつつあります。2027年に向けたIT調達の現実解として、ユーザー企業はベンダーの値上げや新たな従量課金モデルにどう向き合うかが問われています。",
@@ -1312,41 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-12-03T05:44:21.600283"
-  },
-  {
-    "source": "Qiita",
-    "title": "AI時代の価値は現場の一次情報にある",
-    "link": "https://qiita.com/maskot1977/items/1abd93f23e2c5ad6c693",
-    "summary": "この記事では、AI時代において現場の一次情報や人間の独自体験に基づく洞察の価値が高まっていることが論じられています。一方で、Claude CodeやMCPなどのAIエージェントを活用し、日報作成、タスク管理、コード実装などを自動化する実践的なアプローチが紹介されています。さらに、Leanを用いた厳密な証明駆動開発や、VS Codeの新しいモデルルーター機能といった、システム設計やテストの効率化に関する手法も多角的に語られています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-03T05:44:26.738607"
-  },
-  {
-    "source": "ITmedia",
-    "title": "なぜ「更新できない」のか？ パッチを先送りする企業の盲点",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news050.html",
-    "summary": "この記事は、企業がパッチ適用を見送る背景には「更新しない」のではなく「更新できない」深刻な組織的要因が存在することを解説しています。更新の先送りを招く原因を探り、緊急時に確実にシステムを更新できるよう平時から整えておくべき条件について指摘しています。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-12-02T17:06:52.363013"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "X・YouTube・Instagram・TikTok・Bluesky・Discordなどへの予約投稿・自動再投稿・コメントとDMの集中管理ができる「OpenPost」、GitHubのリリースやRSSから自動投稿するワークフロー機能や画像・動画エディターも搭載",
-    "link": "https://gigazine.net/news/20261202-openpost/",
-    "summary": "「OpenPost」は、XやYouTube、Instagramなど複数のSNSの予約投稿やDM・コメント管理、画像・動画編集までを1つの画面で一元管理できる無料のオープンソースツールです。GitHubのリリースやRSSからの自動投稿ワークフロー機能も搭載されています。Dockerコンテナ1つでPostgreSQLごと手軽にセルフホストできる点が特徴です。",
-    "category": "クラウド・インフラ",
-    "content_type": "news",
-    "collected_at": "2026-12-02T17:07:03.997237"
-  },
-  {
-    "source": "Zenn",
-    "title": "PyTorch不要！好きなゲームエンジンにコピペ数十行で組み込める超軽量な神経進化エンジン『evo-brain』をRustで作った",
-    "link": "https://zenn.dev/daiki0322/articles/cf83c7df247d5a",
-    "summary": "ご提示いただいた記事のタイトルと内容に基づき、3文で要約いたします。\n\nRust製でPyTorchなどの重いフレームワークが不要な、超軽量の神経進化エンジン『evo-brain』が開発されました。\n本エンジンは、好きなゲームエンジンに数十行のコードをコピペするだけで簡単に組み込むことができます。\nAIや機械学習の専門的な知識がなくても、手軽にゲームへ神経進化の仕組みを導入できる点が大きな特徴です。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-02T17:07:10.184919"
   }
 ]
