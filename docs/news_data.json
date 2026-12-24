@@ -1,5 +1,32 @@
 [
   {
+    "source": "GIGAZINE",
+    "title": "360万行規模のコードでも変更チェックが約0.2秒で済む高速プログラミング言語「Blood」",
+    "link": "https://gigazine.net/news/20261224-blood-language/",
+    "summary": "高速な動作と開発のしやすさを両立させたオープンソースのプログラミング言語「Blood」が公開されました。Bloodは、360万行規模のコードであっても変更チェックやテストを約0.2秒という驚異的なスピードで実行できるのが特徴です。また、デスクトップアプリやウェブアプリの開発に必要なライブラリも豊富に備えています。",
+    "category": "開発・プログラミング",
+    "content_type": "news",
+    "collected_at": "2026-12-24T12:52:52.707687"
+  },
+  {
+    "source": "Zenn",
+    "title": "A Practical Framework for Separating Valuation from Momentum",
+    "link": "https://zenn.dev/tapeandtea2026/articles/287cd942b13268",
+    "summary": "ご提示いただいた記事のタイトルと内容は非常に簡潔なものであるため、提供された情報に基づき以下のように要約いたします。\n\n本記事では、投資において「バリュエーション（企業価値評価）」と「モメンタム（株価の勢い）」を切り離して考えるための実践的なフレームワークが提案されています。この枠組みを活用することで、投資家は企業のファンダメンタルズに基づく価値と市場の短期的なトレンドを明確に区別し、より合理的な投資判断を下すことが可能になります。（※記事本文の詳細なデータや数値については、提供されたテキスト内に記載されていません。）",
+    "category": "ビジネス・戦略",
+    "content_type": "article",
+    "collected_at": "2026-12-24T12:52:58.076289"
+  },
+  {
+    "source": "Qiita",
+    "title": "アウトプットばかりでアウトカムを語れない自分",
+    "link": "https://qiita.com/kmRyuuuuu/items/f2c1821f1048b68a2937",
+    "summary": "2年目エンジニアが初めての登壇に向けて1年分の振り返りを行ったところ、20個のネタ候補が集まったものの、すべて「何を作ったか」などのアウトプットばかりでした。いざ話を組み立てようとした際、「結局どんな成果があったのか」というアウトカムが語れないことに気づいたという記事です。",
+    "category": "その他",
+    "content_type": "article",
+    "collected_at": "2026-12-24T12:53:03.030820"
+  },
+  {
     "source": "ITmedia",
     "title": "「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
@@ -1321,32 +1348,5 @@
     "category": "その他",
     "content_type": "article",
     "collected_at": "2026-12-04T06:27:03.562199"
-  },
-  {
-    "source": "Qiita",
-    "title": "0。Cisco・AnthropicがClaude Coworkに企業向けの監査・隔離機能を追加した日、この無人投稿パイプライン専用のクラウド環境の数を数えたら、この数字だった",
-    "link": "https://qiita.com/Hideki_Tamae/items/eb1f29db60f59a1c4794",
-    "summary": "CiscoとAnthropicは、デスクトップ業務自動化エージェント「Claude Cowork」に対し、署名付きセンサーによる起動時検証や監査証跡、ポリシー管理を行う「Cisco AI Defense」を追加しました。Coworkは2026年1月に研究プレビューとして発表され、4月に一般提供へ移行したものです。この記事の筆者が、この企業向けセキュリティ強化の発表を知った日、自身の自動投稿パイプライン専用に用意したクラウド環境の数を数えたところ、その数は「0」でした。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-04T06:27:10.950613"
-  },
-  {
-    "source": "ITmedia",
-    "title": "顧客数は年初の約4倍　世界で急伸する法務AI「Legora」は日本市場をどう開拓するのか",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news038.html",
-    "summary": "法律事務所や企業の法務部門向けAIを提供する海外ベンダー「Legora」が、日本市場での本格展開を開始しました。同社の顧客数は年初の約700から3000以上に急増しています。日本市場を開拓するため、同社は3つの戦略を掲げて事業を拡大しています。",
-    "category": "ビジネス・戦略",
-    "content_type": "news",
-    "collected_at": "2026-12-03T21:15:09.891484"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "Windows 11の不要処理を削減してゲームや作業向けに軽量化できるオープンソースプロジェクト「AtlasOS」",
-    "link": "https://gigazine.net/news/20261203-atlasos/",
-    "summary": "「AtlasOS」は、Windows 11の広告表示やテレメトリ送信、不要なバックグラウンドプロセスなどの負荷を削減し、ゲームや作業向けに軽量化できる無料のオープンソースプロジェクトです。多機能ゆえにCPUやメモリを圧迫しがちなWindowsの環境を最適化することができます。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-12-03T21:15:14.945884"
   }
 ]
