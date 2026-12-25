@@ -1,5 +1,41 @@
 [
   {
+    "source": "ITmedia",
+    "title": "DeNAでさえ苦戦した　「AIで生まれた余力」、どう再配分するか問題を考える",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
+    "summary": "AI活用によって生まれた余力の振り向け先に関する調査では、「既存業務の品質向上・高度化」が最多となりました。しかし、余力が個々の担当業務の中でそのまま消化されてしまうと、企業としての新たな成長につながりにくいという課題があります。この記事では、DeNAのような先進企業でさえ苦戦する「AIが生んだ余力の再配分」について、企業が経営資源としてどう割り振るべきかという考え方を提言しています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-25T01:58:36.306077"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "Metaのスマートグラスがオランダで販売禁止に、無断撮影によるプライバシー侵害を問題視",
+    "link": "https://gigazine.net/news/20261225-meta-smart-glasses-sales-ban-netherlands/",
+    "summary": "オランダのアムステルダム地方裁判所は、プライバシー侵害の危険性を理由に、2026年12月24日付でMetaのスマートグラスの国内販売即時停止を命じました。スマートグラスによる無断撮影に加え、撮影した個人データの処理やAIモデルの学習への利用も、法的根拠がない限り禁止される判断が下されました。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-25T01:58:43.668386"
+  },
+  {
+    "source": "Zenn",
+    "title": "進撃のサンドボックス〜Claude Codeの「Operation not permitted」は、だいたい壁のせい〜",
+    "link": "https://zenn.dev/murzim/articles/cba57223ce2de7",
+    "summary": "この記事は\n、Claude Codeの使用時に遭遇する「Operation not permitted」というエラーについて解説しています。このエラーの原因は、主にシステムによるセキュリティの「壁（サンドボックス制限）」にあると述べています。サンドボックスの仕組みを理解することが、エラー解決の重要なポイントとなります。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-25T01:58:52.175287"
+  },
+  {
+    "source": "Qiita",
+    "title": "名探偵Codex〜Claude Codeが書いたコードをレビューさせるたびに、事件が起きる〜",
+    "link": "https://qiita.com/murzim/items/4e31dc829a676eaf8c63",
+    "summary": "この記事は、Claude Codeが作成したコードを別のAIであるCodexにレビューさせると、次々と問題（事件）が発見され、修正しても再び新たな指摘を受けてしまうという、終わらないデバッグのループをユーモラスに描いたものです。名探偵の行く先で事件が起きるお馴染みの構図に例え、AI同士のレビューにおける開発者の苦労とシュールな状況を伝えています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-25T01:58:58.202827"
+  },
+  {
     "source": "GIGAZINE",
     "title": "360万行規模のコードでも変更チェックが約0.2秒で済む高速プログラミング言語「Blood」",
     "link": "https://gigazine.net/news/20261224-blood-language/",
@@ -1312,41 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-12-04T10:52:17.925948"
-  },
-  {
-    "source": "Qiita",
-    "title": "MiniMax M4 が RouterBase で利用可能に（公式価格から 5% オフ）— Coding Agent クイック設定",
-    "link": "https://qiita.com/routerbase/items/4a1e775b2df2f923596d",
-    "summary": "MiniMaxの最新ネイティブマルチモーダルモデル「MiniMax M4」が、RouterBaseのOpenAI互換API経由で利用可能になりました。価格は公式定価から5%オフで提供されます。本モデルは総パラメータ2.74T（アクティブ66B）のMoEアーキテクチャを採用し、100万トークンの入力と最大25.6万トークンの出力に対応しています。長時間のコーディングタスクやツール連携エージェントなどの得意領域を持ちます。",
-    "category": "開発・プログラミング",
-    "content_type": "article",
-    "collected_at": "2026-12-04T10:52:23.206142"
-  },
-  {
-    "source": "ITmedia",
-    "title": "経験豊富なアーキテクトほど危ない　設計判断をゆがめる4つの認知バイアス",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news006.html",
-    "summary": "この記事は、設計判断において人間の認知バイアスが評価をゆがめる危険性を指摘しています。特に「経験豊富なアーキテクトほど危ない」とし、設計判断で頻出する4つの認知バイアスと、それらを生成AIがさらに強める仕組みについて解説しています。信頼できる設計を行うためには、こうしたバイアスへの対策が必要であると述べています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-12-04T06:26:53.381607"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "NVIDIA製半導体の中国への不正輸出に関する調査をラトニック商務長官らが妨害していたと商務省捜査官が内部告発",
-    "link": "https://gigazine.net/news/20261204-lutnick-interfered-nvidia-case/",
-    "summary": "NVIDIA製半導体の中国への不正輸出問題をめぐり、商務省・産業安全保障局（BIS）の捜査官が内部告発を行いました。それによると、調査は進められていたものの、ハワード・ラトニック商務長官やジェフリー・ケスラー副長官らによって捜査が妨害されていたとのことです。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-12-04T06:26:58.121939"
-  },
-  {
-    "source": "Zenn",
-    "title": "CellGemmaはなぜ遺伝子発現の残差を学習するのか",
-    "link": "https://zenn.dev/ai_practitioner/articles/6b2f23861ff99e",
-    "summary": "ご提示いただいた記事の内容はタイトルのみであり、具体的な本文が含まれていないため、正確な要約を作成することができません。\n\nもし「CellGemma」や「遺伝子発現の残差学習」に関する一般的な背景情報や、提供されたタイトルから推測される文脈に基づいた要約をご希望の場合は、その旨をお知らせください。記事の本文をご入力いただければ、すぐに3〜4文で要約いたします。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-12-04T06:27:03.562199"
   }
 ]
