@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "マイナポータル関連システムに不正アクセス、約30万人分漏えいか　中断した申請データなど",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news090.html",
+    "summary": "デジタル庁は、マイナポータル関連の2つのシステムに対する不正アクセスにより、約30万人分の個人情報が漏えいした可能性があると発表しました。流出した恐れのある情報には、マイナンバーや口座番号などが含まれています。本件を受け、現在一部の申請データなどの処理が中断されています。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-25T12:43:52.211263"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "Metaの詐欺広告をめぐる裁判でMetaの責任を問うには何が必要なのか",
+    "link": "https://gigazine.net/news/20261225-meta-lawsuit-problem/",
+    "summary": "Metaが運営するSNSでは著名人になりすました詐欺広告が横行していますが、同社の法的責任が認められた例はほとんどありません。前澤友作氏らが訴訟を起こしているものの、「詐欺広告の流通を許した」という点だけでMetaの責任を問うことは法律上困難とされています。専門家が、訴訟が棄却されずに継続した事例などを交えながら、Metaに勝訴する見込みや責任を問うための条件について解説しています。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-25T12:43:57.073568"
+  },
+  {
+    "source": "Zenn",
+    "title": "ブックマーク自動仕分けの作り方──振り分けルールは整理済みブックマークから学習させる",
+    "link": "https://zenn.dev/equalmuse/articles/bookmark-auto-organizer-launchd",
+    "summary": "ご提示いただいた記事のタイトルと内容に基づき、3文で簡潔に要約いたします。\n\nこの記事では、整理済みのブックマークのデータを活用して、自動仕分けの振り分けルールを学習させる方法について解説しています。手動でルールを細かく設定する手間を省き、効率的にブラウザ等のブックマーク環境を整理できるのが特徴です。実際の構築手順を通じて、日々の情報管理の効率化を図ることができます。",
+    "category": "その他",
+    "content_type": "article",
+    "collected_at": "2026-12-25T12:44:02.400980"
+  },
+  {
+    "source": "Qiita",
+    "title": "Anthropic が年末年始に利用枠を2倍にしているので、プログラマの活動がどれだけ下がるのかを GitHub の草で可視化してみた",
+    "link": "https://qiita.com/hisashi-ito/items/3a23e847866c0f4e5499",
+    "summary": "Anthropicは、2026年12月22日から2027年1月4日までの年末年始期間中、Claudeの有料プランの利用枠を2倍にするプロモーションを実施しています。これに合わせ、過去のGitHubデータを用いてプログラマの年末年始の活動量を国別に可視化しました。その結果、年末年始に活動した人の数は、通常時と比較して平均で36%減少していることが分かりました。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-25T12:44:07.335749"
+  },
+  {
+    "source": "ITmedia",
     "title": "DeNAでさえ苦戦した　「AIで生まれた余力」、どう再配分するか問題を考える",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
     "summary": "AI活用によって生まれた余力の振り向け先に関する調査では、「既存業務の品質向上・高度化」が最多となりました。しかし、余力が個々の担当業務の中でそのまま消化されてしまうと、企業としての新たな成長につながりにくいという課題があります。この記事では、DeNAのような先進企業でさえ苦戦する「AIが生んだ余力の再配分」について、企業が経営資源としてどう割り振るべきかという考え方を提言しています。",
@@ -1312,41 +1348,5 @@
     "category": "クラウド・インフラ",
     "content_type": "article",
     "collected_at": "2026-12-05T03:13:10.329456"
-  },
-  {
-    "source": "Qiita",
-    "title": "Jev の Noul で記事の言い換えを lint する、正規表現と補完し合った実測",
-    "link": "https://qiita.com/kai_kou/items/52105b674a377b86a132",
-    "summary": "この記事は、技術ブログの文章規範チェックにおいて、無限にある言い換えにより正規表現のlintだけでは検知漏れが発生するという課題を扱っています。その解決策として、既存の正規表現によるチェックの後ろに、TypeSafeのSystem One APIで使える判定用モデル「Jev」を組み合わせる手法を解説しています。",
-    "category": "開発・プログラミング",
-    "content_type": "article",
-    "collected_at": "2026-12-05T03:13:23.768943"
-  },
-  {
-    "source": "ITmedia",
-    "title": "2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
-    "summary": "米Forresterは2027年のセキュリティリスクに関する予測を発表し、AIの判断ミスによる過失訴訟でCEOが退任や取締役会の刷新に追い込まれるおそれがあると警告しました。残る予測では、攻撃者が不在でも発生する大規模なシステム障害に対し、多くの組織が備えられていないと指摘しています。",
-    "category": "セキュリティ",
-    "content_type": "news",
-    "collected_at": "2026-12-04T10:52:00.661890"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
-    "link": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/",
-    "summary": "OpenAIの報告書によると、2026年4月から11月までの7カ月間で、企業ユーザーによるAIへのリクエスト送信数が大きく増加していることが判明しました。特に「GPT-5.5-Thinking」などの大規模推論モデルの人気が高く、週間リクエスト数は3.5倍に急増しています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-12-04T10:52:06.304890"
-  },
-  {
-    "source": "Zenn",
-    "title": "AIコーディング副業でエラー原因を最速で特定するプロンプト記述手順と検証テストの実装マニュアル",
-    "link": "https://zenn.dev/andyailab/articles/4c584829f52621",
-    "summary": "提供された記事のタイトルと内容は同一の短いフレーズのみであるため、その内容をそのまま簡潔にまとめます。\n\n本文記事では、AIコーディングの副業においてエラーの原因を最速で特定するためのプロンプト記述手順と、検証テストの実装マニュアルについて解説しています。具体的な手順や数値データは提示されていませんが、AIを活用した効率的なデバッグ手法と検証プロセスの習得を目的としています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-04T10:52:17.925948"
   }
 ]
