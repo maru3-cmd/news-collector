@@ -1,5 +1,41 @@
 [
   {
+    "source": "ITmedia",
+    "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+    "summary": "電通は、IT、経理、法務、総務などの社内問い合わせ窓口を「Microsoft Teams」に一本化し、AIによる一次対応を開始しました。ITサービスデスクだけで月約3,000件あった問い合わせに伴う、既存ツールのライセンス費用や有人対応の人件費の高騰が背景にあります。約2.2万人の従業員を対象とするこの取り組みにより、AIを前提とした効率的な窓口への再構築が行われました。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-27T01:05:45.899847"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "拭くだけでメガネがくもらない「幸せなくもらないメガネふき」の効果を検証してみた",
+    "link": "https://gigazine.net/news/20261227-shiawase-glasses-cross/",
+    "summary": "「幸せなくもらないメガネふき」は、メガネを拭くだけで簡単にくもり止め効果を付与できる便利なアイテムです。GIGAZINEの冬のプレゼント大放出企画の景品として提供されたことを受け、実際に使用してその効果が検証されています。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-27T01:05:50.554586"
+  },
+  {
+    "source": "Zenn",
+    "title": "スマホ1台と生成AIで小中学生向け金融教育ゲームを個人開発してみた【RISE MONEY QUEST】",
+    "link": "https://zenn.dev/risekabutech/articles/ad965f5abe77d0",
+    "summary": "提供された記事はタイトルのみの短い情報ですが、要約すると以下のようになります。\n\n個人開発者が、スマホ1台と生成AIを活用して、小中学生向けの金融教育ゲーム「RISE MONEY QUEST」を制作しました。限られたリソースやツールを用いながら、子どもの金融リテラシー向上を目指したゲーム開発に取り組んだ内容となっています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-27T01:05:55.583288"
+  },
+  {
+    "source": "Qiita",
+    "title": "1.2秒でシフトを組むExcelの中身を開けてみたら、ただのVBAだった話 ── VBAは親方、JavaScriptは職人",
+    "link": "https://qiita.com/shu15511551/items/accd65ed640e7e7b7d68",
+    "summary": "12人分の1ヶ月分のシフトをボタン一つで1.2秒で作成できるExcelブックの仕組みが紹介されています。画面上は特別なソフトのように見えますが、実態はExcelのVBA（マクロ）によって構築されています。ZIPファイルを解凍すると `.xlsm` ファイルが現れ、「Alt ＋ F11」キーを押せばいつものVBEでコードを確認できるシンプルな構成になっています。",
+    "category": "その他",
+    "content_type": "article",
+    "collected_at": "2026-12-27T01:06:00.541474"
+  },
+  {
     "source": "GIGAZINE",
     "title": "APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」",
     "link": "https://gigazine.net/news/20261226-pomerado/",
@@ -1312,41 +1348,5 @@
     "category": "その他",
     "content_type": "news",
     "collected_at": "2026-12-06T14:46:23.102026"
-  },
-  {
-    "source": "Zenn",
-    "title": "なぜドメインモデリングを初級者に教えられないのか",
-    "link": "https://zenn.dev/kinzal/articles/6846e2f49ef8cb",
-    "summary": "ご提示いただいた記事の本文がないため、タイトル（「なぜドメインモデリングを初級者に教えられないのか」）のみから推測される一般的な要約を作成します。\n\nこの記事は、ドメインモデリングが持つ高い抽象度やビジネス要件をコードに落とし込む難しさから、経験の浅い初級者への指導がいかに困難であるかを論じています。初級者はプログラミングの構文や技術的な実装に手一杯であり、現実世界の複雑な業務ロジックを抽象化してモデル化する思考プロセスを習得する余裕がないことが主な理由です。そのため、段階的な学習アプローチや、具体的なコードとビジネスドメインを結びつける指導法の工夫が不可欠であると指摘されています。\n\n※もし具体的な本文のテキストをご提供いただければ、その内容に基づいた正確な要約に修正いたします。",
-    "category": "開発・プログラミング",
-    "content_type": "article",
-    "collected_at": "2026-12-06T14:46:28.729582"
-  },
-  {
-    "source": "Qiita",
-    "title": "企業で AI を安全に活用するには？オープンソース・セルフホスト AI プラットフォーム 7 選",
-    "link": "https://qiita.com/TianqiYuan/items/6d1c2dca88036b7a93b5",
-    "summary": "企業がAIエージェントの利用範囲を拡大するにつれ、社内データの参照やシステム操作などの業務において既存のセキュリティや管理体制に課題が生じています。具体的には、複数のエージェント間でアクセス認証情報が共有され、実行記録が分散することによって、問題発生時の追跡が困難になるという問題が指摘されています。この記事では、企業でAIを安全に活用するためのオープンソース・セルフホスト型AIプラットフォーム7選が紹介されています。",
-    "category": "セキュリティ",
-    "content_type": "article",
-    "collected_at": "2026-12-06T14:46:34.161402"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "Pornhubが『GTA6』発売1時間後にアメリカからのアクセスが激減したことを明らかに",
-    "link": "https://gigazine.net/news/20261206-gta-6-pornhub-traffic/",
-    "summary": "世界最大級の成人向け動画サイト「Pornhub」が、『グランド・セフト・オートVI（GTA6）』の発売前後の利用状況を公表しました。2026年11月19日の発売から1時間後、アメリカ国内からの同サイトへのアクセスが激減したことが明らかになっています。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-12-06T02:52:17.150207"
-  },
-  {
-    "source": "Zenn",
-    "title": "無料のAIアシスタント（Muse）に任せたら、1週間でOracle CloudにWordPress＋バックアップ＋監視＋ハニーポットができた",
-    "link": "https://zenn.dev/fuetas/articles/e9f71c95d7bfa0",
-    "summary": "無料のAIアシスタント「Muse」を活用し、わずか1週間でOracle Cloud上にWordPress環境を構築することに成功しました。このプロジェクトでは、基本のブログ機能だけでなく、バックアップ、監視システム、さらにはハニーポット（セキュリティ対策・おとりシステム）までの実装が完了しています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-06T02:52:22.328558"
   }
 ]
