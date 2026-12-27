@@ -1,5 +1,32 @@
 [
   {
+    "source": "GIGAZINE",
+    "title": "AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」",
+    "link": "https://gigazine.net/news/20261227-cli-printing-press/",
+    "summary": "「CLI Printing Press」は、サービス名などの情報をもとに裏側の非公開APIも含めて解析し、AIエージェント向けの専用CLIやMCPサーバーを自動生成するツールです。AIがウェブサービスを操作する際の、ブラウザ読み取りやドキュメント調査にかかる時間と膨大なトークン消費という\n課題を解決します。これにより、コマンドを用いて高速かつ低コストに外部ツールを扱えるようになります。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-27T12:13:12.792084"
+  },
+  {
+    "source": "Zenn",
+    "title": "A practical first pass for planning a website with AI",
+    "link": "https://zenn.dev/remapperapp/articles/27383025258f2f",
+    "summary": "ご提示いただいた記事のタイトルと内容が非常に短いため、提供された情報を元にした要約文を作成します。\n\nこの記事では、AIを活用してウェブサイトの計画を効率的かつ実用的に最初に行う方法について解説しています。具体的な手順や数値データは提示されていませんが、AIツールを用いることでサイト構築の初期段階をスムーズに進められることが示唆されています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-27T12:13:17.790715"
+  },
+  {
+    "source": "Qiita",
+    "title": "モデルを変えたら、日記の返事が書き手の書き方に寄るようになった",
+    "link": "https://qiita.com/BSF/items/886fe43d17802b4332bf",
+    "summary": "AIモデルを「Gemini 3.1 Flash-Lite」から後継の「Gemini 3.5 Flash-Lite」へ1行のコード変更で移行したところ、日記に対するAIの返信に変化が生じました。性能向上ではなく、日記に「^_^」と書くとAIも絵文字で返すなど、書き手の書き方に大きく寄り添うようになったという内容です。価格面では若干の値上がりがあったものの、1人あたり月100円未満の設計に収まっています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-27T12:13:22.964763"
+  },
+  {
     "source": "ITmedia",
     "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
@@ -1321,32 +1348,5 @@
     "category": "その他",
     "content_type": "news",
     "collected_at": "2026-12-07T02:56:35.287127"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "『フォートナイト』内で開催されたラッパー・ドレイクのデジタルコンサートに1900万人以上が集結、ゲームのライブイベント＆デジタルコンサートの動員記録を更新",
-    "link": "https://gigazine.net/news/20261207-fortnite-drake-digital-concert/",
-    "summary": "人気ゲーム『フォートナイト』内の1日限定イベント「Out of Time」で、ラッパーのドレイクの正体が明かされデジタルコンサートが開催されました。このイベントには1900万人以上が参加し、ゲーム内ライブおよびデジタルコンサートの動員記録を更新しました。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-12-07T02:56:39.997096"
-  },
-  {
-    "source": "Zenn",
-    "title": "【2026/11/9】Claude Fable 5.2/Mythos 5.2登場。2割値下げと、APIの移行で壊れる4つの変更",
-    "link": "https://zenn.dev/sktt_panda/articles/claude-fable-mythos-5-2-release-2026-11",
-    "summary": "提供された記事のタイトルと内容に基づく要約は以下の通りです。\n\n2026年11月9日に、新モデル「Claude Fable 5.2」および「Mythos 5.2」が登場しました。本アップデートでは利用料金が2割値下げされた一方で、APIの移行に伴い4つの仕様変更が発生し、システムに影響が出る可能性があります。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-07T02:56:45.498637"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "WebP画像は黒塗りで隠した文字の情報が画像全体に残ってしまう可能性がある",
-    "link": "https://gigazine.net/news/20261206-webp-redact/",
-    "summary": "画像内の個人情報や機密情報を黒く塗りつぶす「墨消し」を行った際、JPEGなどの非可逆圧縮形式では隠した文字の情報が画像の別の場所に残ってしまう危険性があります。プログラマーのトーマス・カルピニエツ氏によると、特にWebP形式の画像でこの現象に注意が必要であると警告されています。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-12-06T14:46:23.102026"
   }
 ]
