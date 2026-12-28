@@ -1,6 +1,42 @@
 [
   {
     "source": "ITmedia",
+    "title": "AIエージェントの成果物、8割が「人が手直し」　想定外の挙動への対策は",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news015.html",
+    "summary": "AIエージェントの成果物に関する調査によると、約8割の現場で人間による修正が行\nわれており、そのまま使えるケースは少ないことが分かっています。こうした現状を受け、AIの想定外の挙動に対する様々な対策が現場で講じられています。記事では、AIエージェントを活用する上での課題と、その対策について詳しく取り上げています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-28T14:56:45.200454"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」",
+    "link": "https://gigazine.net/news/20261228-big-arrow-on-the-screen/",
+    "summary": "AIエージェントにPC操作を任せる際、人間の操作が必要な場所が文章だけで伝わりにくい課題を解決するため、オープンソースのツール「big-arrow-on-the-screen」が開発されました。本ツールはmacOSの画面上に大きな矢印・四角・テキストを直接描画し、クリックすべき場所を視覚的に案内できるコマンドラインツールおよびAIエージェント向けスキルです。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-28T14:56:51.134899"
+  },
+  {
+    "source": "Zenn",
+    "title": "エラーの文を信じて直すと遠回りする 5 つの場面（Windows × AI エージェント）",
+    "link": "https://zenn.dev/ai_banto_note/articles/bc7180b6db37fa",
+    "summary": "ご提示いただいた記事の内容はタイトルのみであるため、タイトルを基にした簡潔な要約となります。\n\nWindowsとAIエージェントを活用する際、画面に表示されるエラーメッセージをそのまま信じて修正作業を行うと、かえって遠回りになってしまう場面が5つ存在します。AIの提案やエラー文面を鵜呑みにせず、状況を正しく見極めることの重要性を指摘しています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-28T14:56:56.467954"
+  },
+  {
+    "source": "Qiita",
+    "title": "AIと一緒に、1月1日設立の会社登記を申請しました!",
+    "link": "https://qiita.com/hannari-dev/items/338e49898698aba1595b",
+    "summary": "この記事は、ソフトウェアエンジニアの著者が、司法書士に頼らずChatGPTやClaudeなどのAIを活用して「はんなりdev合同会社」の設立登記を一人でオンライン申請した体験談です。2026年12月28日に申請を行い、設立日は2027年1月1日を予定しています。初心者である著者が、AIへの相談内容や電子申請でのつまずきポイントなどを共有し、フリーランスや個人開発者の参考になる情報を提供しています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-28T14:57:02.250627"
+  },
+  {
+    "source": "ITmedia",
     "title": "内製化の内部設計は「作らない開発」へ　製造業に学ぶ部品活用と品質保証",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news013.html",
     "summary": "内製化を進める企業では、プログラムを一から作るのではなく、既存の部品を組み合わせる「作らない開発」が基本となります。設計の初期段階では、必要な要素の調達や、誰が部品の品質を保証するのかを明確にすることが重要です。記事では、PM歴40年の筆者が、製造業の設計手法をヒントにその具体的な内部設計の進め方を解説しています。",
@@ -1312,41 +1348,5 @@
     "category": "その他",
     "content_type": "article",
     "collected_at": "2026-12-08T17:19:14.522106"
-  },
-  {
-    "source": "ITmedia",
-    "title": "AIコストを「推論費用」だけで見積もると最大6割ずれる　IDCが挙げる6つの見落とし",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news014.html",
-    "summary": "IDCの調査によると、AIエージェントを導入する組織の72％が予算を10％以上超過しています。AIの総所有コストを「推論費用」だけで試算すると、実際より30〜60％も過小評価してしまうことが判明しました。記事では、予算超過を防ぐために見落としがちな6つの確認項目を紹介しています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-12-08T07:20:07.831791"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "フードデリバリーサービス「DoorDash」から2億7300万人分の個人情報流出の可能性、ユーザーの氏名や住所のほかドライバーの配達回数などを含む",
-    "link": "https://gigazine.net/news/20261208-doordash-data-breach-273-million-users/",
-    "summary": "フードデリバリーサービス「DoorDash」が不正アクセスを受け、最大2億7300万人分の個人情報が流出した可能性があることが明らかになりました。流出したのは、ユーザーの氏名、メールアドレス、電話番号、配達先住所などで、ドライバーについてはこれらの情報に加え配達回数なども含まれています。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-12-08T07:20:13.122149"
-  },
-  {
-    "source": "Zenn",
-    "title": "Claude Code 2.1.336〜337：auto mode未判定でclaude -pがexit 1に、status lineも変更",
-    "link": "https://zenn.dev/sktt_panda/articles/claude-code-2026-12-auto-mode-exit-statusline",
-    "summary": "Claude Codeのバージョン2.1.336〜337がリリースされ、いくつかの重要な変更が行われました。auto modeが判定されていない状態で`claude -p`を実行した場合に、終了コード1（exit 1）で終了するよう仕様が変更されています。また、それに伴いステータスライン（status line）の表示も変更されました。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-08T07:20:18.103297"
-  },
-  {
-    "source": "ITmedia",
-    "title": "AIエージェントの「マルチベンダー連携」、何が足りない？　ERP最大手SAPの答えは",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
-    "summary": "企業がAIエージェントを全社\n業務に適用するためには、マルチベンダー環境のソフトウェアに対応している必要があります。しかし、現状のAIエージェントにはそれが不足しており、各社で連携できないことが障壁となっています。ERP最大手のSAPに対し、このマルチベンダー連携における課題や解決策についての見解が問われています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-12-07T17:41:13.241665"
   }
 ]
