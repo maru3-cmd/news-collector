@@ -1,5 +1,32 @@
 [
   {
+    "source": "GIGAZINE",
+    "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
+    "link": "https://gigazine.net/news/20261229-openbot/",
+    "summary": "「OpenBot」は、ローカルPCや自前サーバーで複数のAIエージェントをチームとして動かせる無料アプリです。Codex、Claude Code、Gemini、Grokなど多様なAIモデルと接続できます。分散しがちなチャット履歴や作業ファイルを一元管理し、作業をまとめて進めることが可能です。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-29T14:04:23.744521"
+  },
+  {
+    "source": "Zenn",
+    "title": "pythonアプリの正しさを『証明する』~ 定理証明支援系を作ってみる",
+    "link": "https://zenn.dev/kumo01/articles/20261229_proving-python-apps",
+    "summary": "ご提示いただいた記事の内容（タイトルのみ）を基に、3〜4文で要約します。\n\nこの記事では、Pythonアプリケーションの正しさを数学的に「証明する」ためのアプローチとして、定理証明支援系を自作する試みが紹介されています。通常はテストによってバグのなさを確認するPythonアプリに対し、厳密な論理を用いてプログラムの正確性を保証する手法を解説しています。プログラミングの信頼性を高める高度な技術に関心のあるエンジニアに向けて、定理証明支援系の仕組みや実装のポイントを学ぶ手がかりを提供しています。",
+    "category": "開発・プログラミング",
+    "content_type": "article",
+    "collected_at": "2026-12-29T14:04:29.476697"
+  },
+  {
+    "source": "Qiita",
+    "title": "長年使った Excel の「ファイル一覧」が、開かずに中身まで読める道具になった話 ── VBAターボエンジンを載せた",
+    "link": "https://qiita.com/shu15511551/items/c0fc64fe3cc4d9ee507c",
+    "summary": "この記事は、フォルダ内のファイルを一覧表示し、ファイルを開かずに右側で中身を確認できるExcelツールを紹介するものです。「VBAターボエンジン」を搭載することで従来の「ファイル一覧」ブックを作り替えており、開発にはClaude Codeが活用されています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-29T14:04:34.517371"
+  },
+  {
     "source": "ITmedia",
     "title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」　1300社調査で判明",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
@@ -1321,32 +1348,5 @@
     "category": "セキュリティ",
     "content_type": "news",
     "collected_at": "2026-12-09T06:15:59.465638"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "「Firefox 162」正式版リリース、URLコピー時に追跡用パラメーターを自動削除＆サービス終了間近の「Arc」からの移行に対応",
-    "link": "https://gigazine.net/news/20261209-firefox-162/",
-    "summary": "ウェブブラウザ「Firefox 162」の正式版がリリースされ、URLコピー時の追跡用パラメーターの自動削除機能が追加されました。また、終了間近の「Arc」ブラウザからのデータ移行にも対応しています。さらに、モバイル版ではAndroidでのフィンガープリンティング保護の強化や、iOSでの内蔵VPN提供が開始されました。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-12-09T06:16:04.340280"
-  },
-  {
-    "source": "Zenn",
-    "title": "今さら聞けない「grill-me」再入門",
-    "link": "https://zenn.dev/mixi/articles/c00ce51be8f4aa",
-    "summary": "提供された記事の内容がタイトル名のみ（「今さら聞けない『grill-me』再入門」）であるため、具体的な詳細や数字が含まれていません。情報が不足しているため、このタイトルに基づいた一般的な要約の作成は困難です。記事の本文をご提供いただければ、改めて3〜4文で簡潔に要約いたします。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-12-09T06:16:10.043777"
-  },
-  {
-    "source": "Qiita",
-    "title": "学習と推論は何が違うのか？ ～ LLMの正体を知る25日間・7日目 ～",
-    "link": "https://qiita.com/lowgain/items/0e0d6ddf40769578e136",
-    "summary": "この記事は、「LLMの正体を知る25日間 Advent Calendar 2026」の7日目で、機械学習における「学習（Training）」と「推論（Inference）」の違いについて解説しています。学習ではデータを使ってモデルのパラメータを最適化するのに対し、学習済みモデルを利用するのが推論や推論エンジンです。記事では、この違いを学校の「試験勉強」と「試験本番」に例えて分かりやすく説明しています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-09T06:16:21.457152"
   }
 ]
