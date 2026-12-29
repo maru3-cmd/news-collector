@@ -1,6 +1,33 @@
 [
   {
     "source": "ITmedia",
+    "title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」　1300社調査で判明",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
+    "summary": "LightResearchが1,300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用における最大の課題は、活用方法の不明確さではなく「利用者が一部に限られること」であることが判明しました。多くの企業で利用が全社に広がっていないことが、今後の大きな課題となっています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-29T04:04:03.792035"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "氷はなぜあんなに滑りやすいのか？",
+    "link": "https://gigazine.net/news/20261229-why-ice-is-so-slippery/",
+    "summary": "オスロ大学などの研究チームが氷の表面で起こる現象を分子レベルでシミュレーションした結果、氷が滑りやすい理由が明らかになりました。氷の上をわずか1mmほど滑るだけで摩擦熱が発生し、摩擦が大幅に減少してさらに滑りやすくなることが判明しました。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-29T04:04:09.672704"
+  },
+  {
+    "source": "Zenn",
+    "title": "Meta「Muse」12月のアップデートまとめ——日本でボイスモード開始、Muse Network、Glimmer 1.5公開",
+    "link": "https://zenn.dev/sktt_panda/articles/meta-muse-2026-12-updates-roundup",
+    "summary": "Metaの「Muse」に関する12月のアップデートでは、日本でのボイスモードの開始が発表されました。さらに、新機能として「Muse Network」の展開や「Glimmer 1.5」の公開が行われています。",
+    "category": "その他",
+    "content_type": "article",
+    "collected_at": "2026-12-29T04:04:14.636595"
+  },
+  {
+    "source": "ITmedia",
     "title": "AIエージェントの成果物、8割が「人が手直し」　想定外の挙動への対策は",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news015.html",
     "summary": "AIエージェントの成果物に関する調査によると、約8割の現場で人間による修正が行\nわれており、そのまま使えるケースは少ないことが分かっています。こうした現状を受け、AIの想定外の挙動に対する様々な対策が現場で講じられています。記事では、AIエージェントを活用する上での課題と、その対策について詳しく取り上げています。",
@@ -1321,32 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-12-09T06:16:21.457152"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "Android 18(Daifuku)のベータ版をPixelにインストールする手順まとめ",
-    "link": "https://gigazine.net/news/20261209-android-18-beta-pixel/",
-    "summary": "2026年12月3日に「Android 18（Daifuku）」のベータ版がリリースされました。現時点では目立った新機能は搭載されていません。この記事では、今後のテストに向けてGoogle Pixel端末に同ベータ版をインストールする手順がまとめられています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-12-08T17:19:03.234704"
-  },
-  {
-    "source": "Zenn",
-    "title": "DeepL API Free（月50万字）× Edge/Firefox/Chrome 二言語対訳環境構築【2026】",
-    "link": "https://zenn.dev/swelzh/articles/2606d55c37f110",
-    "summary": "ご\n提示いただいた記事の内容はタイトルのみですが、要約いたします。\n\nこの記事では、月50万字まで無料で利用できる「DeepL API Free」を活用し、Edge、Firefox、Chromeの各ブラウザ上で二言語の対訳環境を構築する方法を解説しています。",
-    "category": "開発・プログラミング",
-    "content_type": "article",
-    "collected_at": "2026-12-08T17:19:08.889960"
-  },
-  {
-    "source": "Qiita",
-    "title": "ミニPCでの音声入力試作",
-    "link": "https://qiita.com/yukimituki11/items/d3cefcc26b5a62233b87",
-    "summary": "WindowsミニPCを活用し、常時音声を聞き取って自動で文字起こしし、リアルタイムでテキストファイルに追記・保存し続けるシステムの構築手順の記録です。長時間の連続稼働でもメモリ不足や書き込み漏れを防ぐため、発話の区切りごとに音声認識を行うループ構成を採用しています。最初のステップとして、Python（推奨3.10〜3.12）のインストールと「Add python.exe to PATH」へのチェックが必要となります。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-12-08T17:19:14.522106"
   }
 ]
