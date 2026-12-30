@@ -1,5 +1,32 @@
 [
   {
+    "source": "GIGAZINE",
+    "title": "AmazonのKindleストア・Apple Books・Google Playブックスで電子書籍を販売するための手順をまとめてみた、どのストアのUI・UXが優れているのか？",
+    "link": "https://gigazine.net/news/20261230-ebook-store/",
+    "summary": "GIGAZINEが、AmazonのKindleストア、Apple Books、Google Playブックスの3つのプラットフォームで電子書籍を販売するための手順を比較・解説しています。各ストアにおける出版手続きの違いや、ユーザーインターフェース（UI）、ユーザーエクスペリエンス（UX）の優劣について検証を行っています。詳細は元記事より確認できます。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-30T13:16:03.566214"
+  },
+  {
+    "source": "Zenn",
+    "title": "日本語UI実機検証：Veo 3.1 Lite 首尾フレーム連結と0クレジット2K拡大｜白紙キャンバスから12秒環境音つきアニメ動画を180ク",
+    "link": "https://zenn.dev/voidreign/articles/9291f7c8b8ee99",
+    "summary": "ご提示いただいた記事のタイトルと内容（極めて短いテキスト）に基づく要約は以下の通りです。\n\nAI動画生成ツール「Veo 3.1 Lite」の日本語UIによる実機検証記事です。首尾フレーム連結機能や0クレジットでの2K拡大を活用し、白紙のキャンバスから12秒間で環境音付きアニメーション動画を作成するプロセスが解説されています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-30T13:16:09.642280"
+  },
+  {
+    "source": "Qiita",
+    "title": "ループエンジニアリングのコツ。AIに点数で選ばせると、良くなった版を捨ててしまう場合がある",
+    "link": "https://qiita.com/Haradasn/items/7d912498b69c6a7b345c",
+    "summary": "AIが人間からの追加指示なしで「描く、評価する、直す」のループを4回繰り返した結果、画像のクオリティが大きく向上しました。\n比較すると、右側の改善版では提灯が主役に引き立ち、石畳の濡れた質感や光の反射が精巧に表現されています。\nまた、画面内の真っ黒に近い画素の割合は、ループ前の32.3%から7.6%へと大幅に減少しました。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-30T13:16:20.002583"
+  },
+  {
     "source": "ITmedia",
     "title": "「AIでCOBOL変換」は百害あって一利なし？ 日立撤退で揺れた2026年「レガシー刷新」記事トップ10【年間ランキング】",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news098.html",
@@ -1321,32 +1348,5 @@
     "category": "セキュリティ",
     "content_type": "news",
     "collected_at": "2026-12-10T10:03:55.722175"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "学生がClaude Fable 5.2を使いわずか5時間で新たな準惑星候補を特定",
-    "link": "https://gigazine.net/news/20261210-ai-find-dwarf-planet/",
-    "summary": "ある博士課程の学生が、AI「Claude Fable 5.2」に天文台の撮影画像を読み込ませ、新たな準惑星候補の特定に成功しました。作業にかかった時間はわずか5時間でした。AIを活用することで、天体観測データの分析が大幅に効率化できる事例として注目されています。",
-    "category": "AI・生成AI",
-    "content_type": "news",
-    "collected_at": "2026-12-10T10:04:00.946859"
-  },
-  {
-    "source": "Zenn",
-    "title": "お互い良くしたいのに、どうして相手の話を聞きたくなくなるのか",
-    "link": "https://zenn.dev/satto_workspace/articles/when-disagreement-feels-like-rejection",
-    "summary": "ご提示いただいた記事はタイトルと見出しのみで具体的な本文が含まれていないため、一般的な心理学的・コミュニケーションの観点から推測して要約します。\n\nお互いを良くしたいという善意があるにもかかわらず、相手の話を聞けなくなるのは、自分の正しさや意見をわかってほしいという防衛本能が働くためです。相手の意見を受け入れることが自身の否定や敗北のように感じられてしまうことが、対話を難しくする主な原因となります。この壁を乗り越えるためには、まず相手の意図を否定せずに受け止める姿勢を持つことが重要です。\n\n※もし具体的な本文のテキストをご提供いただける場合は、その内容に基づ\nいた正確な要約を作成いたしますので、再度貼り付けてお知らせください。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-12-10T10:04:08.613258"
-  },
-  {
-    "source": "Qiita",
-    "title": "並列実行しているエージェントの管理がしんどいので、AIに任せる",
-    "link": "https://qiita.com/Gaakuu/items/f36e5e8ffc4eb92bf348",
-    "summary": "提供された記事の前半部分によると、著者は複数のAIエージェント（Claude Code）を並列稼働させて仕事を効率化する中で、人間がボトルネックになる課題に直面しています。具体的には、最大6つ以上のセッションが同時に動き、待ち時間に次々と新しい指示を出していると、各エージェントからの承認依頼が人間に殺到して管理しきれなくなっています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-10T10:04:13.696168"
   }
 ]
