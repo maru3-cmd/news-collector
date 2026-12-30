@@ -1,5 +1,41 @@
 [
   {
+    "source": "ITmedia",
+    "title": "「AIでCOBOL変換」は百害あって一利なし？ 日立撤退で揺れた2026年「レガシー刷新」記事トップ10【年間ランキング】",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news098.html",
+    "summary": "2026年は国産メインフレームの終了時期が相次いで示され、レガシーシステムの刷新に向けた関心が急速に高まっています。この記事では、読者が注目した「レガシー刷新」に関する記事トップ10を紹介し、刷新を完了した企業に見られる2つの共通点を明らかにしています。特に「AIによるCOBOL変換」の是非や、日立の撤退といった動きが業界に大きな波紋を広げたことがうかがえます。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-30T02:19:26.574265"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
+    "link": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
+    "summary": "アメリカ議会下院に、中国企業などの一部AIモデルのダウンロード時に氏名や電話番号の登録を義務付ける「TRACE法案」が提出されました。これに対し、AIの自由な利用を支援する団体「OSAI Defense」は、匿名での研究が困難になることや、アメリカの開発者による改良版にも規制が及ぶとして反対を呼びかけています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2026-12-30T02:19:36.834811"
+  },
+  {
+    "source": "Zenn",
+    "title": "問い合わせ自動化入門：AIから人に引き継ぐ線をどう決めるか",
+    "link": "https://zenn.dev/yushiyamamoto/articles/inquiry-escalation-design-2026-11",
+    "summary": "この記事は、カスタマーサポートなどの問い合わせ自動化において、AIが対応すべき範囲と人間へ引き継ぐべき境界線をどのように設定すべきかについて解説しています。AIによる効率化を図りつつ、顧客満足度を損なわないための適切なエスカレーション基準の設計の重要性を示しています。（※提供された記事の内容がタイトルのみであったため、タイトルから推測される一般的な要約となります。）",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-30T02:19:45.748230"
+  },
+  {
+    "source": "Qiita",
+    "title": "最近使ってみたAI画像生成サイト",
+    "link": "https://qiita.com/cao1900863627/items/b698155605225e9ccd4c",
+    "summary": "この記事は、著者が最近利用したAI画像生成サイト「Gazouya」の感想について述べています。プロンプトを入力するだけで簡単に画像が作成でき、思っていたよりも手軽だったと評価しています。記事内では、雨の日の猫、抹茶と大福、海沿いの電車といった具体的なイラストや写真の生成例が紹介されています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-30T02:19:52.305359"
+  },
+  {
     "source": "GIGAZINE",
     "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
     "link": "https://gigazine.net/news/20261229-openbot/",
@@ -1312,41 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "article",
     "collected_at": "2026-12-10T10:04:13.696168"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "Thunderbirdでメール作成や転送の前に差出人アドレスを必ず選ばせて誤送信を防ぐアドオン「Identity Chooser」",
-    "link": "https://gigazine.net/news/20261209-identity-chooser/",
-    "summary": "Thunderbird\n向けのアドオン「Identity Chooser」は、メールの作成や転送の際に必ず登録済みの差出人一覧を表示させ、毎回手動で選択させることで誤送信を防ぎます。仕事用やプライベート用など複数のメールアドレスを使い分ける際、デフォルト設定のまま別の差出人から送信してしまうミスを防止できます。自動切り替えに頼らず、明示的にアドレスを選ばせたい場合に便利なツールです。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-12-09T19:30:49.491852"
-  },
-  {
-    "source": "Zenn",
-    "title": "AIの予約投稿が、予定より9時間早く出た。通知の名前の時刻は日本時間で、予定は世界標準時だった",
-    "link": "https://zenn.dev/ai_shihan/articles/6ced6f726f6a9a",
-    "summary": "提供された記事の内容をまとめると以下の通りです。\n\nAIによる予約投稿が予定より9時間早く公開されるトラブルが発生しました。原因は、通知に表示された時刻が日本時間であったのに対し、予約設定は世界標準時（UTC）で行われていたことによるものです。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-09T19:30:56.765665"
-  },
-  {
-    "source": "Qiita",
-    "title": "プログラミング知識ゼロ生成AIでカナ入力アドベンチャーゲーム開発",
-    "link": "https://qiita.com/Junji_Suzuki_JBOYSOFT/items/14e5679e73b34dbfe420",
-    "summary": "提供された記事の冒頭部分を3文で要約します。\n\n東京世田谷区在住の「用賀じゅんちゃんおじさん」が、プログラミング知識ゼロの状態から、無料の生成AI「Gemini」を使って\nカナ入力アドベンチャーゲームの開発に挑戦する記事です。Geminiの利用にあたっては、利用規約や免責事項を各自で確認するよう注意が促されています。具体的な開発手順として、完成させたプロンプト（日本語の指示文）をGeminiの入力欄に貼り付けて送信する方法が紹介されています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-09T19:31:05.651317"
-  },
-  {
-    "source": "ITmedia",
-    "title": "深刻な脆弱性が9カ月で4倍　Datadogに聞く急増の理由と日本企業の課題",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news029.html",
-    "summary": "Datadogの調査によると、クラウドサービスの深刻な脆弱性がわずか9カ月で4倍に急増しました。短期間での急増の背景や、システムが侵害された場合の被害を最小限に抑えるために日本企業が最初に着手すべき対策について解説しています。",
-    "category": "セキュリティ",
-    "content_type": "news",
-    "collected_at": "2026-12-09T06:15:59.465638"
   }
 ]
