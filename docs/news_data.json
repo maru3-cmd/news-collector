@@ -1,5 +1,32 @@
 [
   {
+    "source": "GIGAZINE",
+    "title": "タイトーのアーケードゲームやガラケー向けゲームを3個まとめてNintendo Switchに移植した「レインボー★パラソルコレクション」プレイレビュー",
+    "link": "https://gigazine.net/news/20261231-rainbow-parasol/",
+    "summary": "タイトーの過去の名作アクションゲーム3タイトルをまとめたNintendo Switch向けソフト『レインボー★パラソルコレクション』が2026年10月8日に発売されました。\n収録されているのは、1987年のアーケードゲーム「レインボーアイランド」、1991年のPCエンジン用ソフト「パラソルスター」、2003年のガラケー向けアプリ「スピカ☆アドベンチャー」の3作品です。\n世代の異なるレトロな雰囲気のゲームを、まとめて手軽に体験できるソフトとなっています。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2026-12-31T13:33:59.153295"
+  },
+  {
+    "source": "Zenn",
+    "title": "GTDの3つの柱で自分を採点したら、満たされたのは1つだけ。それでも不安はほぼ消えた",
+    "link": "https://zenn.dev/tottoko_hamu/articles/2026-12-30-193000",
+    "summary": "ご提示いただいた記事の内容は非常に短いため、そのタイトルと趣旨をもとに3文で要約します。\n\nGTDの3つの柱で自身の状態を採点したところ、満たされていたのはわずか1つという結果になりました。しかし、GTDを実践・管理したことで、結果的に心の中の不安はほぼ解消されました。完璧に条件が満たされていなくても、タスクや思考を整理するシステムを持つことで精神的な平穏が得られるという気づきを伝えています。",
+    "category": "その他",
+    "content_type": "article",
+    "collected_at": "2026-12-31T13:34:04.655699"
+  },
+  {
+    "source": "Qiita",
+    "title": "Muse×ElevenLabs×ESP32端末で日本語をしゃべるAI端末を作った話",
+    "link": "https://qiita.com/mayochan32/items/12d91f0cdec101166986",
+    "summary": "ボタンを押して話しかけると、丸い画面のアバターが日本語の字幕と声で返事をしてくれる、手のひらサイズのAI端末を制作した記事です。本体にはESP32マイコンを使用し、MuseやElevenLabsなどの技術を組み合わせて実現しています。記事では、全体の構成や手順、追加した機能の実装方法に加え、開発時に苦労した点などが紹介されています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2026-12-31T13:34:10.049461"
+  },
+  {
     "source": "ITmedia",
     "title": "「Windows+R」は押さないで！　2026年によく読まれた10本に見るセキュリティの新常識【年間ランキング】",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/31/news006.html",
@@ -1321,32 +1348,5 @@
     "category": "ビジネス・戦略",
     "content_type": "news",
     "collected_at": "2026-12-11T11:14:37.340275"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "「史上最悪のレンタカー体験」をブロガーが告白",
-    "link": "https://gigazine.net/news/20261211-worst-car-rental-ever/",
-    "summary": "ブロガーのロンさんが、「史上最悪のレンタカーを借りることになった」と自身の体験を告白しています。具体的なトラブルの詳細は記されていませんが、最悪だと形容されるほどの強烈なレンタカー体験をしたことが報告されています。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-12-11T11:14:42.003733"
-  },
-  {
-    "source": "Zenn",
-    "title": "Canvaの新AI「Cora」で、記事画像づくりはどこまで任せられるか",
-    "link": "https://zenn.dev/potechio/articles/7245726b3fa5fd",
-    "summary": "提供された記事の内容がタイトルのみとなっているため、可能な範囲で以下のように要約します。\n\nCanvaの新AI「Cora」の登場により、記事制作における画像作成業務をどこまで自動化・お任せできるのかが注目されています。「Cora」がどれほどの手間を削減し、デザインのクオリティを維持できるのかが検証のポイントです。具体的な数字や詳細な機能については、今後の検証やさらなる情報の公開が待たれる段階です。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-11T11:14:47.611314"
-  },
-  {
-    "source": "Qiita",
-    "title": "HappyWan vs Seedance 2.6（45秒・70参照）プレリリース整理と現行API実装ワークフロー",
-    "link": "https://qiita.com/beatapi/items/abf9cdc61797a9993e56",
-    "summary": "この記事では、2026年12月に予告された新型動画生成AI「Seedance 2.6」（45秒ワン\nテイク、最大70参照、キャラ維持）が、現時点では商用APIモデルIDや単価が未確定のプレリリース段階であると注意喚起しています。一方で、今すぐ本番利用可能な「HappyWan」（4〜45秒・1080p・最大70参照）や「Seedance 2.5 / 2.5 Flash」の技術仕様と円換算コストに基づいた実装ワークフローを解説しています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-11T11:14:54.716617"
   }
 ]
