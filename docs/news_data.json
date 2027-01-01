@@ -1,5 +1,41 @@
 [
   {
+    "source": "ITmedia",
+    "title": "「英数・記号の混在」のパスワードはもう古い　2027年正月休みに押さえたい「まとめ読みeBook」トップ10",
+    "link": "https://www.itmedia.co.jp/enterprise/articles/2701/01/news002.html",
+    "summary": "この記事は、2026年に反響の大きかった人気記事を再構成した「まとめ読みeBook」トップ10を紹介しています。収録内容には、新しいパスワード基準や、禁止しても止まらないシャドーAI、ベンダー15社に辞退されたシステム刷新などが含まれています。",
+    "category": "AI・生成AI",
+    "content_type": "news",
+    "collected_at": "2027-01-01T02:18:40.031854"
+  },
+  {
+    "source": "GIGAZINE",
+    "title": "2026年発売のプレイすべきゲーム10選",
+    "link": "https://gigazine.net/news/20270101-top-ten-games-2026/",
+    "summary": "海外ゲームメディア「Game Informer」が、2026年発売のプレイすべきゲーム10選を選出しました。年末年始の忙しい時期が過ぎ、お家でのんびり過ごす時間にぴったりのタイトルが紹介されています。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2027-01-01T02:18:44.798596"
+  },
+  {
+    "source": "Zenn",
+    "title": "自動テストPASSでも実画面は壊れていた——「見せかけの合格」を止める外部ハーネス設計",
+    "link": "https://zenn.dev/kotiyoko_lab/articles/fake-green-external-harness-design",
+    "summary": "ご提示いただいたタイトルと内容のみに基づき、3文で要約いたします。\n\n自動テストが合格しているにもかかわらず実際の画面が壊れてしまう、「見せかけの合格」という問題が発生しています。これに対処するため、実画面の崩れを防ぐ「外部ハーネス設計」という手法の導入が提案されています。自動テストの信頼性を高め、正確な品質担保を実現するための重要なアプローチとなります。",
+    "category": "その他",
+    "content_type": "article",
+    "collected_at": "2027-01-01T02:18:49.926619"
+  },
+  {
+    "source": "Qiita",
+    "title": "AI時代のボトルネックは人間 ── 対策その2：人の承認回数の削減",
+    "link": "https://qiita.com/meccha__eeyan/items/4ddc289148051a1dac7b",
+    "summary": "この記事は、AI時代における業務のボトルネックである「人間の承認」の回数を減らす試みについて解説しています。個別の作業ごとの承認を取りやめ、最初の計画を1回承認するだけで、AIが割り振りから報告までを自律的に進めるワークフローに変更したことが述べられています。この効率化を実現するために、ClaudeやCodex等を並行稼働させる自作の4つの道具（Pathfinder・Captain・Probe・Orbit）を活用しています。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2027-01-01T02:18:54.956724"
+  },
+  {
     "source": "GIGAZINE",
     "title": "タイトーのアーケードゲームやガラケー向けゲームを3個まとめてNintendo Switchに移植した「レインボー★パラソルコレクション」プレイレビュー",
     "link": "https://gigazine.net/news/20261231-rainbow-parasol/",
@@ -1312,41 +1348,5 @@
     "category": "セキュリティ",
     "content_type": "news",
     "collected_at": "2026-12-11T22:31:29.481112"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "「XBOXをボイコットしよう」とBig Walkの開発元がThe Game Awardsの受賞スピーチで発言、Microsoftも声明を発表",
-    "link": "https://gigazine.net/news/20261212-xbox-responds-big-walk-creator-boycott-call/",
-    "summary": "「The Game Awards」にて、協力型マルチプレイヤーゲーム「Big Walk」がGames for Impact賞を受賞しました。その授賞式のスピーチで、開発元であるHouse Houseの共同創設者ジェイク・ストラッサー氏が「XBOXをボイコットしよう」と発言し、大きな話題となっています。この発言を受け、Microsoft側も声明を発表する事態となっています。",
-    "category": "開発・プログラミング",
-    "content_type": "news",
-    "collected_at": "2026-12-11T22:31:34.901911"
-  },
-  {
-    "source": "Zenn",
-    "title": "セルフホスト版 WordPress 向け MCP サーバーを TypeScript で自作｜誤爆防止ガード〜実サイト検証ログ",
-    "link": "https://zenn.dev/nurutto_ai/articles/20261210-wp-mcp-server-typescript",
-    "summary": "ご提示いただいた記事のタイトル・内容に基づき、3文で要約します。\n\nこの記事では、セルフホスト版WordPress向けのMCP（Model Context Protocol）サーバーをTypeScriptで自作した検証ログが紹介されています。AIからの誤操作を防ぐための「誤爆防止ガード」の仕組みが実装されている点が重要なポイントです。実際のライブサイトでの検証を通じて、安全にWordPressを操作・連携させるための具体的なアプローチが解説されています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-11T22:31:40.035746"
-  },
-  {
-    "source": "Qiita",
-    "title": "Muse 招待コード TP11V4",
-    "link": "https://qiita.com/farliitoo/items/fbdcbfa8361f2d629379",
-    "summary": "「Muse」はメール確認やタスク整理をサポートするパーソナルAIエージェントです。アカウント作成後48時間以内に招待コード「TP11V4」を入力すると、双方に10億トークンが付与されます。利用には、公式サイト（muse.ai/join）またはアプリからアカウント作成を行い、設定画面からコードを適用します。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-11T22:31:44.758487"
-  },
-  {
-    "source": "ITmedia",
-    "title": "退会者データまで流出する時代、退職者のIDは「いつ」止まる？　経営層と現場で食い違う答え",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news021.html",
-    "summary": "退会者や削除済みデータの漏えい事例が相次ぐ中、退職者のアカウント停止時期を巡り、経営層とIT部門の回答に食い違いがあることがイエソドの調査で判明しました。退職した社員のIDが「いつ」止まるのかという管理体制において、経営層と現場の間で認識のズレが生じている現状が浮き彫りになっています。",
-    "category": "ビジネス・戦略",
-    "content_type": "news",
-    "collected_at": "2026-12-11T11:14:37.340275"
   }
 ]
