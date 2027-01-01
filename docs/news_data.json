@@ -1,5 +1,32 @@
 [
   {
+    "source": "GIGAZINE",
+    "title": "世界石投げ選手権大会での不正行為スキャンダル",
+    "link": "https://gigazine.net/news/20270101-stone-skimming-cheating-scandal/",
+    "summary": "スコットランド西部のイースデール島で開催されている「世界ストーンスキミング（石投げ）選手権大会」において、ユニークな競技である本大会が不正疑惑のスキャンダルで注目を集めています。記事の詳細は不明ですが、大会の公平性に関わる重大な問題が発生していることが示唆されています。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2027-01-01T14:01:35.448902"
+  },
+  {
+    "source": "Zenn",
+    "title": "AIエージェントの送金前に、注文の「100」と取引の「101」を照合する",
+    "link": "https://zenn.dev/rinku/articles/ai-agent-order-transaction-match",
+    "summary": "提供された記事は非常に短いため、そのままの情報を基に3文で要約します。\n\nAIエージェントによる送金を行う前に、注文データである「100」と取引データである「101」を照合する必要があります。この照合プロセスにより、送金内容の正確性と安全性を確保することが重要となります。金額やIDなどの特定の数字として、注文の「100」と取引の「101」の一致を確認することが求められます。",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2027-01-01T14:01:40.632177"
+  },
+  {
+    "source": "Qiita",
+    "title": "APIのクォータ単価は記憶で設計するな、公式計算で取り直せ",
+    "link": "https://qiita.com/starwingmaxx/items/7e8a9b321b82b4b65d40",
+    "summary": "ブラウザ操作からAPI経由への動画アップロード移行において、APIのクォータ（利用量上限）の設計検証を行いました。古い記憶に基づく前提では1日のアップロード本数を絞る必要があると考えていましたが、2026年12月31日時点の公式計算を取り直したところ、実際には専用バケットで1日100回まで（1回1ユニット）、共有プールも約1,800/10,000ユニットに収まることが判明しました。この結果、クォータはボトルネックではなく、古い単価のまま設計していた場合の誤った制約を回避することができました。",
+    "category": "開発・プログラミング",
+    "content_type": "article",
+    "collected_at": "2027-01-01T14:01:45.751555"
+  },
+  {
     "source": "ITmedia",
     "title": "「英数・記号の混在」のパスワードはもう古い　2027年正月休みに押さえたい「まとめ読みeBook」トップ10",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2701/01/news002.html",
@@ -1321,32 +1348,5 @@
     "category": "その他",
     "content_type": "news",
     "collected_at": "2026-12-12T11:35:50.701496"
-  },
-  {
-    "source": "Zenn",
-    "title": "留保を埋めにいったら、また別の壁が見えた：出典検証の続編",
-    "link": "https://zenn.dev/penguin_2026/articles/506019c8f743ec",
-    "summary": "ご提示いただいた記事はタイトルと内容が同一であり、具体的な本文が含まれていないため詳細な要約を作成することができません。\n\n一般的な文脈として推測すると、この記事は「ある主張や情報の留保（確認不足な点）を解消するために出典の検証を行ったところ、さらなる新たな課題や疑問（別の壁）に直面した」というプロセスを報告する内容となっています。記事のURLや本文をご提供いただければ、記載されている重要なポイントや数字を含めて3〜4文で改めて要約いたします。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-12-12T11:35:55.935736"
-  },
-  {
-    "source": "Qiita",
-    "title": "GEO対策（AI検索対策）とは？SEOとの違いを解説",
-    "link": "https://qiita.com/geocheck_teck/items/99a54f8d494342cbe5d2",
-    "summary": "GEO対策（Generative Engine Optimization）とは、ChatGPTやGeminiなどの生成AIが回答を生成する際、自社サイトを引用・参照してもらうための「AI検索対策」です。従来のSEOがGoogleなどの検索順位向上を目的とするのに対し、GEO対策はAIに「引用元として選ばれる」ことを目指します。生成AIが情報の提示主流になりつつある今、AIに引用されなければユーザーに情報を届けられないため、必要性が高まっています。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-12T11:36:01.045501"
-  },
-  {
-    "source": "ITmedia",
-    "title": "Microsoft「.NET Framework」の脆弱性悪用が拡大　適用済みでも必要な確認とは",
-    "link": "https://www.itmedia.co.jp/enterprise/articles/2612/12/news007.html",
-    "summary": "Microsoftの「.NET Framework」に発見された脆弱性の悪用が、公表直後から急速に拡大しており、日米の公的機関が対応を呼び掛けています。企業などの組織は、更新プログラムを適用するだけでなく、それに伴う必要な確認作業を実施することが強く求められています。",
-    "category": "セキュリティ",
-    "content_type": "news",
-    "collected_at": "2026-12-11T22:31:29.481112"
   }
 ]
