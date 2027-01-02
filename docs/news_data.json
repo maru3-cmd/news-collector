@@ -1,6 +1,33 @@
 [
   {
     "source": "GIGAZINE",
+    "title": "手のひらにすっぽり収まる卵型のマウスにシリコン製の殻をかぶせて着せ替えられるエレコムの「EGG MOUSE」レビュー",
+    "link": "https://gigazine.net/news/20270102-elecom-egg-mouse/",
+    "summary": "エレコムは、1988年に発売された卵型マウスの2026年モデル「EGG MOUSE」を発表しました。本製品はシリコン製カバーの着せ替えが可能で、最大3台のデバイスと接続できるBluetooth対応の静音マウスです。手のひらに収まるコンパクトなデザインと実用性を兼ね備えています。",
+    "category": "その他",
+    "content_type": "news",
+    "collected_at": "2027-01-02T02:19:50.455869"
+  },
+  {
+    "source": "Zenn",
+    "title": "ターミナル AI コーディングエージェント CLI 横断比較：Claude Code、Continue、Cline の適用範囲と移行リスク",
+    "link": "https://zenn.dev/aiboss88/articles/20f12616691ad7",
+    "summary": "この記事は、ターミナルで動作するAIコーディングエージェントCLIツールである「Claude Code」「Continue」「Cline」の3つについて、適用範囲や移行リスクを横断的に比較する内容となっています。（提供された文章がタイトルと見出しのみであるため、詳細な数値や具体的な比較結果は含まれていません。）",
+    "category": "AI・生成AI",
+    "content_type": "article",
+    "collected_at": "2027-01-02T02:19:55.380035"
+  },
+  {
+    "source": "Qiita",
+    "title": "ブラウザ完結で音声のBPM・キー・Camelotコードを解析する設計メモ（Web Audio API + TypeScript）",
+    "link": "https://qiita.com/Natalia724/items/dbb42c4a97779030303c",
+    "summary": "この記事は、Web Audio APIとTypeScriptを用い、サーバーにアップロードせずブラウザ上で音声ファイルのBPM、キー、Camelotコードを完結して解析する設計について解説しています。ファイル読み込み後にモノラルダウンミックスを行い、自己相関等によるBPM推定と、FFTやクロマベクトル等を用いたキー推定を並行して行うパイプラインを採用しています。サーバーを介さないため、待ち時間が少なくプライバシー面でも安全な音声解析の仕組みを実現しています。",
+    "category": "クラウド・インフラ",
+    "content_type": "article",
+    "collected_at": "2027-01-02T02:20:00.826478"
+  },
+  {
+    "source": "GIGAZINE",
     "title": "世界石投げ選手権大会での不正行為スキャンダル",
     "link": "https://gigazine.net/news/20270101-stone-skimming-cheating-scandal/",
     "summary": "スコットランド西部のイースデール島で開催されている「世界ストーンスキミング（石投げ）選手権大会」において、ユニークな競技である本大会が不正疑惑のスキャンダルで注目を集めています。記事の詳細は不明ですが、大会の公平性に関わる重大な問題が発生していることが示唆されています。",
@@ -1321,32 +1348,5 @@
     "category": "AI・生成AI",
     "content_type": "news",
     "collected_at": "2026-12-12T21:08:09.827802"
-  },
-  {
-    "source": "Zenn",
-    "title": ".NET 11の新しいBlazor AIコンポーネントとOllamaでチャット画面を作る",
-    "link": "https://zenn.dev/wkznyt/articles/e30295ad331017",
-    "summary": "ご提示いただいた記事の内容（タイトルと本文）を基に、3文で要約します。\n\n.NET 11の新しいBlazor AIコンポーネントと、ローカル環境で動作するOllamaを組み合わせることで、チャット画面の開発が可能になります。本記事では、これらを利用したAIチャットアプリケーションの実装方法について解説しています。最新のフレームワークとローカルLLMを活用した効率的な開発手法を学ぶことができます。",
-    "category": "AI・生成AI",
-    "content_type": "article",
-    "collected_at": "2026-12-12T21:08:14.769342"
-  },
-  {
-    "source": "Qiita",
-    "title": "qiitaで投稿して、直ぐに読まれるのは、なぜ。",
-    "link": "https://qiita.com/ohisama@github/items/d28a9dae48f39433ab00",
-    "summary": "Qiitaへの投稿後すぐにアクセスが集まるのは、新着記事がタイムラインやフォロー中のタグ一覧にリアルタイムで即座に掲載されるプラットフォームの構造が理由です。さらに、投稿直後の「いいね」や「ストック」によってトレンド欄にピックアップされることも、閲覧数が急増する要因となっています。また、人間だけでなく、システムや外部サービスの自動アクセス（Botなど）も閲覧数がすぐに伸びる一因となっています。",
-    "category": "その他",
-    "content_type": "article",
-    "collected_at": "2026-12-12T21:08:19.880377"
-  },
-  {
-    "source": "GIGAZINE",
-    "title": "3種類の主要プラグを搭載＆最大100Wの高出力に対応で海外でもコンパクトに複数の機器を同時充電できる「Anker Nano Universal Charger(4-in-1, 100W, Display)」レビュー",
-    "link": "https://gigazine.net/news/20261212-anker-nano-universal-charger/",
-    "summary": "Ankerは2026年11月24日に、世界各国の主要な3種類のプラグに対応したユニバーサルチャージャー「Anker Nano Universal Charger (4-in-1, 100W, Display)」を発売しました。本製品は最大100Wの高出力に対応し、複数の機器を同時にコンパクト充電することが可能です。さらに、リアルタイムの情報を確認できるディスプレイも搭載されており、海外旅行や出張に最適なアイテムとなっています。",
-    "category": "その他",
-    "content_type": "news",
-    "collected_at": "2026-12-12T11:35:50.701496"
   }
 ]
